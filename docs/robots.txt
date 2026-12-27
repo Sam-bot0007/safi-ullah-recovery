@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://sam-bot0007.github.io/safi-ullah-recovery/sitemap.xml
+Sitemap: https://carrecoverynearme.uk/sitemap.xml
