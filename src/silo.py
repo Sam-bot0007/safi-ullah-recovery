@@ -17,6 +17,7 @@ for b in blocks('services.txt'):
         elif l[:2]=='- ': d['sec'][-1][3].append(tuple(l[2:].split(' :: ',1)))
         elif l: d['sec'].append((l[0],*l[2:].split(' | ',1),[]))
     SV[s]=d;d['n']=n=n[0]+n[1:].lower() if s!='scrap-my-car' else n;SVN[s]=(d['slug'],n,ico);FULL[d['slug']]=n;CRUMB[d['slug']]=['services']
+CRUMB|={'motorways':['areas-we-cover'],'postcodes':['areas-we-cover']}
 FULL|={'services':'All Services','motorways':'Motorways','postcodes':'Postcodes'}
 # boroughs and areas
 DISP={'Chorlton-cum-Hardy':'Chorlton','Mottram in Longdendale':'Mottram'}
@@ -66,13 +67,13 @@ MW={}
 for b in blocks('motorways.txt'):
     k,n,t,bo=b[0].split('|');g={x[0]:x[3:] for x in b[1:] if x[0]!='-'}
     MW[k]=dict(k='motorways/'+k,n=n,t=t,b=BS(bo),l=g['L'],i=g['I'],p=bul(x for x in b[1:] if x[0]=='-'),j=[x.split('=',1) for x in g['J'].split('|')],q=qas(g['Q']))
-    FULL['motorways/'+k]=n;CRUMB['motorways/'+k]=['motorways']
+    FULL['motorways/'+k]=n;CRUMB['motorways/'+k]=['areas-we-cover','motorways']
 MK={v['n']:v['k'] for v in MW.values()}
 # postcodes
 PC={};OC=json.load(open(K+'outcodes.json'))
 DI={x.split(' ',1)[0]:x.split(' ',1)[1] for l in rd('districts.txt').strip().split('\n') for x in l.split('|')}
 for b in blocks('postcodes.txt'):
-    k,c,n,t=b[0].split('|');PC[c]=dict(k='postcodes/'+k,n=n,t=t,l=b[1][3:],i=b[2][3:],q=qas(b[3][3:]));FULL['postcodes/'+k]=c+' postcodes';CRUMB['postcodes/'+k]=['postcodes']
+    k,c,n,t=b[0].split('|');PC[c]=dict(k='postcodes/'+k,n=n,t=t,l=b[1][3:],i=b[2][3:],q=qas(b[3][3:]));FULL['postcodes/'+k]=c+' postcodes';CRUMB['postcodes/'+k]=['areas-we-cover','postcodes']
 A=lambda s,n:f'<a href="./{href(s)}">{e(n)}</a>'
 chips=lambda it:'<ul class="chips">'+''.join(f'<li>{A(s,n)}</li>' for s,n in it)+'</ul>'
 def hero(slug,h1,l,im,fig=''):
@@ -91,10 +92,26 @@ def linksec(h,groups,cls=''):
     return f'<section class="{cls} links"><div class="wrap"><h2>{h}</h2>'+''.join(f'<h3>{t}</h3>{chips(i)}' for t,i in groups if i)+'</div></section>'
 allsv=lambda skip=():[(v[0],v[1]) for k,v in SVN.items() if k not in skip]
 boroughs=lambda skip='':[('areas/'+k,v['n']) for k,v in BORO.items() if k!=skip]
+def finder(ph,body):
+    return f'<div class="finder"><label for="find">{ic("pin")}<span class="vh">{ph}</span><input id="find" type="search" autocomplete="off" placeholder="{ph}"></label><p class="fnote" role="status"></p>{body}</div>'
+def group(h,s,items,cls=''): return f'<div class="boro {cls}"><h3>{A(s,h) if s else h}</h3>{chips(items)}</div>'
+def chipsq(it): return '<ul class="chips">'+''.join(f'<li data-q="{e(q.lower())}">{A(s,n)}</li>' for s,n,q in it)+'</ul>'
 def areahub():
-    o=''
-    for k,v in BORO.items(): o+=f'<div class="boro"><h3>{A("areas/"+k,v["n"])}</h3>{chips([(a["k"],a["n"]) for a in AR.values() if a["b"]==k])}</div>'
-    return f'<div class="boros">{o}</div>'
+    o=''.join(f'<div class="boro{" wide" if k=="surrounding-towns" else ""}"><h3>{A("areas/"+k,v["n"])}</h3>{chipsq([(a["k"],a["n"],a["n"]+" "+" ".join(a["oc"])+" "+v["n"]) for a in AR.values() if a["b"]==k])}</div>' for k,v in BORO.items())
+    m=f'<div class="boro wide"><h3>{A("motorways","Motorways and main roads")}</h3>{chipsq([(m["k"],m["n"],m["n"]+" "+m["t"]) for m in MW.values()])}</div>'
+    p=f'<div class="boro wide"><h3>{A("postcodes","Postcodes")}</h3>{chipsq([(p["k"],c+" "+p["n"],c+" "+p["n"]+" "+" ".join(o for o in OC if re.fullmatch(c+r"[0-9]+",o))) for c,p in PC.items()])}</div>'
+    return finder('Type a town, postcode or motorway',f'<div class="boros">{o}{m}{p}</div>')+f'<p class="allp">Want to see every page on the site? {A("sitemap","Open the sitemap")}</p>'
+def sitemap():
+    nm=lambda s:FULL.get(s) or 'Home'
+    q=[('How is this website organised?','There are two main sections: services, and areas we cover, which includes the motorways and postcodes. Every town page sits under its borough, and every page links back up to the section it belongs to.'),('How do I find my town?','Type its name in the search box on this page, or open Areas We Cover. If it is not listed, call and ask, because we also do long distance recovery.'),('Is there a sitemap for search engines?','Yes. The XML version is at /sitemap.xml and lists every page with the date it was last updated.')]
+    it=lambda l:chipsq([(s,n,n) for s,n in l])
+    top=[('','Home'),('services','All services'),('areas-we-cover','Areas we cover'),('motorways','Motorways'),('postcodes','Postcodes'),('contact','Contact'),('safiullah','Safiullah, author'),('privacy','Privacy')]
+    b=f'<div class="boro wide"><h3>Main pages</h3>{it(top)}</div><div class="boro wide"><h3>{A("services","Services")}</h3>{it([(v[0],v[1]) for v in SVN.values()])}</div>'
+    b+=''.join(f'<div class="boro{" wide" if k=="surrounding-towns" else ""}"><h3>{A("areas/"+k,v["n"])}</h3>{chipsq([(a["k"],a["n"],a["n"]+" "+" ".join(a["oc"])+" "+v["n"]) for a in AR.values() if a["b"]==k])}</div>' for k,v in BORO.items())
+    b+=f'<div class="boro wide"><h3>{A("motorways","Motorways and main roads")}</h3>{it([(m["k"],m["n"]+" recovery") for m in MW.values()])}</div><div class="boro wide"><h3>{A("postcodes","Postcodes")}</h3>{it([(p["k"],c+" postcodes, "+p["n"]) for c,p in PC.items()])}</div>'
+    n=len(PAGES)+1
+    page('sitemap',f'Sitemap: Every Page | {N}',f'All {n} pages on the {N} website: services, towns, motorways and postcodes across Greater Manchester. Search or browse the full list.',
+      phead('sitemap','Sitemap',f'Every page on this website, in one list. Search it or scroll through.',*IMG['on-flatbed'])+f'<section><div class="wrap"><div class="head"><h2>All {n} pages</h2><p class="lede">Start typing to narrow it down.</p></div>{finder("Search every page",f"""<div class="boros">{b}</div>""")}</div></section>'+faqs(q,'About this sitemap')+end("Can't find it?","Call and ask. It's quicker than searching."),q)
 OSM='<p class="src">Road, station and height data © <a href="https://www.openstreetmap.org/copyright" rel="noopener">OpenStreetMap contributors</a>, December 2026. Always follow the signs on the road.</p>'
 def jn(x):
     m,j=x.split(' J');return f'{m} junction {j}'

@@ -71,6 +71,29 @@
     sync();
   }
 
+  // Search box on Areas We Cover and the sitemap
+  const find = document.getElementById('find');
+  if (find) {
+    const boros = [...document.querySelectorAll('.finder .boro')], note = document.querySelector('.fnote');
+    const run = () => {
+      const q = find.value.trim().toLowerCase().replace(/\s+/g, ' ');
+      const pc = q.match(/^([a-z]{1,2}\d{1,2})( \d[a-z]{0,2}| ?\d[a-z]{1,2})?$/), want = pc ? pc[1] : q;
+      let n = 0;
+      boros.forEach(b => {
+        let here = 0;
+        b.querySelectorAll('[data-q]').forEach(li => {
+          const hit = !q || (pc ? li.dataset.q.split(' ').includes(want) : li.dataset.q.includes(q));
+          li.hidden = !hit; here += hit;
+        });
+        b.hidden = !here; n += here;
+      });
+      note.textContent = !q ? '' : n ? n + (n === 1 ? ' match' : ' matches') : 'No match here. Call us and ask, because we go further than this list.';
+    };
+    find.addEventListener('input', run);
+    find.addEventListener('keydown', e => { if (e.key === 'Enter') { const a = document.querySelector('.finder li:not([hidden]) a'); if (find.value.trim() && a) a.click(); } });
+    run();
+  }
+
   // Problem picker (arrow keys work too)
   const tabs = [...document.querySelectorAll('.tabs [role=tab]')];
   const pick = t => tabs.forEach(x => {

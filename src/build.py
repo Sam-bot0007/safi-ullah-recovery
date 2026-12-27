@@ -7,8 +7,8 @@ R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));C=json.load(open(R
 N,PH,TEL=C['name'],C['phone_display'],C['phone_e164'];WA=C['whatsapp_e164'].lstrip('+');LIVE=os.environ.get('LIVE_URL','');D=(LIVE or C['domain']).rstrip('/')
 TOWN=C['town'];IN=' in '+(C.get('cover') or TOWN) if C.get('cover') or TOWN else '';TODAY=datetime.date.today().isoformat()
 P={'':'Home','breakdown-recovery':'Breakdown','accident-recovery':'Accident','car-van-transport':'Transport','areas-we-cover':'Areas','contact':'Contact'}
-NAV={'':'Home','services':'Services','breakdown-recovery':'Breakdown','services/scrap-my-car':'Scrap My Car','areas-we-cover':'Areas','motorways':'Motorways','contact':'Contact'}
-FULL={'breakdown-recovery':'Breakdown Recovery','accident-recovery':'Accident Recovery','car-van-transport':'Vehicle Transport','areas-we-cover':'Areas We Cover','contact':'Contact','privacy':'Privacy','safiullah':'Safiullah'}
+NAV={'':'Home','services':'Services','breakdown-recovery':'Breakdown','services/scrap-my-car':'Scrap My Car','areas-we-cover':'Areas We Cover','contact':'Contact','sitemap':'Sitemap'}
+FULL={'breakdown-recovery':'Breakdown Recovery','accident-recovery':'Accident Recovery','car-van-transport':'Vehicle Transport','areas-we-cover':'Areas We Cover','contact':'Contact','privacy':'Privacy','safiullah':'Safiullah','sitemap':'Sitemap'}
 AUTH=C['author'];CRUMB={};PLACE={};NICE=datetime.date.today().strftime('%-d %B %Y')
 BY=lambda:f'<p class="by">Written by <a href="./safiullah.html" rel="author">{AUTH}</a> · Updated <time datetime="{TODAY}">{NICE}</time></p>'
 def trail(slug): return [(s,FULL[s]) for s in CRUMB.get(slug,[])]+[(slug,FULL[slug])]
@@ -110,7 +110,7 @@ def page(slug,title,desc,body,fq=(),service=None):
     if slug and D: g.append({"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":D+'/'}]+[{"@type":"ListItem","position":i+2,"name":n,"item":f'{D}/{href(s)}'} for i,(s,n) in enumerate(trail(slug))]})
     ld=json.dumps({"@context":"https://schema.org","@graph":g},ensure_ascii=False).replace('<','\\u003c')
     og=(f'<link rel="canonical" href="{canon}">\n<meta property="og:url" content="{canon}">\n<meta property="og:image" content="{D}/assets/img/share.jpg">\n' if D else '')
-    nav=''.join(f'<a href="./{href(s)}"{" aria-current=page" if s==slug else ""}>{n}</a>' for s,n in NAV.items())
+    nav=''.join(f'<a href="./{href(s)}"{" aria-current=page" if s==slug else " aria-current=true" if s and (s in CRUMB.get(slug,[]) and slug not in NAV) else ""}>{n}</a>' for s,n in NAV.items())
     li=lambda ss:''.join(f'<li><a href="./{href(s)}">{e(FULL[s])}</a></li>' for s in ss)
     doc=f'''<!DOCTYPE html>
 <html lang="en-GB">
@@ -150,9 +150,9 @@ def page(slug,title,desc,body,fq=(),service=None):
 <footer><div class="wrap"><div class="g">
 <div><img src="./assets/img/logo-on-dark.svg" alt="" width="315" height="64"><p>Breakdown recovery, accident recovery and vehicle transport{IN}, 24 hours a day.</p></div>
 <div><h3>Services</h3><ul>{li(["breakdown-recovery","accident-recovery","car-van-transport","services/scrap-my-car","services/jump-starts","services/motorway-assistance","services"])}</ul></div>
-<div><h3>Areas</h3><ul>{li(["areas/"+b for b in BORO])}</ul></div>
-<div><h3>Get in touch</h3><ul><li><a href="tel:{TEL}">{PH}</a></li><li><a href="{WALINK}">WhatsApp</a></li>{li(["contact","areas-we-cover","motorways","postcodes","safiullah"])}</ul></div>
-</div><div class="fine"><span>© {TODAY[:4]} {N}</span><a class="credit" href="https://webspires.co.uk" target="_blank" rel="noopener">Developed with <svg viewBox="0 0 24 24" role="img" aria-label="love"><path fill="currentColor" d="M12 21S3 14.600 3 8.700A4.700 4.700 0 0 1 12 6.800a4.700 4.700 0 0 1 9 1.900C21 14.600 12 21 12 21z"/></svg> by <b>Webspires</b></a><a href="./privacy.html">Privacy</a></div></div></footer>
+<div><h3>Explore</h3><ul>{li(["areas-we-cover","sitemap","contact","safiullah"])}</ul></div>
+<div><h3>Get in touch</h3><ul><li><a href="tel:{TEL}">{PH}</a></li><li><a href="{WALINK}">WhatsApp</a></li></ul></div>
+</div><div class="fine"><span>© {TODAY[:4]} {N}</span><a class="credit" href="https://webspires.co.uk" target="_blank" rel="noopener">Developed with <svg viewBox="0 0 24 24" role="img" aria-label="love"><path fill="currentColor" d="M12 21S3 14.600 3 8.700A4.700 4.700 0 0 1 12 6.800a4.700 4.700 0 0 1 9 1.900C21 14.600 12 21 12 21z"/></svg> by <b>Webspires</b></a><a href="./privacy.html">Privacy</a><a href="./sitemap.html">Sitemap</a></div></div></footer>
 <div class="bar">{callb(label="Call").replace(f"Call {PH}",f"{PH}")}<a class="btn ghost" href="./index.html#find-me">{ic("pin")}<span>Location</span></a></div>
 {widget()}
 <script src="./assets/site.js"></script>
@@ -312,16 +312,17 @@ phead('car-van-transport','Vehicle transport',"Need a vehicle moved? We carry no
 +faqs(tf)+end("Got something to move?","Call with both postcodes and the make and model."),tf,'Vehicle transport')
 
 # ───────────── Areas
-rf=[("Do you cover all of Greater Manchester?",f"Yes, all ten boroughs, 24 hours a day: Manchester, Salford, Trafford, Stockport, Tameside, Oldham, Rochdale, Bury, Bolton and Wigan. If you're outside those, call {PH} anyway, because we also do long distance recovery."),
+rf=[("Which motorways and postcodes do you cover?","The M60, M62, M61, M602, M66, M67, M56, M6 and the routes that feed them, plus M, OL, SK, BL, WN, WA and L postcodes. Each one is listed on this page with its own guide."),
+("Do you cover all of Greater Manchester?",f"Yes, all ten boroughs, 24 hours a day: Manchester, Salford, Trafford, Stockport, Tameside, Oldham, Rochdale, Bury, Bolton and Wigan. If you're outside those, call {PH} anyway, because we also do long distance recovery."),
 ("How do I find out if you cover my area?",f"Call {PH} with your postcode, or the vehicle's postcode if it's somewhere else. You'll get a yes or no straight away."),
 ("Can you take my car a long way from where it broke down?","Tell us both ends of the journey when you call. A longer trip can make sense if your own garage is near home and you're not."),
 ("What if I don't know the postcode?","Use the location button on this page. It puts a map pin into a WhatsApp message, which is more accurate than a postcode on a long road."),
 ("Can you collect from a motorway?","We offer motorway assistance. Get behind the barrier and contact National Highways first on 0300 123 5000, because they manage the scene. Then call us with the motorway, direction and nearest marker post."),
 ("Can you get into a multi-storey or underground car park?","Many have height limits too low for a recovery truck. Tell us the height shown at the entrance and which level you're on, so we can say what's possible.")]
 areas=areahub()
-page('areas-we-cover',f'Areas We Cover in Greater Manchester | {N}',f'{N} covers Greater Manchester 24/7, with long distance recovery too. Call {PH} with your postcode or send a map pin.',
+page('areas-we-cover',f'Areas We Cover: Towns, Motorways & Postcodes | {N}',f'Every town, motorway and postcode we cover for 24/7 vehicle recovery in Greater Manchester and nearby. Find yours or call {PH}.',
 phead('areas-we-cover','Areas we cover',f"We cover Greater Manchester, day and night. Further out? Call with your postcode and we'll tell you straight away.","truck-dusk","A recovery truck carrying a black car at dusk",1600,1200)
-+f'<section><div class="wrap">{head2("Where we work","We cover all ten boroughs of Greater Manchester and the towns around it. Every place below has its own page, with local roads, low bridges and motorway junctions.")}{areas}</div></section>'
++f'<section><div class="wrap">{head2("Find your area","Towns, motorways and postcodes, all in one place. Type yours, or pick it from the list.")}{areas}</div></section>'
 +loc("stone")
 +rows("How to describe where you are","The right details depend on where you've stopped. Give us the one that fits.",
 [("On a motorway","Read the nearest blue marker sign or the small post at the roadside: it gives the motorway, direction and distance. Then call National Highways first."),
@@ -364,6 +365,7 @@ phead('privacy','Privacy','What happens to your details when you use this websit
 open(OUT+'404.html','w').write(open(OUT+'privacy.html').read().split('<main id="main">')[0].replace(f'<title>Privacy | {N}',f'<title>Page not found | {N}').replace('<meta name="description"','<meta name="robots" content="noindex">\n<meta name="description"',1)+f'<main id="main"><section class="dark"><div class="wrap"><h1>That page has moved on</h1><p class="lede" style="margin:20px 0 30px">If you need recovery, just call. Otherwise, head back to the <a href="./index.html">home page</a>.</p>{callb("big")}</div></section></main>'+open(OUT+'privacy.html').read().split('</main>')[1])
 
 silo()
+sitemap()
 pages=[p[0] for p in PAGES]
 bots='User-agent: *\nAllow: /\n'+(f'\nSitemap: {D}/sitemap.xml\n' if D else '')
 open(OUT+'robots.txt','w').write(bots)

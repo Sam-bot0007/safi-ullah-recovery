@@ -232,3 +232,9 @@ footer .g{grid-template-columns:1.4fr 1fr 1fr 1fr}
 @media(max-width:1020px){footer .g{grid-template-columns:1fr 1fr}}
 @media(max-width:860px){.local,.boros{grid-template-columns:minmax(0,1fr)}.scrapb .wrap{grid-template-columns:auto minmax(0,1fr)}.scrapb .btn{grid-column:1/-1}.scrapb i{width:56px;height:56px}.scrapb i svg{width:32px;height:32px}.tab th,.tab td{padding:11px 12px;font-size:15px}.tab tbody th{white-space:normal}footer .g{grid-template-columns:1fr 1fr}footer .g>div:first-child{grid-column:1/-1}}
 @media(max-width:600px){.h3c tr>:nth-child(3),.h4c tr>:nth-child(4){display:none}}
+
+/* ---- finder, sitemap ---- */
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.finder label{position:relative;display:block;max-width:640px;margin:0 auto}.finder label .ic{position:absolute;left:20px;top:50%;translate:0 -50%;width:24px;height:24px;color:var(--p);--hole:#fff}
+.finder input{width:100%;min-height:64px;padding:12px 20px 12px 56px;border:2px solid var(--p);border-radius:14px;background:#fff;color:var(--ink);font:600 19px/1.3 Archivo,Arial,sans-serif}.finder input::placeholder{color:#5b6880;font-weight:400}.finder input:focus{outline:0;box-shadow:0 0 0 4px rgba(18,99,230,.2)}
+.fnote{text-align:center;min-height:1.6em;margin:12px 0 18px}.boro.wide{grid-column:1/-1}.finder [hidden]{display:none!important}.allp{text-align:center;margin:30px 0 0}.allp a{font-weight:700;color:var(--p2)}
