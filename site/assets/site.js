@@ -1,0 +1,117 @@
+{
+  const menu = document.querySelector('.menu'), nav = document.getElementById('nav');
+  menu.addEventListener('click', () => {
+    nav.style.top = document.querySelector('.top').getBoundingClientRect().bottom + 'px';
+    const open = nav.classList.toggle('open');
+    menu.setAttribute('aria-expanded', open);
+  });
+
+  // "Send my location": asks the phone for its position, then offers a WhatsApp link with it filled in.
+  // Nothing is stored or sent by the website; the driver presses send in WhatsApp.
+  document.querySelectorAll('.loc').forEach(box => {
+    const find = box.querySelector('.find'), send = box.querySelector('.send'), status = box.querySelector('.st');
+    const base = 'https://wa.me/' + box.dataset.wa + '?text=';
+    const fallback = () => {
+      status.textContent = "We couldn't read your location. Open WhatsApp, then use the attach button and choose Location, or just call.";
+      send.querySelector('span').textContent = 'Open WhatsApp';
+      send.href = base + encodeURIComponent('Hi, I need vehicle recovery. My location is: ');
+      send.hidden = false; find.disabled = false;
+    };
+    find.addEventListener('click', () => {
+      if (!navigator.geolocation) return fallback();
+      status.textContent = 'Finding you. Tap Allow if your phone asks.';
+      find.disabled = true;
+      navigator.geolocation.getCurrentPosition(p => {
+        const at = p.coords.latitude.toFixed(6) + ',' + p.coords.longitude.toFixed(6);
+        send.href = base + encodeURIComponent('Hi, I need vehicle recovery. I am here: https://maps.google.com/?q=' + at);
+        send.querySelector('span').textContent = 'Send my location on WhatsApp';
+        status.textContent = 'Found you, to within about ' + Math.round(p.coords.accuracy) + ' metres. Now send it.';
+        send.hidden = false; find.hidden = true; send.focus();
+      }, fallback, { enableHighAccuracy: true, timeout: 12000, maximumAge: 60000 });
+    });
+  });
+
+  // Request form: turns the answers into a WhatsApp message. Nothing is sent by the website.
+  const form = document.getElementById('req');
+  if (form) {
+    const $ = id => document.getElementById(id), go = $('f-go'), note = form.querySelector('.note');
+    const ids = ['f-name', 'f-tel', 'f-where', 'f-need', 'f-msg'], start = note.textContent;
+    const sync = () => {
+      const v = Object.fromEntries(ids.map(i => [i, $(i).value.trim()]));
+      const lines = ['Hi, I need: ' + v['f-need'], v['f-where'] && 'Vehicle location: ' + v['f-where'], v['f-msg'] && 'Details: ' + v['f-msg'], v['f-name'] && 'Name: ' + v['f-name'], v['f-tel'] && 'Phone: ' + v['f-tel']];
+      go.href = 'https://wa.me/' + form.dataset.wa + '?text=' + encodeURIComponent(lines.filter(Boolean).join('\n'));
+      try { sessionStorage.setItem('request', JSON.stringify(v)); } catch {}
+    };
+    try { const old = JSON.parse(sessionStorage.getItem('request') || '{}'); ids.forEach(i => { if (old[i]) $(i).value = old[i]; }); } catch {}
+    form.addEventListener('input', () => { note.textContent = start; note.classList.remove('bad'); sync(); });
+    form.addEventListener('submit', e => { e.preventDefault(); go.click(); });
+    go.addEventListener('click', e => {
+      if ($('f-where').value.trim()) return;
+      e.preventDefault(); note.textContent = 'Tell us where the vehicle is, so we can find you.'; note.classList.add('bad'); $('f-where').focus();
+    });
+    sync();
+  }
+
+  // Problem picker (arrow keys work too)
+  const tabs = [...document.querySelectorAll('.tabs [role=tab]')];
+  const pick = t => tabs.forEach(x => {
+    const on = x === t;
+    x.setAttribute('aria-selected', on); x.tabIndex = on ? 0 : -1;
+    document.getElementById(x.getAttribute('aria-controls')).hidden = !on;
+  });
+  tabs.forEach((t, i) => {
+    t.addEventListener('click', () => {
+      pick(t);
+      const panel = document.getElementById(t.getAttribute('aria-controls'));
+      if (innerWidth < 861) panel.scrollIntoView({ block: 'center', behavior: 'smooth' });
+    });
+    t.addEventListener('keydown', e => {
+      const d = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 }[e.key];
+      if (!d) return;
+      e.preventDefault(); const n = tabs[(i + d + tabs.length) % tabs.length]; pick(n); n.focus();
+    });
+  });
+
+  // Floating WhatsApp button
+  const fab = document.querySelector('.fab'), chat = document.getElementById('chat');
+  const show = on => { chat.hidden = !on; fab.setAttribute('aria-expanded', on); };
+  fab.addEventListener('click', () => show(chat.hidden));
+  chat.querySelector('.cx').addEventListener('click', () => { show(false); fab.focus(); });
+  addEventListener('keydown', e => { if (e.key === 'Escape' && !chat.hidden) { show(false); fab.focus(); } });
+  document.addEventListener('click', e => { if (!chat.hidden && !e.target.closest('.float')) show(false); });
+
+  // Card glow follows the pointer
+  document.querySelectorAll('.card,.rows>div').forEach(el => el.addEventListener('pointermove', e => {
+    const b = el.getBoundingClientRect();
+    el.style.setProperty('--mx', e.clientX - b.left + 'px'); el.style.setProperty('--my', e.clientY - b.top + 'px');
+  }));
+
+  // Call button joins the menu once the header has scrolled away; the truck drives along the steps
+  const top = document.querySelector('.top'), roads = [...document.querySelectorAll('.road')];
+  const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let queued = false;
+  const onScroll = () => {
+    queued = false;
+    nav.classList.toggle('stuck', innerWidth > 860 && top.getBoundingClientRect().bottom < 0);
+    roads.forEach(r => {
+      const x = calm ? 0 : Math.min(1, Math.max(0, (innerHeight * .92 - r.getBoundingClientRect().top) / (innerHeight * .55)));
+      r.style.setProperty('--x', x);
+      const li = r.previousElementSibling.children;
+      [...li].forEach((l, i) => l.classList.toggle('on', x >= i / li.length));
+    });
+  };
+  addEventListener('scroll', () => { if (!queued) { queued = true; requestAnimationFrame(onScroll); } }, { passive: true });
+  addEventListener('resize', onScroll); onScroll();
+
+  // Sections lift gently into place
+  if (!calm && 'IntersectionObserver' in window) {
+    const seen = new IntersectionObserver(es => es.forEach(e => {
+      if (!e.isIntersecting) return;
+      seen.unobserve(e.target); e.target.classList.add('up');
+      setTimeout(() => e.target.classList.remove('rise', 'up'), 700);
+    }), { rootMargin: '0px 0px -6% 0px' });
+    document.querySelectorAll('.head,.cards>a,.rows>div,.why li,.split>div,.loc,.vs>*,.pick>*').forEach(el => {
+      if (el.getBoundingClientRect().top > innerHeight) { el.classList.add('rise'); seen.observe(el); }
+    });
+  }
+}
