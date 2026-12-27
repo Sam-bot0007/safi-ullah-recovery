@@ -9,6 +9,7 @@ TOWN=C['town'];IN=' in '+(C.get('cover') or TOWN) if C.get('cover') or TOWN else
 P={'':'Home','breakdown-recovery':'Breakdown','accident-recovery':'Accident','car-van-transport':'Transport','areas-we-cover':'Areas','contact':'Contact'}
 NAV={'':'Home','services':'Services','breakdown-recovery':'Breakdown','services/scrap-my-car':'Scrap My Car','areas-we-cover':'Areas We Cover','contact':'Contact','sitemap':'Sitemap'}
 FULL={'breakdown-recovery':'Breakdown Recovery','accident-recovery':'Accident Recovery','car-van-transport':'Vehicle Transport','areas-we-cover':'Areas We Cover','contact':'Contact','privacy':'Privacy','safiullah':'Safiullah','sitemap':'Sitemap'}
+import hashlib;VER=hashlib.md5(b''.join(open(R+'/site/assets/site.'+x,'rb').read() for x in('css','js'))).hexdigest()[:8]
 AUTH=C['author'];CRUMB={};PLACE={};NICE=datetime.date.today().strftime('%-d %B %Y')
 BY=lambda:f'<p class="by">Written by <a href="./safiullah.html" rel="author">{AUTH}</a> · Updated <time datetime="{TODAY}">{NICE}</time></p>'
 def trail(slug): return [(s,FULL[s]) for s in CRUMB.get(slug,[])]+[(slug,FULL[slug])]
@@ -131,7 +132,7 @@ def page(slug,title,desc,body,fq=(),service=None):
 <link rel="icon" href="./assets/img/icon-32.png" sizes="32x32">
 <link rel="apple-touch-icon" href="./assets/img/icon-180.png">
 <link rel="preload" href="./assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="./assets/site.css">
+<link rel="stylesheet" href="./assets/site.css?v={VER}">
 <script type="application/ld+json">{ld}</script>
 </head>
 <body>
@@ -155,7 +156,7 @@ def page(slug,title,desc,body,fq=(),service=None):
 </div><div class="fine"><span>© {TODAY[:4]} {N}</span><a class="credit" href="https://webspires.co.uk" target="_blank" rel="noopener">Developed with <svg viewBox="0 0 24 24" role="img" aria-label="love"><path fill="currentColor" d="M12 21S3 14.600 3 8.700A4.700 4.700 0 0 1 12 6.800a4.700 4.700 0 0 1 9 1.900C21 14.600 12 21 12 21z"/></svg> by <b>Webspires</b></a><a href="./privacy.html">Privacy</a><a href="./sitemap.html">Sitemap</a></div></div></footer>
 <div class="bar">{callb(label="Call").replace(f"Call {PH}",f"{PH}")}<a class="btn ghost" href="./index.html#find-me">{ic("pin")}<span>Location</span></a></div>
 {widget()}
-<script src="./assets/site.js"></script>
+<script src="./assets/site.js?v={VER}"></script>
 </body>
 </html>
 '''
