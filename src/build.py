@@ -7,7 +7,7 @@ R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));C=json.load(open(R
 N,PH,TEL=C['name'],C['phone_display'],C['phone_e164'];WA=C['whatsapp_e164'].lstrip('+');LIVE=os.environ.get('LIVE_URL','');D=(LIVE or C['domain']).rstrip('/')
 TOWN=C['town'];IN=' in '+(C.get('cover') or TOWN) if C.get('cover') or TOWN else '';TODAY=datetime.date.today().isoformat()
 P={'':'Home','breakdown-recovery':'Breakdown','accident-recovery':'Accident','car-van-transport':'Transport','areas-we-cover':'Areas','contact':'Contact'}
-NAV={'':'Home','services':'Services','breakdown-recovery':'Breakdown','services/scrap-my-car':'Scrap My Car','areas-we-cover':'Areas We Cover','contact':'Contact','sitemap':'Sitemap'}
+NAV={'':'Home','services':'Services','breakdown-recovery':'Breakdown','services/scrap-my-car':'Scrap My Car','areas-we-cover':'Areas We Cover','guides':'Guides','contact':'Contact','sitemap':'Sitemap'}
 FULL={'breakdown-recovery':'Breakdown Recovery','accident-recovery':'Accident Recovery','car-van-transport':'Vehicle Transport','areas-we-cover':'Areas We Cover','contact':'Contact','privacy':'Privacy','safiullah':'Safiullah','sitemap':'Sitemap'}
 import hashlib;VER=hashlib.md5(b''.join(open(R+'/site/assets/site.'+x,'rb').read() for x in('css','js'))).hexdigest()[:8]
 AUTH=C['author'];CRUMB={};PLACE={};NICE=datetime.date.today().strftime('%-d %B %Y')
@@ -89,7 +89,8 @@ def phead(slug,h1,lede,img='truck-dusk',alt='',w=1600,h=1067):
     if slug!='privacy': t+=f'<div class="acts">{callb("big")}{wab()}</div>'+BY()
     return f'<section class="hero sub">{pic(img,alt,"100vw",w,h,True)}<div class="wrap">{t}</div></div></section>'
 
-def page(slug,title,desc,body,fq=(),service=None):
+def page(slug,title,desc,body,fq=(),service=None,ld=None):
+    x=ld;x and x.pop('@id',None);i=body.rfind('<section class="dark end">');body=body[:i]+gband(slug)+body[i:] if i>0 else body
     canon=f'{D}/{"" if not slug else href(slug)}' if D else ''
     biz={"@type":"AutomotiveBusiness","@id":(D or '')+"/#business","name":N,"telephone":TEL,"description":"24/7 vehicle recovery and transport"+IN+": breakdown and accident recovery, jump starts, tyre changes, fuel delivery, winch outs, scrap car collection and long distance recovery.","openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"00:00","closes":"23:59"},
       "contactPoint":{"@type":"ContactPoint","telephone":TEL,"contactType":"customer service","availableLanguage":"en"}}
@@ -107,6 +108,7 @@ def page(slug,title,desc,body,fq=(),service=None):
         if slug=='services/scrap-my-car': sv["offers"]={"@type":"Offer","name":"Free collection on every car we scrap","availability":"https://schema.org/InStock"}
         if D: sv["url"]=canon
         g.append(sv)
+    if x: g.append(x)
     if fq: g.append({"@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q,a in fq]})
     if slug and D: g.append({"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":D+'/'}]+[{"@type":"ListItem","position":i+2,"name":n,"item":f'{D}/{href(s)}'} for i,(s,n) in enumerate(trail(slug))]})
     ld=json.dumps({"@context":"https://schema.org","@graph":g},ensure_ascii=False).replace('<','\\u003c')
@@ -122,7 +124,7 @@ def page(slug,title,desc,body,fq=(),service=None):
 <meta name="claude:search" content="Website for a UK vehicle recovery company, covering breakdown and accident recovery, roadside help and vehicle transport. Visitors call, message on WhatsApp or send a map pin. AH Breakdown Recovery covers Greater Manchester and surrounding towns 24/7, with a page for each service, suburb, motorway and postcode area, and free collection on cars it scraps. Black and blue design with condensed capitals, the company's own truck, a request form, a problem picker and a floating WhatsApp button.">
 <meta name="description" content="{e(desc)}">
 <meta name="theme-color" content="#0c0a12">
-{og}<meta property="og:type" content="website">
+{og}<meta property="og:type" content="{"article" if slug.startswith("guides/") else "website"}">
 <meta property="og:site_name" content="{N}">
 <meta property="og:title" content="{e(title)}">
 <meta property="og:description" content="{e(desc)}">
@@ -151,7 +153,7 @@ def page(slug,title,desc,body,fq=(),service=None):
 <footer><div class="wrap"><div class="g">
 <div><img src="./assets/img/logo-on-dark.svg" alt="" width="315" height="64"><p>Breakdown recovery, accident recovery and vehicle transport{IN}, 24 hours a day.</p></div>
 <div><h3>Services</h3><ul>{li(["breakdown-recovery","accident-recovery","car-van-transport","services/scrap-my-car","services/jump-starts","services/motorway-assistance","services"])}</ul></div>
-<div><h3>Explore</h3><ul>{li(["areas-we-cover","sitemap","contact","safiullah"])}</ul></div>
+<div><h3>Explore</h3><ul>{li(["guides","areas-we-cover","guides/breakdown-quiz","guides/dashboard-warning-lights","sitemap","contact","safiullah"])}</ul></div>
 <div><h3>Get in touch</h3><ul><li><a href="tel:{TEL}">{PH}</a></li><li><a href="{WALINK}">WhatsApp</a></li></ul></div>
 </div><div class="fine"><span>© {TODAY[:4]} {N}</span><a class="credit" href="https://webspires.co.uk" target="_blank" rel="noopener">Developed with <svg viewBox="0 0 24 24" role="img" aria-label="love"><path fill="currentColor" d="M12 21S3 14.600 3 8.700A4.700 4.700 0 0 1 12 6.800a4.700 4.700 0 0 1 9 1.900C21 14.600 12 21 12 21z"/></svg> by <b>Webspires</b></a><a href="./privacy.html">Privacy</a><a href="./sitemap.html">Sitemap</a></div></div></footer>
 <div class="bar">{callb(label="Call").replace(f"Call {PH}",f"{PH}")}<a class="btn ghost" href="./index.html#find-me">{ic("pin")}<span>Location</span></a></div>
@@ -165,6 +167,7 @@ def page(slug,title,desc,body,fq=(),service=None):
     open(f,'w').write(doc);PAGES.append((slug,title,desc,tuple(fq)))
 
 exec(open(R+'/src/silo.py').read())
+exec(open(R+'/src/guides.py').read())
 # ───────────── Home
 hf=[("What does AH Breakdown Recovery do?",f"We recover and transport vehicles{IN}, 24 hours a day. That includes breakdown and accident recovery, jump starts, tyre changes, fuel delivery, winch outs, car scrapping with free collection, dealer and auction collections, and long distance recovery. Call {PH} to arrange it."),
 ("Are you open at night and at weekends?",f"Yes. We're open 24 hours a day, 365 days a year, including bank holidays. Call or WhatsApp {PH}."),
@@ -366,6 +369,7 @@ phead('privacy','Privacy','What happens to your details when you use this websit
 open(OUT+'404.html','w').write(open(OUT+'privacy.html').read().split('<main id="main">')[0].replace(f'<title>Privacy | {N}',f'<title>Page not found | {N}').replace('<meta name="description"','<meta name="robots" content="noindex">\n<meta name="description"',1)+f'<main id="main"><section class="dark"><div class="wrap"><h1>That page has moved on</h1><p class="lede" style="margin:20px 0 30px">If you need recovery, just call. Otherwise, head back to the <a href="./index.html">home page</a>.</p>{callb("big")}</div></section></main>'+open(OUT+'privacy.html').read().split('</main>')[1])
 
 silo()
+guides()
 sitemap()
 pages=[p[0] for p in PAGES]
 bots='User-agent: *\nAllow: /\n'+(f'\nSitemap: {D}/sitemap.xml\n' if D else '')

@@ -71,6 +71,57 @@
     sync();
   }
 
+  // Guides: pressed state helper, warning lights, stopping distance, quiz, search, contents list
+  const press = (box, b) => box.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  const lamps = document.querySelector('.lamps');
+  if (lamps) lamps.querySelector('.flt').addEventListener('click', e => {
+    const b = e.target.closest('button'); if (!b) return;
+    press(lamps, b); lamps.querySelectorAll('li').forEach(li => { li.hidden = b.dataset.f !== 'all' && li.dataset.c !== b.dataset.f; });
+  });
+  const stop = document.getElementById('stop');
+  if (stop) {
+    const T = {20: [6, 6], 30: [9, 14], 40: [12, 24], 50: [15, 38], 60: [18, 55], 70: [21, 75]}, sp = stop.querySelector('input');
+    let m = 1;
+    const draw = () => {
+      const [t, b] = T[sp.value], tot = (t + b) * m, max = m === 10 ? 960 : 192, pc = v => v / max * 100 + '%', br = tot - t;
+      stop.querySelector('#spv').textContent = sp.value + ' mph';
+      const th = stop.querySelector('.th'), bk = stop.querySelector('.br');
+      th.style.width = pc(t); bk.style.left = pc(t); bk.style.width = pc(br); stop.querySelector('em').style.left = 'max(54px,' + pc(tot) + ')';
+      stop.querySelector('.out').innerHTML = '<b>' + (m === 1 ? '' : m === 2 ? 'At least ' : 'Up to ') + tot + ' metres</b> to stop. That\'s about ' + Math.round(tot / 4) + ' car lengths' + (m === 1 ? ': ' + t + ' metres thinking, ' + b + ' metres braking.' : m === 2 ? ', at least double the dry distance.' : ', up to ten times the dry distance.');
+    };
+    sp.addEventListener('input', draw);
+    stop.querySelector('.flt').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { m = +b.dataset.m; press(stop, b); draw(); } });
+    draw();
+  }
+  const quiz = document.getElementById('quiz');
+  if (quiz) quiz.addEventListener('change', e => {
+    const f = e.target.closest('fieldset'), L = f.querySelectorAll('label'), a = +f.dataset.a, v = +e.target.value;
+    L[a].classList.add('yes'); if (v !== a) L[v].classList.add('no'); f.dataset.r = v === a ? 1 : 0;
+    f.querySelectorAll('input').forEach(i => { i.disabled = true; }); f.querySelector('.why2').hidden = false;
+    const all = quiz.querySelectorAll('fieldset'), done = quiz.querySelectorAll('[data-r]').length, ok = quiz.querySelectorAll('[data-r="1"]').length;
+    quiz.querySelector('.score').textContent = done < all.length ? ok + ' right so far, ' + (all.length - done) + ' to go.' : 'You got ' + ok + ' out of ' + all.length + '. ' + (ok === all.length ? 'You could teach this.' : ok > 5 ? 'Good going. Read the ones you missed.' : 'Worth a read of the guides below.');
+  });
+  const gq = document.getElementById('gq');
+  if (gq) {
+    const box = document.querySelector('.gf .flt'); let c = 'all';
+    const run = () => {
+      const w = gq.value.trim().toLowerCase().split(/\s+/).filter(Boolean); let n = 0;
+      document.querySelectorAll('.gsec').forEach(s => {
+        let h = 0; s.querySelectorAll('.gc').forEach(g => { const ok = (c === 'all' || g.dataset.g === c) && w.every(x => g.dataset.q.includes(x)); g.hidden = !ok; h += ok; });
+        s.hidden = !h; n += h;
+      });
+      document.querySelector('.gf .fnote').textContent = w.length || c !== 'all' ? (n ? n + (n === 1 ? ' guide' : ' guides') : 'Nothing on that yet. Try another word, or call and ask.') : '';
+    };
+    gq.addEventListener('input', run);
+    box.addEventListener('click', e => { const b = e.target.closest('button'); if (b) { c = b.dataset.f; press(box, b); run(); } });
+    run();
+  }
+  const toc = document.querySelectorAll('.toc a');
+  if (toc.length && 'IntersectionObserver' in window) {
+    const io = new IntersectionObserver(es => es.forEach(x => { if (x.isIntersecting) toc.forEach(a => a.classList.toggle('on', a.hash === '#' + x.target.id)); }), {rootMargin: '-15% 0px -70%'});
+    document.querySelectorAll('.prose h2[id]').forEach(h => io.observe(h));
+  }
+
   // Search box on Areas We Cover and the sitemap
   const find = document.getElementById('find');
   if (find) {

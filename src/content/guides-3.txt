@@ -1,0 +1,288 @@
+@history-of-vehicle-recovery|Six men, one creek and a Cadillac: how the tow truck was born|History of the Tow Truck: From 1916 to Today|trade|truck-dusk|flatbed
+D: How a car in a creek led to the first tow truck in 1916, and how vehicle recovery in Britain grew up with the motorways.
+L: The tow truck exists because a man in Tennessee spent a very long day pulling a friend's Ford out of the water.
+T: Ernest Holmes built the first tow truck in Chattanooga in 1916. | He mounted it on a Cadillac. | Britain's first motorway opened near Preston in 1958.
+## The creek
+In 1916, a Model T Ford ended up in a creek near Chattanooga, Tennessee. Its owner called a garage man named Ernest Holmes. As the story is told, it took him, half a dozen helpers, ropes and blocks about eight hours to get it out.
+Holmes went back to his workshop convinced there was a better way. He bolted a crane, pulleys and chain to the back of a 1913 Cadillac. It worked. He applied for a patent and started building them for other garages.
+Chattanooga now has a museum of towing, not far from where his company began.
+## Before that
+Early motorists carried tools, spares and patience. When those ran out, they found a farmer with a horse. "Get a horse!" was a real insult shouted at stranded drivers, and it was often good advice.
+## A British timeline
+| Year | What happened
+| 1897 | The club that became the RAC is founded
+| 1905 | The Automobile Association is founded
+| 1934 | Percy Shaw of Halifax patents the cat's eye road stud
+| 1958 | Britain's first motorway, the Preston Bypass, opens. It's now part of the M6
+| 1959 | The first section of the M1 opens
+| 1960 | The MOT test begins, for cars ten years old or more
+| 1965 | A 70 mph limit is tried on motorways, and later made permanent
+| 1983 | Front seat belts become compulsory to wear
+## Our own corner of it
+Two of those happened on our doorstep. The Preston Bypass was shut within weeks of opening because frost had damaged the surface. The cat's eye was invented just over the Pennines, and it still guides drivers over the tops tonight.
+## From hook to flatbed
+Early trucks lifted one end of a car and dragged the rest. That was fine when cars had simple gearboxes and steel bumpers. Then came front-wheel drive, automatics, plastic bumpers, low sports cars and 4x4s, and dragging began to break things.
+So the hook gave way to the wheel lift, which holds the car by its tyres, and then to the sliding flatbed, which carries the whole car. Electric cars have made the flatbed more important still.
+> A century later, the idea is the same as it was in the creek: use a machine, so six people don't have to.
+Q: Who invented the tow truck? :: Ernest Holmes Sr., a garage owner in Chattanooga, Tennessee. He built it in 1916 on a 1913 Cadillac. | What was the first motorway in Britain? :: The Preston Bypass in Lancashire. It opened in December 1958 and is now part of the M6. | When were flatbed recovery trucks introduced? :: They came in gradually, as cars became harder to tow on two wheels. Today they're the usual choice for cars.
+R: types-of-recovery-truck, recovery-jargon, how-cars-are-loaded | services, safiullah
+S: International Towing Museum=https://towingmuseum.com/about-the-museum/ | Chattanooga Times Free Press=https://www.timesfreepress.com/news/2016/oct/01/chattanoogas-holmes-family-invented-tow-truck/
+
+@types-of-recovery-truck|Spotter's guide to recovery trucks|Types of Recovery Truck Explained|trade|on-flatbed|flatbed
+D: Flatbed, spec lift, crane or heavy wrecker? What each kind of recovery truck does, and which one your vehicle needs.
+L: Once you know what you're looking at, you'll never see just "a tow truck" again.
+T: Most cars travel best on a flatbed. | A crane is for cars that can't roll or be reached. | Lorries need a different class of truck altogether.
+## The five you'll see most
+| Truck | How to spot it | Best for
+| Tilt and slide | Flat deck that slides back and tips down | Cars, vans, non-runners, low cars
+| Beavertail | Fixed deck with a sloping tail and ramps | Cars that roll, planned moves
+| Spec lift | Short truck with a folding T-shaped arm | Tight spaces and car parks
+| Crane truck | Folding arm behind the cab | Cars with no wheels, or over a wall
+| Heavy wrecker | Several axles and a huge boom | Lorries, buses and coaches
+Many trucks combine two. A flatbed often has a spec lift at the back, so it can carry one car and lift a second.
+## Why flatbeds took over
+Everything's off the ground. There's no wear on the gearbox, no damage to a car with a broken wheel, and no need for anyone to steer. For electric cars and most 4x4s, it's often the only method the maker allows.
+## What a spec lift is for
+It can get into places a flatbed can't. It slides under two wheels, lifts them by the tyres and drives away with the other two rolling. In a low multi-storey car park, that can be the only way out.
+> Multi-storeys are often signed at about 2 metres. Many recovery trucks are taller than that before anything is loaded.
+## The one you hope you never need
+A heavy wrecker can lift the front of a loaded lorry or pull one back on to its wheels. Crews may use air cushions to raise a trailer without tearing it. It's slow, careful work, and it's why a lorry on its side can shut a road for hours.
+## Help us send the right one
+Tell us four things: what the vehicle is, whether the wheels turn, how tall it is, and how much room there is around it. That's what decides the truck.
+Q: What is a tilt and slide truck? :: A flatbed whose deck slides backwards and tips until its end meets the road. The car is winched up a shallow slope, which suits low and damaged cars. | What does spec lift mean? :: It's short for spectacle lift, after the frame that holds two wheels, a bit like a pair of glasses. | Can a normal recovery truck move a motorhome? :: Some can, but length, height and weight all matter. Have those figures ready when you call.
+R: how-cars-are-loaded, history-of-vehicle-recovery, recovery-jargon | car-van-transport, services/van-commercial-recovery
+
+@how-cars-are-loaded|What happens to your car on the truck|How Cars Are Loaded on a Recovery Truck|trade|chains|winch
+D: Step by step: how a car is winched, strapped and secured on a recovery truck, what the straps go round, and how to get yours ready.
+L: It takes a few minutes and looks simple. Every step is there to stop something going wrong.
+T: The winch pulls from the tow eye, not the bumper. | Straps hold the wheels, so the suspension can still move. | Photos before loading protect everyone.
+## Step by step
+1. **Look.** The driver checks the ground, the traffic, overhead cables and the car. Can it roll, steer and brake?
+2. **Record.** Photos of the car's condition and existing damage.
+3. **Line up.** The truck is placed so the pull is as straight as possible.
+4. **Attach.** The winch goes to the car's screw-in towing eye or another strong point.
+5. **Pull.** Slowly, with the car in neutral, the handbrake off and nobody in the line of the cable.
+6. **Strap.** Each strap goes over or around a wheel and is ratcheted down to the deck.
+7. **Check.** Handbrake on, nothing loose, height noted. Straps are checked again after a short distance.
+## Why the wheels?
+If you strap a car down by its body, its suspension bounces and the straps go slack and tight all the way. Strap the wheels and the car sits still while its springs do their job.
+## When the car won't co-operate
+| Problem | Way round it
+| Locked wheels or a stuck handbrake | Plastic skates under the tyres
+| Stuck in park | Manual gearbox release, or skates
+| Missing wheel | Dolly, skates or a crane
+| Very low front | Longer ramps or wooden boards to ease the angle
+| No key, steering locked | Skates, and extra time
+## Never stand near a tight cable
+> A winch cable under load stores a lot of energy. If it breaks, it whips. Stand well back and to the side.
+That's why the driver may be firm with you about where to stand. It isn't rudeness.
+## Getting yours ready
+- Find the towing eye. It's usually with the spare wheel or in the tool kit.
+- Leave the key, and say if there's a trick to it.
+- Take out valuables and anything loose.
+- Mention anything unusual: lowered, modified, leaking, or a handbrake that sticks.
+Q: Will a recovery truck scratch my car? :: Loading done properly shouldn't mark it. Photos are taken first so everyone agrees on its condition. Tell the driver about a low bumper or side skirts. | Can you recover a car without the keys? :: Often yes, with skates under any locked wheels. It takes longer, and we'll need to know that you're entitled to have it moved. | Should my car be in gear on the truck? :: The driver will set it once it's loaded, usually with the handbrake on. The straps do the real work.
+R: types-of-recovery-truck, automatic-4x4-towing, electric-car-breakdown | car-van-transport, services/winch-outs
+
+@recovery-jargon|Recovery jargon, translated|Vehicle Recovery Glossary: Terms Explained|trade|worker|list
+D: Spec lift, snatch block, casualty, live lane: plain English meanings for the words recovery drivers, police and garages use.
+L: If the driver says your casualty needs skates because it's locked up, don't worry. Nobody's hurt.
+T: "Casualty" means the vehicle, not you. | "Live lane" means traffic is still using it. | "Non-runner" only means it won't start.
+## The words you'll hear
+{tool:glossary}
+## Two that confuse people
+**Casualty.** In the trade, it's the broken-down vehicle. If you hear "one casualty, on its wheels" over the radio, that's your car.
+**Recovery or roadside.** Roadside assistance tries to fix the car where it is. Recovery takes it somewhere else. Many callouts start as one and end as the other.
+## Say it your way
+You don't need any of these words to ring us. "It's gone bang and there's a puddle" is a perfectly good description.
+Q: What does non-runner mean? :: A vehicle whose engine doesn't start or run. It may still roll and steer, which makes it much easier to load. | What is a snatch block? :: A pulley that changes the direction of a winch cable, or doubles its pulling power. | What does ATF mean when scrapping a car? :: Authorised treatment facility. It's a site licensed to scrap vehicles properly.
+R: types-of-recovery-truck, how-cars-are-loaded, history-of-vehicle-recovery | services, services/scrap-my-car
+
+@passing-a-recovery-truck|How to pass a recovery truck at work|How to Pass a Recovery Truck Safely on the Road|trade|truck-dusk|motorway
+D: What flashing amber lights mean, why some recovery trucks now have red ones, and how to pass roadside workers without putting them at risk.
+L: Somebody is working a few feet from the white line. For the next hundred metres, you're part of keeping them safe.
+T: See lights ahead? Mirrors, ease off, make room. | Move over a lane if you can do it safely. | Look at the road, not at the wreck.
+## What the lights mean
+**Amber** means a slow or stationary vehicle, such as a recovery truck, gritter or traffic officer. The Highway Code says to approach with caution.
+**Red** at the back of a recovery truck is newer. In 2023 the Government said it would allow recovery operators to use rear-facing red flashing lights, because drivers had grown used to amber. An operator needs a special order before fitting them, and they're only for when the truck is stopped or barely moving.
+**Blue** means the emergency services.
+## Five seconds of good driving
+1. Check your mirrors as soon as you see the lights.
+2. Ease off early, so the driver behind has time to react.
+3. Move out a lane if it's clear.
+4. If you can't move over, slow down and leave as much room as you can.
+5. Don't speed up until you're well past.
+## Why it matters to the person in orange
+At 70 mph you cover about 31 metres every second. Look at your phone for two seconds and you've passed the truck, the car and the driver without seeing any of them.
+> Air matters too. A lorry passing close can rock a truck and push a person off balance.
+## Don't look at the crash
+Rubbernecking causes the second accident. The Highway Code says not to slow down unnecessarily when passing an incident, and to focus on the road ahead. Slow down for people working near you, not for a look at the other carriageway.
+## If it's you being recovered
+Stay behind the barrier until the driver asks you to move. Don't walk out to help. Get into the cab on the side away from traffic.
+Q: Do I legally have to move over for a recovery truck? :: There's no specific move over law in Great Britain like there is in the United States. The Highway Code tells you to approach amber lights with caution, and you must obey lane closures. | Can recovery trucks use red lights? :: Only at the rear, only with a special order, and only when stopped or moving very slowly. | Can a recovery truck drive on the hard shoulder? :: They may need to in order to reach a breakdown, usually with the agreement of the police or National Highways.
+R: how-a-crash-is-cleared, smart-motorways, stopping-distances | services/motorway-assistance, motorways
+S: Highway Code rule 225=https://www.gov.uk/guidance/the-highway-code/road-users-requiring-extra-care-204-to-225 | RAC, October 2023=https://www.rac.co.uk/drive/news/motoring-news/breakdown-recovery-vehicles-permitted-to-use-red-flashing-lights/
+
+@choosing-a-recovery-company|How to spot a good recovery company (and a bad one)|How to Choose a Vehicle Recovery Company|trade|on-flatbed|key
+D: The questions to ask before you hand over your keys, the warning signs to walk away from, and what to do if a truck you didn't call turns up.
+L: You're stressed, it's raining, and someone wants your keys. These are the questions to ask first, including when it's us.
+T: Agree the job and the destination before loading. | Be wary of trucks you didn't call. | Get a name, a number and it in writing.
+## Ask these on the phone
+1. What's your company name, and what number can I ring back?
+2. What will it cost, and what could change that?
+3. Where exactly will my car go tonight?
+4. What truck are you sending, and will it suit my car?
+5. How long, honestly?
+A good answer to the last one may be "I'll know once I've checked with the driver". A bad one is "five minutes" every time.
+## The truck you didn't call
+After a crash, a recovery truck sometimes appears before you've rung anyone. It may be genuine, sent by the police or National Highways. It may also be somebody who listens out for accidents and hopes you won't ask questions.
+- Ask who sent them, and check with the officer if one is there.
+- Don't hand over your keys until you're sure.
+- Don't sign anything you haven't read. It could commit you to storage, hire or repairs.
+> "We'll sort everything, just sign here" is a reason to slow down.
+## Good signs
+- They ask questions before they answer yours.
+- They take photos of the car before touching it.
+- The truck has a name on it, and it matches the one you rang.
+- They write down where the car is going.
+- They tell you if a cheaper or simpler option would do.
+## Standards you may see mentioned
+**PAS 43** is a published specification for the safe working of breakdown and recovery operations. **NHSS 17** is a National Highways sector scheme for recovery on controlled roads. If a company says it holds either, ask to see the certificate, and check that it's current.
+## Before they drive away
+Get the driver's name, the destination, and a number that someone answers. Take a photo of your car on the truck. It takes ten seconds, and it ends most arguments before they begin.
+Q: Can I choose who recovers my car after an accident? :: Usually yes, if the police aren't dealing with it. If the vehicle is causing danger or an obstruction, the police can have it removed and choose the operator. | Should I pay before the car is loaded? :: Agree the total and what it covers first. How and when you pay is up to you and the company, but get a receipt. | What if I've already signed something? :: Read it, take a photo of it and ring the company to ask what it covers. Citizens Advice can help if you feel you were misled.
+R: after-a-crash, breakdown-alone-at-night, how-cars-are-loaded | contact, accident-recovery
+
+@breakdown-myths|Twelve breakdown myths that need towing away|12 Car Breakdown Myths: True or False?|trade|bonnet|breakdown
+D: Is it safer to stay in the car? Can you top up a hot radiator? Does revving help a flat battery? Twelve common breakdown myths, checked.
+L: Everyone's uncle knows one of these. Some are harmless. A few could hurt you.
+T: Staying in the car on a hard shoulder isn't safer. | A car that's cooled down isn't fixed. | Hazard lights don't make parking legal.
+## Myths that can hurt you
+**1. "Stay in the car on the hard shoulder, it's safer."** False. Get out on the left and stand behind the barrier. Stay in only if you can't get out safely.
+**2. "Put a triangle out on the motorway."** False. The Highway Code says never to use one there. The walk is too dangerous.
+**3. "Take the radiator cap off to cool it down."** False. The coolant is under pressure and can scald you badly.
+**4. "I'll quickly change the wheel on the hard shoulder."** False. Lorries pass within arm's reach. Get clear and call.
+## Myths that can hurt your car
+**5. "It's cooled down, so it's fine now."** False. Whatever made it overheat is still there.
+**6. "Petrol in a diesel is OK if you top it up."** Risky. Drain it, and don't start it.
+**7. "Any car can be towed in neutral."** False. Many automatics, 4x4s and electric cars can't.
+**8. "Keep turning it over, it'll catch."** Usually false. You'll flatten the battery and overheat the starter.
+## Myths that waste your time
+**9. "A jump start fixes a flat battery."** Half true. It starts the car. It doesn't fix a tired battery or a bad alternator.
+**10. "Hazard lights mean I can stop anywhere."** False. They warn people. They don't change parking rules.
+**11. "Electric cars can't be recovered."** False. They travel on a flatbed like anything else.
+**12. "You need breakdown cover to get help."** False. You can ring a recovery company directly.
+## One that's true
+> "It always breaks down when you're late." We can't prove it, but we're not arguing.
+Q: Is it illegal to stay in your car on the hard shoulder? :: It isn't a specific offence, but the advice is to get out on the left and wait behind the barrier unless it's unsafe to leave. | Does tapping the starter motor work? :: Sometimes, briefly, on a worn starter. It means the starter needs replacing, and it's not something to try beside traffic. | Does turning off the air con help an overheating engine? :: Yes, a little. Putting the heater on hot helps too. Neither fixes the fault, so still stop.
+R: breakdown-quiz, first-ten-minutes, engine-overheating | breakdown-recovery, services/jump-starts
+S: Highway Code rules 276 and 277=https://www.gov.uk/guidance/the-highway-code/breakdowns-and-incidents-274-to-287
+
+@moving-a-car-without-mot|How to move a car with no MOT or tax|Moving a Car With No MOT or Tax: What's Legal|own|on-flatbed|flatbed
+D: When you can legally drive without an MOT, what SORN allows, and how to move a car that can't be on the road at all.
+L: There are only a couple of trips you're allowed to make without an MOT. For everything else, the car needs carrying.
+T: No MOT: only to a booked test or a repair. | SORN: only to a booked test. | On a truck, the car isn't being driven.
+## No MOT
+GOV.UK says you can't drive or park a car on the road once its MOT has run out. The only exceptions are driving it:
+- to or from somewhere to be repaired
+- to an MOT test you've already booked
+It still has to be safe. If the car is dangerous, having a booking doesn't make it legal.
+## Declared off the road (SORN)
+A car with a SORN must be kept off public roads: in a garage, on a drive or on private land. You can only drive it on the road to or from a pre-booked MOT or other test. Parking it on the street, even with cover over it, breaks the rule.
+## At a glance
+| You want to | Drive it? | Carry it?
+| Get to a booked MOT, car is safe | Yes | Yes
+| Get to a booked MOT, car is unsafe | No | Yes
+| Move house with a SORN car | No | Yes
+| Collect a project car you've bought | Not without tax and an MOT | Yes
+| Tow it on a rope | Not without tax and an MOT | Yes
+## Why a truck solves it
+A car carried completely off the ground isn't being used on the road. It's cargo. So it doesn't need its own tax or MOT for the trip.
+> Be careful with a rope or an A-frame. The car's wheels are on the road, so it needs to be legal in its own right.
+## Before we collect it
+1. Pump the tyres up, even if only for an hour.
+2. Check whether the handbrake has stuck on. It often does after a long rest.
+3. Find the key, even if the car's dead.
+4. Clear a route wide enough for a truck to line up.
+5. Tell us if a wheel is missing or it's sunk into soft ground.
+Q: Can I drive to an MOT without tax? :: Yes, if the test is booked in advance and the car is roadworthy. Keep proof of the booking with you. | Can a SORN car be moved on a trailer or truck? :: Yes. It's being carried, not driven. Make sure there's somewhere off the road to put it at the other end. | Does a SORN pass to the new owner? :: No. When you buy a car that's off the road, you need to make your own SORN or tax it.
+R: automatic-4x4-towing, repair-or-scrap, how-cars-are-loaded | car-van-transport, services/dealer-auction-collections
+S: GOV.UK, when to get an MOT=https://www.gov.uk/getting-an-mot/when-to-get-an-mot | GOV.UK, SORN=https://www.gov.uk/sorn-statutory-off-road-notification
+
+@repair-or-scrap|Repair it, sell it or scrap it?|Repair or Scrap My Car? How to Decide|own|chains|scrap
+D: An honest way to decide whether a broken car is worth fixing, plus what the law says about scrapping and telling DVLA.
+L: The heart says fix it. The garage says a number. Here's a fair way to settle it between them.
+T: Compare the repair with what the car's worth once fixed. | Think about the next bill, not just this one. | Scrapped it? Tell DVLA or risk a fine.
+## Five questions
+1. What would it sell for if it were fixed?
+2. Is the repair more than half of that?
+3. What else is coming? Tyres, clutch, timing belt, rust?
+4. How many times has it let you down this year?
+5. What would you drive instead?
+If the answers to two, three and four are all bad, you already know.
+## A quick guide
+| What's wrong | Usually worth it? | Think about
+| Battery, alternator, starter | Yes | Wear parts, not a sign of the end
+| Clutch | Often | Depends on the rest of the car
+| Timing belt has snapped | It varies | The engine may be damaged inside
+| Head gasket | It varies | Was it driven while hot?
+| Gearbox failure | Often not on an older car | Used gearboxes are an option
+| Structural rust | Rarely | It tends to spread
+| Flood to seat level | Rarely | Electrical faults can appear for years
+## Get two opinions
+Ask what will happen if you don't do the repair, and which jobs are urgent. Ask to see the worn part. If the car is stuck at a garage, you can have it moved to another one for a second quote.
+## If you scrap it
+> The car must go to an authorised treatment facility. That's the law, and it protects you.
+1. Take off a private number plate first, if you want to keep it.
+2. Empty the car, including the bits under the seats.
+3. Hand over the V5C log book, but keep the yellow section for selling to the motor trade.
+4. Tell DVLA. You can be fined £1,000 if you don't.
+5. Keep your paperwork until DVLA confirms.
+You'll get a refund for any full months of tax left.
+## The easy part
+[We collect every car we scrap for free](services/scrap-my-car). It doesn't have to start or have an MOT, and you don't need to bring it anywhere.
+Q: When is a car not worth repairing? :: A common rule of thumb is when the repair costs more than half of what the car would be worth fixed, and more big jobs are on the way. | Can I scrap a car without the log book? :: Usually yes. You'll need to prove who you are, and you still have to tell DVLA. | What happens to a scrapped car? :: Fluids, battery and tyres are removed, useful parts may be reused, and the metal is recycled.
+R: is-it-safe-to-drive, moving-a-car-without-mot, ten-minute-checks | services/scrap-my-car, breakdown-recovery
+S: GOV.UK, scrapping your vehicle=https://www.gov.uk/scrapped-and-written-off-vehicles
+
+@ten-minute-checks|Ten minutes a month that could save you a call to us|Monthly Car Checks to Prevent a Breakdown|own|bonnet|list
+D: A simple monthly check for tyres, oil, coolant, lights, battery and wipers that catches common breakdowns before they happen.
+L: It's an odd thing for a recovery company to say, but we'd rather you didn't need us. Set a timer.
+T: Tyres, oil, coolant, lights, battery. | Do it cold, on level ground. | Write the readings down so you can spot a change.
+## The ten minutes
+1. **Tyres, three minutes.** Pressures when cold, against the figure in the door frame. Look for cuts and bulges. Tread must be at least 1.6 mm, and a 20p coin is a quick test: if you can see its outer band, get the tyre checked.
+2. **Oil, one minute.** Engine off and settled. Dipstick between the marks. Some cars show it on screen instead.
+3. **Coolant, one minute.** Between MIN and MAX, engine cold. If it keeps dropping, there's a leak.
+4. **Lights, two minutes.** Walk round with everything on. Use a shop window to check your brake lights.
+5. **Washers and wipers, one minute.** Top up. If they smear, replace them.
+6. **Battery, one minute.** White crust on the terminals? Slow starting? Both are clues.
+7. **Underneath, one minute.** Any fresh drips where it's been parked?
+> The most useful tool is a notebook. A tyre that's lost a little every month is telling you something.
+## Which check prevents what
+| Skip this | Risk this
+| Tyre pressure | Blowout, uneven wear, longer stopping
+| Oil level | Engine failure
+| Coolant level | Overheating
+| Battery | Not starting on a cold morning
+| Lights | A stop by the police, or worse, not being seen
+| Spare and locking nut key | A long wait for a simple puncture
+## Before a long trip
+Add three more: check the spare, find the locking wheel nut key, and make sure your phone charger works in the car. Fill up before the motorway, not on it.
+## Jobs you can't see
+Timing belts, brake fluid and gearbox oil have an age or mileage limit in the service book. A timing belt gives no warning. When it goes, it can take the engine with it.
+Q: How often should I check my tyre pressures? :: Once a month and before any long journey, when the tyres are cold. | What is the legal tyre tread depth in the UK? :: At least 1.6 mm across the central three-quarters of the tread, all the way round. | How long does a car battery last? :: Around five years is common. Short trips and cold weather shorten it.
+R: dashboard-warning-lights, flat-tyre-guide, winter-breakdown-kit | services/jump-starts, services/tyre-changes
+
+@breakdown-quiz|Would you know what to do? Take the breakdown quiz|Breakdown Quiz: Would You Know What to Do?|own|truck-dusk|breakdown
+D: Eight quick questions on breakdowns, crashes and motorway safety. Answer them and see the reason behind each one. No sign-up.
+L: Eight questions, two minutes, and nobody's watching. See if you'd make the safe choice every time.
+T: Eight questions. | Every answer is explained. | No email, no sign-up.
+## Ready?
+{tool:quiz}
+## If you got some wrong
+Good. That's cheaper here than on the M60. The [first ten minutes](guides/first-ten-minutes) guide covers most of it, and [stopping distances](guides/stopping-distances) explains the one that catches nearly everyone.
+## Try it on someone else
+Send it to whoever in your house has just passed their test, and to whoever passed thirty years ago. The rules have changed more than once since then.
+Q: Is the quiz based on the Highway Code? :: Yes. The safety answers follow the Highway Code and National Highways advice. | Do you keep my answers? :: No. It runs in your browser and nothing is sent to us. | Is this the same as the theory test? :: No, but some of the same rules come up. It's meant for all drivers, not just learners.
+R: breakdown-myths, first-ten-minutes, stopping-distances | breakdown-recovery, contact
+S: Highway Code=https://www.gov.uk/guidance/the-highway-code

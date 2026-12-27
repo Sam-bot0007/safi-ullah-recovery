@@ -1,0 +1,376 @@
+@after-a-crash|After a crash: a calm checklist for a bad moment|What to Do After a Car Accident UK: Step by Step|crash|chains|accident
+D: What to do after a car accident in the UK: check for injuries, what the law says you must swap, the photos to take and when to call the police.
+L: Your head will be racing. Work down this list one line at a time, and leave blame out of it.
+T: Stop. The law requires it if there's damage or injury. | Call 999 if anyone's hurt or the road is blocked. | Swap details, take photos, admit nothing.
+## The first minute
+1. Stop, and switch the engine off.
+2. Hazard lights on.
+3. Check yourself, then your passengers, then everyone else.
+4. If anyone is hurt, trapped or in danger, call 999.
+5. Move uninjured people somewhere safe, away from the vehicles.
+> Don't move an injured person unless they're in immediate danger, and don't take off a motorcyclist's helmet unless it's essential and you're trained to.
+## What the law says you must do
+If the collision caused damage or injury to another person, vehicle, animal or property, you must stop. You must give your name and address, the vehicle owner's name and address, and the registration number to anyone with good reason to ask.
+If you don't exchange details at the scene, you must report it to the police as soon as you reasonably can, and in any case within 24 hours. There are extra duties when someone is injured. They're set out in Highway Code rules 286 and 287.
+Hit a parked car and nobody's there? Leave your details on it, and report it.
+## Call the police when
+- Someone is hurt.
+- The road is blocked or dangerous.
+- The other driver left, or won't give details.
+- You think a driver has been drinking or taken drugs.
+- An animal such as a dog, horse, cow, sheep or pig has been hit.
+## Ten photos worth taking
+1. The whole scene from each direction
+2. The position of every vehicle before it's moved
+3. All the number plates
+4. The damage, close up
+5. The damage, from further back
+6. Road markings, signs and signals
+7. Skid marks or debris
+8. The weather and road surface
+9. Anything that blocked the view
+10. Your own dashboard, if there's a warning light
+Safety comes first. If traffic is moving around you, skip the photos.
+## What to say, and what not to
+Be polite, ask if they're all right, and stick to facts. Don't argue about who caused it, and don't agree that it was you. People say sorry out of kindness, and it can be remembered as something else.
+## Write it down that day
+Memory fades faster than you'd expect. Note the time, place, speed, weather, what you saw and what was said. Get names and numbers for any witnesses before they leave.
+Q: Do I have to call the police after every accident? :: No. If nobody is hurt, the road is clear and everyone has swapped details, you may not need to. If details weren't exchanged, report it within 24 hours. | Can I leave if there's no damage? :: Stop and check properly first. If there's no damage to anything or anyone, there's no duty to swap details, but it's sensible to do it anyway. | Can you collect my car from the scene? :: Yes, once the police are happy for it to be moved. If they've already arranged a truck, ask where it's going.
+R: is-it-safe-to-drive, how-a-crash-is-cleared, first-on-the-scene | accident-recovery, contact
+S: Highway Code rules 281 to 287=https://www.gov.uk/guidance/the-highway-code/breakdowns-and-incidents-274-to-287
+
+@how-a-crash-is-cleared|From 999 to moving traffic: how a crash is cleared|How a Road Accident Is Cleared: Behind the Cones|crash|truck-dusk|flatbed
+D: Who turns up after a serious crash, what they do in what order, and why a motorway can stay shut long after the vehicles have gone.
+L: From the queue, it looks as if nothing's happening. Up ahead, half a dozen jobs are being done in a strict order.
+T: People, then evidence, then vehicles, then the road. | Police can decide when vehicles move. | The road surface is often the last thing to fix.
+## Stage one: make it safe
+The first crew to arrive protects the scene. A vehicle is parked at an angle across the lanes to shield people working, and signs and cones go out. On motorways, overhead signs drop the limit and close lanes with a red X.
+## Stage two: people
+Paramedics treat the injured. If someone is trapped, the fire service works out how to cut or spread the car open around them, and that has to be done in step with the medics. Nothing else matters until this stage is finished.
+## Stage three: evidence
+For a minor bump, this takes minutes. For a serious or fatal crash, investigators treat the road as a scene to be recorded. They photograph, measure and scan it, and look at the vehicles exactly where they stopped.
+> This is the part drivers in the queue find hardest to understand. It can only be done once, and only before anything's moved.
+## Stage four: recovery
+Now the trucks come forward. The job depends on what's there:
+| What's on the road | What it usually takes
+| Car that still rolls | Winched on to a flatbed
+| Car with broken wheels or suspension | Skates, or a lifting crane
+| Car on its roof | Careful righting with straps, then loading
+| Van that has spilled its load | Load cleared by hand or machine first
+| Lorry on its side | Heavy recovery, air cushions or cranes, and a lot of time
+## Stage five: the road itself
+Fuel and oil have to be soaked up, and diesel can damage tarmac. Glass and metal are swept. Barriers are checked, and sometimes repaired on the spot because the road can't open without them.
+## Why the queue moves so slowly afterwards
+Traffic joins the back of a queue as fast as it leaves the front. A lane can be open for a good while before the last of the queue clears.
+## If you're in the queue
+- Leave a gap for emergency vehicles.
+- Switch off if you're stopped for a while.
+- Stay in your car unless you're told otherwise.
+- Don't film as you pass. It slows everyone down, and it causes more crashes.
+Q: Who decides when a crashed car can be moved? :: If the police are dealing with the scene, they do. Otherwise the driver or owner arranges it. | Can I get my belongings from my car? :: Ask the officer in charge or the recovery driver. If the car is being kept for an investigation, you may have to wait. | Why are motorways closed in both directions sometimes? :: It can be for an air ambulance landing, debris across the central barrier, or to give crews room to work.
+R: after-a-crash, types-of-recovery-truck, passing-a-recovery-truck | accident-recovery, services/van-commercial-recovery
+
+@is-it-safe-to-drive|It still drives. Should you?|Is My Car Safe to Drive After an Accident?|crash|bonnet|list
+D: Ten checks to make before driving a car that's been in a collision, the damage you can't see, and when it should go on a truck instead.
+L: A car can start, steer and look nearly normal, and still not be safe to drive home. Walk round it before you decide.
+T: Any leak, rubbing tyre or airbag: don't drive. | Lights and mirrors are legal requirements. | If you're unsure, treat it as a no.
+## Walk round it once
+Do this with the engine off, somewhere away from traffic.
+1. Look underneath. Is anything dripping?
+2. Are all the wheels straight, and is there a clear gap around each tyre?
+3. Are any tyres cut, bulging or losing air?
+4. Do the headlights, brake lights and indicators work?
+5. Are both number plates readable?
+6. Is the bonnet latched properly?
+7. Is anything hanging down or sharp?
+8. Can you see clearly through the windscreen?
+9. Do the doors and seat belts work?
+10. Has an airbag gone off?
+## Straight to the truck
+> If any of these apply, don't drive it, not even round the corner.
+- An airbag has gone off.
+- Fluid is leaking. Coolant, oil, brake fluid and fuel all count.
+- A wheel is at an odd angle, or the tyre rubs.
+- The steering pulls, feels loose or sits off centre.
+- There's a new noise, a burning smell or a red warning light.
+- The brake pedal feels soft or sinks.
+## The damage you can't see
+Bumpers are made of plastic that springs back. The metal behind them doesn't. A low-speed knock can bend a suspension arm, crack a radiator or upset the sensors that run the emergency braking and cruise control. The car may feel fine until you brake hard.
+## It's your responsibility
+Driving a car in a dangerous condition is an offence, and the driver is responsible, even if it was fine that morning. "I was only taking it home" isn't a defence.
+## Before it's collected
+Take out your valuables, child seats, dashcam and paperwork. Child seats that were in a crash usually need replacing, so check with the maker.
+Q: Can I drive with a damaged bumper? :: Only if it's secure, has no sharp edges, and doesn't cover the lights or number plate. If it's hanging or rubbing, no. | Can I drive after the airbags have gone off? :: No. The car can't protect you a second time, and a hit hard enough to set them off may have done other damage. | Is a cracked windscreen legal? :: It depends on the size and position. If the damage is in front of the driver or affects your view, don't drive until it's repaired.
+R: after-a-crash, repair-or-scrap, how-cars-are-loaded | accident-recovery, services/scrap-my-car
+
+@why-crashes-happen|Why crashes happen: what the 2025 figures say|UK Road Accident Statistics 2025: Causes Explained|crash|truck-dusk|accident
+D: What the latest Department for Transport figures say about crashes in Great Britain: the most common causes, the riskiest roads and the myths.
+L: Half of serious crashes have the same thing in common, and it isn't speed. Somebody didn't look properly.
+T: 1,538 people were killed on Britain's roads in 2025, down 4%. | Not looking properly was a factor in half of serious crashes. | Motorways carried 21% of traffic and had 6% of deaths.
+## The headline numbers
+In 2025, police in Great Britain recorded 1,538 deaths on the roads. That's 4% fewer than in 2024, and the lowest outside the pandemic years. The number of people killed or seriously injured went up slightly.
+Great Britain still has one of the lowest road death rates in the world for its population. That's no comfort to the families, about four every day, who get the news.
+## What police write down
+For each serious crash, officers can record the factors they think played a part. More than one can apply, so the figures add up to more than 100%.
+{tool:causes}
+The top one covers drivers, riders and pedestrians who looked and didn't see, or didn't look at all. It's twice as common as anything else on the list.
+## Speed decides how bad it is
+Speed appears in about a third of all recorded crashes, but in 52% of fatal ones. It isn't always what causes a crash. It's often what turns a crash into a death.
+Try the [stopping distance tool](guides/stopping-distances) and you can see why. At 30 mph you need 23 metres. At 40 you need 36.
+## Where it happens
+| Type of road | Share of traffic | Share of deaths
+| Rural roads | 45% | 60%
+| Urban roads | 34% | 34%
+| Motorways | 21% | 6%
+Motorways feel dangerous because everything is fast. But there are no oncoming cars, no crossroads and no parked vehicles. Country roads have all three, plus bends.
+Around half of all casualties happen at a junction or within 20 metres of one.
+## Who gets hurt
+Motorcyclists made up 25% of deaths in 2025 but only about 1% of traffic. Look twice for bikes at junctions. It's the most useful half second you'll spend on the road.
+## What to take from it
+- Look, then look again at junctions.
+- Slow down on country roads, where the limit isn't a target.
+- Put the phone where you can't reach it.
+- Leave a gap. Nobody can crash into space that isn't there.
+Q: What is the most common cause of car accidents in the UK? :: Not looking properly. Police recorded "ineffective observation" as a factor in 50% of fatal or serious crashes in 2025. | Are motorways the most dangerous roads? :: No. Per mile travelled they're the safest. In 2025 they carried 21% of traffic and had 6% of road deaths. | How many people die on UK roads each year? :: In Great Britain, 1,538 people died in 2025, according to the Department for Transport.
+R: stopping-distances, first-on-the-scene, after-a-crash | accident-recovery, motorways
+S: Department for Transport, Reported road casualties Great Britain 2025=https://www.gov.uk/government/statistics/reported-road-casualties-great-britain-final-results-2025
+
+@stopping-distances|See how far you'd travel before you stopped|Stopping Distances UK: Interactive Calculator|crash|truck-dusk|motorway
+D: Slide the speed and change the weather to see your stopping distance in metres and car lengths, based on the Highway Code figures.
+L: Most people guess far too short. Move the slider and see where you'd actually end up.
+T: 30 mph: 23 metres. 70 mph: 96 metres. | Wet roads: at least double. | Ice: up to ten times as far.
+## Try it
+{tool:stopping}
+These are the Highway Code's typical figures. Real distances depend on your tyres, brakes, load, the road and how awake you are.
+## Two distances added together
+**Thinking distance** is how far you go before your foot reaches the brake. It rises in step with speed: double the speed, double the distance.
+**Braking distance** is how far you go after that. It rises much faster. Double the speed and it's roughly four times as long.
+| Speed | Thinking | Braking | Total
+| 20 mph | 6 m | 6 m | 12 m
+| 30 mph | 9 m | 14 m | 23 m
+| 40 mph | 12 m | 24 m | 36 m
+| 50 mph | 15 m | 38 m | 53 m
+| 60 mph | 18 m | 55 m | 73 m
+| 70 mph | 21 m | 75 m | 96 m
+## The two-second rule
+You can't measure metres from the driver's seat, but you can count. Pick a sign or bridge. When the car in front passes it, say "only a fool breaks the two-second rule". If you reach it before you've finished, drop back.
+In the wet, say it twice. On ice, the gap may need to be ten times as long.
+## What makes it worse
+- Looking at a phone, even hands-free
+- Being tired, unwell or having had a drink
+- Worn or soft tyres
+- A heavy load, a trailer or a full car
+- Going downhill
+> If a car pulls into your gap, drop back and make another one. It costs you a couple of seconds.
+Q: What is the stopping distance at 30 mph? :: 23 metres on a dry road, according to the Highway Code. That's 9 metres thinking and 14 metres braking, or nearly six car lengths. | What is the stopping distance at 70 mph? :: 96 metres on a dry road, made up of 21 metres thinking and 75 metres braking. In the wet, allow at least double. | Do modern brakes make the figures out of date? :: Good brakes and tyres can shorten the braking part. They do nothing for the thinking part, which is all you.
+R: why-crashes-happen, winter-breakdown-kit, flooded-roads | accident-recovery, motorways
+S: Highway Code rule 126=https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158 | Highway Code rules 226 to 237=https://www.gov.uk/guidance/the-highway-code/driving-in-adverse-weather-conditions-226-to-237
+
+@first-on-the-scene|First on the scene: what to do if you see a crash|What to Do If You Witness a Car Accident|crash|worker|phone
+D: You've just seen a crash happen. How to help without becoming the next casualty, what to tell 999, and what to leave alone.
+L: You don't need to be a medic. Making the scene safe and calling it in properly is already a real help.
+T: Protect yourself first. | Tell 999 exactly where, how many and how bad. | Don't stop on a motorway to help. Call it in.
+## Should you stop at all?
+On a motorway, no. National Highways asks drivers not to stop to help, because it's too dangerous. Carry on to a safe place and report it. If there's a risk to life, call 999.
+On other roads, stop only if you can do it safely, well clear of the vehicles, with your hazards on.
+## If you do stop
+1. Look before you get out. Traffic, fire, fuel, cables, broken glass.
+2. Put on something bright.
+3. Ask drivers to switch off their engines, and nobody should smoke.
+4. Call 999.
+5. Move people who can walk to somewhere safe.
+6. Go to the quiet ones first. Someone shouting is breathing.
+## What 999 needs to hear
+- Where: road, direction, landmark or map pin
+- What: how many vehicles, and what kind
+- Who: how many people are hurt, and whether anyone's trapped or not breathing
+- Danger: fire, fuel, chemicals, or traffic still moving through
+Stay on the line. The call handler can talk you through first aid.
+## The simple first aid that counts
+> If someone isn't breathing, tell 999 straight away. They'll coach you through CPR while help is on the way.
+For heavy bleeding, press firmly on the wound with whatever clean cloth you have, and keep pressing. Keep people warm and keep talking to them.
+## What to leave alone
+- Don't move anyone who's injured unless they're in immediate danger.
+- Don't remove a motorcyclist's helmet unless it's essential and you know how.
+- Don't give anyone food or drink.
+- Don't go near a vehicle with orange hazard plates. Tell 999 what's on the plate from a distance.
+## Afterwards
+Give your name and number to a driver or the police. Save any dashcam footage that evening, because most cameras record over it. And be kind to yourself. Feeling shaken a day later is normal.
+Q: Do I have to stop if I see an accident? :: If you weren't involved, there's no general duty to stop. Calling 999 is still a real help. | Can I get into trouble for giving first aid? :: People who step in sensibly and in good faith are very unlikely to. Do what you're comfortable with and follow the 999 call handler. | What should I do with dashcam footage? :: Save a copy straight away and tell the police or the drivers involved that you have it.
+R: after-a-crash, how-a-crash-is-cleared, find-your-location | accident-recovery, services/motorway-assistance
+S: Highway Code rules 281 to 285=https://www.gov.uk/guidance/the-highway-code/breakdowns-and-incidents-274-to-287 | National Highways=https://nationalhighways.co.uk/road-safety/breakdowns/
+
+@find-your-location|"I'm on the motorway somewhere": how to find yourself|How to Find Your Location on a Motorway|road|truck-dusk|pin
+D: How to read blue driver location signs and marker posts, share a map pin and describe where you are when there's nothing around you.
+L: The road is covered in clues about where you are. Most drivers never learn to read them.
+T: Blue sign: read out all three lines. | Small post: read the numbers, follow the arrow to a phone. | No signs? Send a map pin.
+## The big blue signs
+Driver location signs stand at the side of many motorways, roughly every 500 metres. They have three lines:
+| Line | Example | Meaning
+| Top | M60 | The road
+| Middle | A | Which carriageway you're on
+| Bottom | 12.5 | Distance in kilometres from the start of the road
+Read out all three. That puts help on the correct side of the correct road, to within a few hundred metres.
+## The small posts
+Marker posts are about knee height, with a number, and stand every 100 metres. They also have an arrow pointing to the nearest emergency phone. Pick the phone up and it connects for free, and the operator can see where you are.
+## Using your phone
+1. Open your maps app and wait for the blue dot to settle.
+2. Press and hold on it to drop a pin.
+3. Share it by WhatsApp or text.
+Our [location button](contact) does the same in one tap, and writes the message for you.
+> Check the pin is on your side of the carriageway. On a motorway, the wrong side can mean a detour of several miles.
+## When there's no signal and no signs
+On country roads, think back:
+- What was the last village, pub or junction you passed?
+- Which way were you heading, and what's behind you?
+- Is there a number on a lamp post, a bus stop or a telegraph pole?
+- Is there a name on a farm gate or a bridge?
+Bridges often carry a small plate with an owner's name and a code.
+## Say it in this order
+Road, direction, nearest junction, then landmark. For example: "M62 eastbound, just past junction 19, next to a gantry." Start with the big things and work down.
+Q: What do the numbers on motorway marker posts mean? :: They give the distance in kilometres from the start of that motorway. Read out every digit. | What does the A or B on a blue location sign mean? :: It says which carriageway you're on, so help comes up the correct side. | How far apart are emergency phones on motorways? :: Roughly a mile apart on motorways with a hard shoulder, and there's one in every emergency area.
+R: smart-motorways, first-ten-minutes, breakdown-alone-at-night | services/motorway-assistance, motorways
+S: Highway Code rule 277=https://www.gov.uk/guidance/the-highway-code/breakdowns-and-incidents-274-to-287
+
+@smart-motorways|Smart motorways without the panic|Broken Down on a Smart Motorway? What to Do|road|worker|motorway
+D: What to do if you break down where there's no hard shoulder, how to use an emergency area, and what a red X really means.
+L: No hard shoulder doesn't mean no plan. It means knowing the plan before you need it.
+T: Aim for the next emergency area, marked by orange. | Stuck in a live lane? Belts on, hazards on, 999. | Never drive under a red X.
+## Know what you're on
+About a quarter of the National Highways motorway network is some kind of smart motorway. You'll see overhead gantries with variable speed limits, and orange emergency areas marked by blue signs with an orange SOS phone symbol.
+## If the car starts to fail
+1. Move left as soon as you can.
+2. Leave at the next junction or services if the car will get there.
+3. If not, aim for the next emergency area. Signs tell you how far it is.
+4. Stop close to the phone, with your wheels turned to the left.
+5. Get out on the left and stand behind the barrier.
+6. Use the orange phone, then call for recovery.
+## Leaving an emergency area
+> Don't just pull out. Use the emergency phone first. The operator may close a lane so you can rejoin safely.
+That's a legal requirement in the Highway Code, not a suggestion. If you're leaving on a truck, the recovery driver deals with it.
+## Stuck in a live lane
+If you can't get to the left and can't get out safely, stay in the car. Keep your seat belts and hazard lights on and call 999. If your car has an SOS button, press it. Operators can set a red X over your lane.
+## What a red X means
+The lane is closed. There may be a stopped car, a person or debris just out of sight. Move out of that lane as soon as you can do it safely. Driving under one is an offence, and cameras can enforce it.
+## Before you set off
+Most live-lane breakdowns can't be predicted. Some can. Check fuel or charge, tyres and coolant before a long motorway run. Our [ten-minute check](guides/ten-minute-checks) covers all three.
+Q: How far apart are emergency areas? :: It varies. Signs along the road tell you the distance to the next one. | Can I stop in an emergency area for a phone call? :: No. They're for emergencies only. Use a service area. | Who recovers me from a smart motorway? :: You can call your own recovery company once you're safe. National Highways or the police may arrange for a vehicle in a dangerous place to be moved, and you may be charged.
+R: find-your-location, first-ten-minutes, passing-a-recovery-truck | services/motorway-assistance, motorways
+S: National Highways, driving on motorways=https://nationalhighways.co.uk/road-safety/breakdowns/ | Highway Code rules 277 and 278=https://www.gov.uk/guidance/the-highway-code/breakdowns-and-incidents-274-to-287
+
+@winter-breakdown-kit|Winter: what breaks, and what to pack|Winter Car Breakdown Kit & Cold Weather Advice|road|chains|winch
+D: The winter breakdown kit the Highway Code recommends, why batteries fail in the cold, and what to do if you're stuck in snow.
+L: Cold doesn't usually break cars. It finds the part that was already weak.
+T: Have an old battery tested before the first frost. | Pack for waiting, not just for driving. | Snowed in? Clear the exhaust before you run the engine.
+## What the cold finds
+| Part | What happens | Catch it early
+| Battery | Gives less power just as the engine needs more | Slow starting in autumn
+| Tyres | Pressures drop as the air cools | Check monthly, when cold
+| Coolant | Freezes if the mix is too weak | Ask a garage to test it
+| Wipers | Freeze to the glass and tear | Lift or free them first
+| Door seals | Freeze shut | Don't force them
+| Diesel | Can thicken in severe cold | Use fresh winter fuel
+## The boot kit
+The Highway Code lists de-icer and a scraper, a torch, warm clothes and boots, a first aid kit, jump leads and a shovel, plus a warm drink and food. Add:
+- A power bank, charged
+- A hi-vis vest for each person
+- A blanket or sleeping bag
+- An old piece of carpet, for grip under a spinning wheel
+- Screenwash that won't freeze
+## Stuck in snow
+1. Don't spin the wheels. It polishes the snow into ice.
+2. Clear a path in front of and behind each driven wheel.
+3. Use second gear and very light throttle.
+4. Rock gently between forward and reverse if the gearbox allows it.
+5. Still stuck? Stop before you dig yourself in deeper.
+> If you run the engine for heat, make sure snow isn't blocking the exhaust. Carbon monoxide has no smell, and it can kill. Open a window slightly.
+## Pennine roads in winter
+Around here, the high routes go first. The A57 Snake Pass, the A628 Woodhead Pass and the top of the M62 can be shut or snowbound while Manchester is just wet. Check before you leave, and tell someone your route.
+## Stay with the car or walk?
+In heavy snow on a remote road, stay with the car. It's shelter, and it's far easier to find than you are.
+Q: What should I keep in my car in winter? :: De-icer, a scraper, a torch, warm clothes, boots, a first aid kit, jump leads, a shovel, food and a warm drink. That's the Highway Code's list. A power bank is a good extra. | Can I use hot water on a frozen windscreen? :: No. The sudden change can crack the glass. Use de-icer or a scraper. | Do I need winter tyres in the UK? :: They aren't a legal requirement here. They grip better in the cold and are worth thinking about if you live high up.
+R: jump-start-safely, stopping-distances, flooded-roads | services/winch-outs, services/jump-starts
+S: Highway Code rules 228 to 231=https://www.gov.uk/guidance/the-highway-code/driving-in-adverse-weather-conditions-226-to-237
+
+@flooded-roads|Flooded road ahead: turn round|Driving Through Flood Water: What to Do|road|chains|winch
+D: How little water it takes to stop or move a car, how to judge a flooded road, and what never to do if the engine cuts out in water.
+L: Water is deeper than it looks, and a car is lighter than you think. If you can't see the bottom, that's your answer.
+T: Can't see the road surface? Don't drive in. | Cut out in water? Don't restart it. | Check your brakes on the other side.
+## Why cars lose
+It takes surprisingly little. About 30 cm of moving water can be enough to shift a small car. Many air intakes sit low at the front, so a bow wave can push water into the engine well before it reaches the doors.
+Water doesn't compress. When it gets into a cylinder, the engine can bend its own internals in a single turn. That's called hydrolock, and it often means a new engine.
+## If you're thinking about it
+- Turn round if the water is moving.
+- Turn round if you can't see the kerb or the white lines.
+- Turn round if you'd have to follow someone to know the way.
+- Remember that lifted manhole covers are invisible.
+## If you've no safe alternative
+Only for shallow, still water that you can see through:
+1. Let oncoming vehicles clear first.
+2. Go in slowly, about walking pace.
+3. Keep moving steadily in first gear.
+4. Stay near the middle, where the road is usually highest.
+5. On the other side, test your brakes gently. Wet brakes may not work well.
+> If the engine stops in the water, leave it stopped. Trying to restart it is what does the damage.
+## If you're stuck
+Switch off, and get out if you can do it safely. Don't walk through fast water. If the water is rising or you can't get out, call 999.
+## After the flood
+A car that's been in deep water shouldn't be started, even once it looks dry. Tell us how high the water came, inside and out. Electric and hybrid cars need particular care, so keep away from them and mention it when you call.
+Q: Can I start my car after it's been in a flood? :: Not until it's been checked. Water in the engine, gearbox or electrics can do serious damage when it's switched on. | How deep is too deep? :: If you can't see the road through it, treat it as too deep. Moving water is dangerous at much lower levels. | Can you pull a car out of flood water? :: Often yes, once it's safe to reach. If people are in danger, call 999 first.
+R: winter-breakdown-kit, repair-or-scrap, how-cars-are-loaded | services/winch-outs, breakdown-recovery
+S: Highway Code rule 121=https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158
+
+@pothole-damage|You've just hit a pothole. Now check these|Pothole Damage: What to Check & How to Report It|road|worker|tyre
+D: What to check after hitting a pothole, which damage means stop driving, and how to report the hole and record evidence for a claim.
+L: That bang was a lot of force going through a very small patch of tyre. Give the car two minutes before you carry on.
+T: Pull over when it's safe and look at the tyre. | A bulge in the sidewall means don't drive on it. | Photograph and report the hole.
+## The two-minute check
+1. Look at the tyre wall. Any cut, bulge or cord showing?
+2. Look at the rim. Any bend, crack or flat spot?
+3. Look behind the wheel. Anything hanging or leaking?
+4. Drive off slowly. Does it pull, shake or knock?
+5. Watch the tyre pressure light for the next few days.
+> A bulge means the tyre's structure has broken inside. It can burst without warning.
+## What it can break
+| What you notice | What it may be
+| Steering wheel off centre | Tracking knocked out, or a bent arm
+| Vibration at speed | Buckled wheel or lost balance weight
+| Knocking over bumps | Broken spring, worn joint or damaged mount
+| Slow loss of pressure | Cracked rim or bent edge
+| Warning light for ABS | Damaged wheel sensor
+Broken springs are easy to miss. One corner of the car may sit slightly lower than the others.
+## Report the hole
+In England and Wales, GOV.UK points you to the right council for local roads. National Highways looks after motorways and major A roads. Reporting it matters, because whether the authority already knew about it can affect claims.
+## If you want to claim
+- Photograph the hole from a safe place, with something for scale.
+- Note the road, the exact spot, the date and the time.
+- Photograph the damage and keep the parts.
+- Get the repair in writing, with an explanation of the cause.
+Don't stand in the road to measure it. No claim is worth that.
+Q: Can I drive with a bulge in my tyre? :: No. The tyre can fail suddenly. Fit the spare or have the car collected. | Who do I report a pothole to? :: The local council for most roads, or National Highways for motorways and major A roads. GOV.UK has a postcode finder. | Will I notice a broken spring? :: Not always. Listen for a clunk or twang on bumps or when steering, and look for one corner sitting low.
+R: flat-tyre-guide, is-it-safe-to-drive, ten-minute-checks | services/tyre-changes, breakdown-recovery
+
+@low-bridges-manchester|Low bridges and height limits around Greater Manchester|Low Bridges Manchester: Height List for Van Drivers|road|truck-dusk|van
+D: A list of signed height limits on Greater Manchester roads, lowest first, in metres and feet, with the area each one is near.
+L: Hire a tall van, load a roof rack or follow a car sat nav, and these are the roads that will catch you out.
+T: Know your height before you set off, in both units. | A car sat nav doesn't know how tall you are. | Hit a railway bridge? Call the number on it.
+## Every five hours
+Network Rail recorded 1,706 bridge strikes in 2025/26. That's one roughly every five hours. They caused more than 185,000 minutes of train delays.
+Closer to home, the railway bridge on Prescott Street in Wigan was hit 12 times in that year alone. The way to avoid it is simple: know your height, and believe the sign.
+## The list, lowest first
+{tool:bridges}
+## How to not be on that list
+1. Measure your vehicle, including roof bars, boxes and beacons.
+2. Write the height on a sticker by the steering wheel, in metres and in feet.
+3. Use a sat nav with a truck or van setting.
+4. If the sign says less than your sticker, stop and turn back.
+> Loading a van on to a truck adds the height of the deck. A van that's 2.6 metres tall can pass 3.5 metres once it's on board. That's why we ask.
+## If you hit a railway bridge
+1. Stop, hazards on, and get everyone clear.
+2. Look for the sign on the bridge with a phone number and a bridge number.
+3. Ring it straight away, before anyone else unless people are hurt. A train may be coming.
+4. Then call the police, and then recovery.
+Even a scrape has to be reported. The bridge needs checking before trains run at full speed.
+Q: What height is a normal van? :: A small van is under 2 metres. A high-roof panel van is often 2.5 to 2.8 metres, and a Luton box van can be over 3 metres. Check yours, because they vary. | What happens if you hit a bridge? :: Trains may be stopped until it's inspected. Stop, ring the number on the bridge, then the police. | Is this list complete? :: No. It covers signed limits near the places we cover, from OpenStreetMap. Signs on the road always come first.
+R: types-of-recovery-truck, how-cars-are-loaded, find-your-location | services/van-commercial-recovery, areas-we-cover
+S: Network Rail, November 2026=https://www.networkrailmediacentre.co.uk/news/mind-the-height-network-rail-reveals-britains-ten-most-bashed-bridges

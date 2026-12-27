@@ -173,7 +173,42 @@ Vehicles: cars, vans, 4x4s, commercials and motorbikes.
 - [WA Postcode Vehicle Recovery](postcodes/wa.html): 24/7 vehicle recovery in every WA postcode, WA1 to WA16. See which places and councils each district covers. Call 07871 040312.
 - [L Postcode Vehicle Recovery](postcodes/l.html): 24/7 vehicle recovery in every L postcode, L1 to L40. See which places and councils each district covers. Call 07871 040312.
 - [Safiullah](safiullah.html): Safiullah writes the recovery guides and local pages for AH Breakdown Recovery. How the information is checked and how to report a mistake.
-- [Sitemap: Every Page](sitemap.html): All 162 pages on the AH Breakdown Recovery website: services, towns, motorways and postcodes across Greater Manchester. Search or browse the full list.
+- [The Hard Shoulder: Breakdown & Accident Guides](guides.html): 34 free guides on breakdowns, car accidents, motorways and vehicle recovery, plus a warning light decoder, stopping distance tool and quiz.
+- [What to Do in the First 10 Minutes of a Breakdown](guides/first-ten-minutes.html): Broken down? What to do minute by minute: where to stop, when to get out, who to ring first and what to say so help finds you faster.
+- [Car Won't Start? What Each Sound Means](guides/car-wont-start-sounds.html): Clicking, cranking, grinding or silence? Work out why your car won't start from the sound it makes, and what's worth trying before you call.
+- [Dashboard Warning Lights Explained: Red, Amber & Green](guides/dashboard-warning-lights.html): Use our decoder to see what your dashboard warning light means, whether you can keep driving, and which red lights mean stop now.
+- [Car Overheating? What to Do and What Never to Do](guides/engine-overheating.html): Temperature gauge climbing or steam from the bonnet? How to save the engine, why you must never open a hot radiator cap, and what causes it.
+- [How to Jump Start a Car Safely: Step by Step](guides/jump-start-safely.html): The right order to connect jump leads, when you should never try it, and what to do once the car is running again.
+- [Flat Tyre: Change It, Seal It or Call for Help?](guides/flat-tyre-guide.html): How to decide between the spare, the sealant kit and a call, how to change a wheel safely, and why you should never do it on a motorway.
+- [Put the Wrong Fuel In? Do This First](guides/wrong-fuel.html): Petrol in a diesel or diesel in a petrol: why you shouldn't start the engine, what to do on the forecourt, and what if you've already driven.
+- [Electric Car Breakdown: What to Do & How It's Recovered](guides/electric-car-breakdown.html): Out of charge, flat 12-volt battery or a fault? How EV breakdowns differ, why electric cars go on a flatbed, and what to do after a crash.
+- [Can You Tow an Automatic, 4x4 or Electric Car?](guides/automatic-4x4-towing.html): Which cars can be towed on their wheels and which need a flatbed, plus the rules on tow ropes, 'On tow' signs and who can steer.
+- [Broken Down Alone at Night: How to Stay Safe](guides/breakdown-alone-at-night.html): Practical steps for breaking down alone at night: where to wait, how to check who's turned up, and how to make sure someone knows where you are.
+- [Breaking Down With Children or Pets in the Car](guides/breakdown-with-children-and-pets.html): How to get children and animals out safely, where to wait, what to keep in the boot and what to ask before the recovery truck arrives.
+- [What to Do After a Car Accident UK: Step by Step](guides/after-a-crash.html): What to do after a car accident in the UK: check for injuries, what the law says you must swap, the photos to take and when to call the police.
+- [How a Road Accident Is Cleared: Behind the Cones](guides/how-a-crash-is-cleared.html): Who turns up after a serious crash, what they do in what order, and why a motorway can stay shut long after the vehicles have gone.
+- [Is My Car Safe to Drive After an Accident?](guides/is-it-safe-to-drive.html): Ten checks to make before driving a car that's been in a collision, the damage you can't see, and when it should go on a truck instead.
+- [UK Road Accident Statistics 2025: Causes Explained](guides/why-crashes-happen.html): What the latest Department for Transport figures say about crashes in Great Britain: the most common causes, the riskiest roads and the myths.
+- [Stopping Distances UK: Interactive Calculator](guides/stopping-distances.html): Slide the speed and change the weather to see your stopping distance in metres and car lengths, based on the Highway Code figures.
+- [What to Do If You Witness a Car Accident](guides/first-on-the-scene.html): You've just seen a crash happen. How to help without becoming the next casualty, what to tell 999, and what to leave alone.
+- [How to Find Your Location on a Motorway](guides/find-your-location.html): How to read blue driver location signs and marker posts, share a map pin and describe where you are when there's nothing around you.
+- [Broken Down on a Smart Motorway? What to Do](guides/smart-motorways.html): What to do if you break down where there's no hard shoulder, how to use an emergency area, and what a red X really means.
+- [Winter Car Breakdown Kit & Cold Weather Advice](guides/winter-breakdown-kit.html): The winter breakdown kit the Highway Code recommends, why batteries fail in the cold, and what to do if you're stuck in snow.
+- [Driving Through Flood Water: What to Do](guides/flooded-roads.html): How little water it takes to stop or move a car, how to judge a flooded road, and what never to do if the engine cuts out in water.
+- [Pothole Damage: What to Check & How to Report It](guides/pothole-damage.html): What to check after hitting a pothole, which damage means stop driving, and how to report the hole and record evidence for a claim.
+- [Low Bridges Manchester: Height List for Van Drivers](guides/low-bridges-manchester.html): A list of signed height limits on Greater Manchester roads, lowest first, in metres and feet, with the area each one is near.
+- [History of the Tow Truck: From 1916 to Today](guides/history-of-vehicle-recovery.html): How a car in a creek led to the first tow truck in 1916, and how vehicle recovery in Britain grew up with the motorways.
+- [Types of Recovery Truck Explained](guides/types-of-recovery-truck.html): Flatbed, spec lift, crane or heavy wrecker? What each kind of recovery truck does, and which one your vehicle needs.
+- [How Cars Are Loaded on a Recovery Truck](guides/how-cars-are-loaded.html): Step by step: how a car is winched, strapped and secured on a recovery truck, what the straps go round, and how to get yours ready.
+- [Vehicle Recovery Glossary: Terms Explained](guides/recovery-jargon.html): Spec lift, snatch block, casualty, live lane: plain English meanings for the words recovery drivers, police and garages use.
+- [How to Pass a Recovery Truck Safely on the Road](guides/passing-a-recovery-truck.html): What flashing amber lights mean, why some recovery trucks now have red ones, and how to pass roadside workers without putting them at risk.
+- [How to Choose a Vehicle Recovery Company](guides/choosing-a-recovery-company.html): The questions to ask before you hand over your keys, the warning signs to walk away from, and what to do if a truck you didn't call turns up.
+- [12 Car Breakdown Myths: True or False?](guides/breakdown-myths.html): Is it safer to stay in the car? Can you top up a hot radiator? Does revving help a flat battery? Twelve common breakdown myths, checked.
+- [Moving a Car With No MOT or Tax: What's Legal](guides/moving-a-car-without-mot.html): When you can legally drive without an MOT, what SORN allows, and how to move a car that can't be on the road at all.
+- [Repair or Scrap My Car? How to Decide](guides/repair-or-scrap.html): An honest way to decide whether a broken car is worth fixing, plus what the law says about scrapping and telling DVLA.
+- [Monthly Car Checks to Prevent a Breakdown](guides/ten-minute-checks.html): A simple monthly check for tyres, oil, coolant, lights, battery and wipers that catches common breakdowns before they happen.
+- [Breakdown Quiz: Would You Know What to Do?](guides/breakdown-quiz.html): Eight quick questions on breakdowns, crashes and motorway safety. Answer them and see the reason behind each one. No sign-up.
+- [Sitemap: Every Page](sitemap.html): All 197 pages on the AH Breakdown Recovery website: services, guides, towns, motorways and postcodes. Search or browse the full list.
 
 ## Questions and answers
 

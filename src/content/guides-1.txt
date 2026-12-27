@@ -1,0 +1,301 @@
+@first-ten-minutes|Your first ten minutes after a breakdown|What to Do in the First 10 Minutes of a Breakdown|down|bonnet|breakdown
+D: Broken down? What to do minute by minute: where to stop, when to get out, who to ring first and what to say so help finds you faster.
+L: Get the car off the road, get the people away from it, then make the call. In that order, every time.
+T: Hazards on as soon as the car feels wrong, not once it has stopped. | People first, car second, phone third. | Know your location before you ring.
+## Minute one: use what the car has left
+Most cars give you a little warning. The power drops, a light comes on, or something starts to knock. Put your hazard lights on straight away and use the speed you still have to reach somewhere better than where you are.
+The Highway Code calls this a "place of relative safety". A service area or car park is best. A lay-by is good. A hard shoulder is a last resort, because traffic passes so close to it.
+- On a motorway, take the next exit if the car will make it.
+- On a main road, look for a side road, a lay-by or a forecourt.
+- In town, a side street beats a bus lane or a junction.
+## Minutes two to four: move the people
+Switch the hazards on if they aren't already, and add sidelights if it's dark. Then get everyone out on the side away from the traffic, and walk well clear of the car.
+> Don't stand in front of the car or behind it. If something hits it, that's where it will go.
+If you can't get out safely, stay in with your seat belts on and hazards flashing, and call 999. That's what a stopped car in a live lane needs, and it isn't wasting anyone's time.
+## Minute five: the triangle question
+On an ordinary road, a warning triangle goes at least 45 metres behind the car, on the same side. Walk facing the traffic, and skip it if the walk itself is dangerous. On a motorway, never use one.
+## Minutes six to ten: make a good call
+Now you can ring. Have these ready and the call takes about two minutes:
+1. Where you are: road, direction and the last junction, or a map pin.
+2. What the car is: make, model and registration.
+3. What happened: what you heard, saw or smelled before it stopped.
+4. Who's with you: how many people, and anyone who is unwell, very young or needs extra help.
+5. Where the car should go: home, a garage, or "I don't know yet".
+"I don't know yet" is a perfectly good answer to the last one.
+## While you wait
+Keep your phone warm and stop using it for anything else. Stay where the driver expects to find you. If something changes, such as the police moving you on, ring back and say so.
+Q: Should I open the bonnet to show I've broken down? :: Only if the car is well off the road and nothing is hot, smoking or leaking. Hazard lights do the same job from further away. | How far away from the car should I stand? :: As far as is practical, and behind a barrier if there is one. Stay to the side of the car, never in line with it. | Do I ring recovery or the police first? :: Ring 999 first if anyone is hurt, the car is in a live lane, or it's blocking the road dangerously. Otherwise ring recovery.
+R: find-your-location, breakdown-alone-at-night, breakdown-myths | breakdown-recovery, services/motorway-assistance
+S: Highway Code rules 275 to 279=https://www.gov.uk/guidance/the-highway-code/breakdowns-and-incidents-274-to-287
+
+@car-wont-start-sounds|What that noise means when your car won't start|Car Won't Start? What Each Sound Means|down|bonnet|battery
+D: Clicking, cranking, grinding or silence? Work out why your car won't start from the sound it makes, and what's worth trying before you call.
+L: Turn the key and listen. The sound a dead car makes narrows the problem down faster than looking under the bonnet does.
+T: Rapid clicking usually means a weak battery. | Cranking without starting means fuel, spark or security. | Three goes is enough. After that you're just flattening the battery.
+## Listen first, then look it up
+| What you hear | Most likely cause | Worth trying
+| Fast clicking | Flat or weak battery, or a loose terminal | A jump start
+| One solid clunk | Starter motor, or a very flat battery | A jump start once, then stop
+| Nothing at all, no lights | Dead battery or disconnected terminal | Check the terminals, then a jump start
+| Nothing at all, lights bright | Not in park or neutral, clutch switch, key not recognised | Shift to neutral, clutch fully down, spare key
+| Turns over normally, won't fire | No fuel, blocked fuel, ignition fault or immobiliser | Check the fuel gauge and the security light
+| Slow, tired turning | Battery nearly flat, or cold weather | A jump start
+| Grinding | Starter not meshing with the engine | Stop, it can do more damage
+| Whirring, engine not turning | Starter spinning on its own | Stop, it needs a garage
+## The dashboard helps too
+Switch the headlights on and try to start the car. If they fade to almost nothing, the battery can't supply enough power. If they stay bright and nothing happens, the battery is probably fine and the problem is somewhere between the key and the starter.
+## Keyless cars have a trick
+When the battery in the key fob dies, the car can act as if you aren't there. Most have a spot where you hold the fob against the start button, steering column or a marked pocket. It's in the handbook under "key battery discharged" or "emergency start".
+## When to stop trying
+> Turn it over for a few seconds at most, leave a gap, and give up after three goes.
+Long attempts heat up the starter and drain a battery that might have had one good start left. On a petrol car that's cranking but not firing, unburned fuel can also reach the catalytic converter.
+## What to tell us
+Describe the sound in your own words. "It clicks like a machine gun" is useful. So is "the lights are fine but nothing happens". It helps decide whether a jump start might do it, or whether the car needs carrying.
+Q: Why does my car click but not start? :: Rapid clicking usually means the battery has enough power to move the starter's switch but not to turn the engine. A jump start often gets it going, but have the battery and alternator tested. | Can cold weather stop a car starting? :: Yes. Batteries give less power in the cold, and thick oil makes the engine harder to turn. A battery that was only just coping in autumn often fails on the first frosty morning. | Can I bump start it? :: Only a manual car, and not as a first choice. Many modern cars advise against it, and it won't help with a fuel or security fault.
+R: jump-start-safely, dashboard-warning-lights, ten-minute-checks | services/jump-starts, breakdown-recovery
+
+@dashboard-warning-lights|Warning light decoder: stop, slow down or carry on?|Dashboard Warning Lights Explained: Red, Amber & Green|down|worker|list
+D: Use our decoder to see what your dashboard warning light means, whether you can keep driving, and which red lights mean stop now.
+L: Colour matters more than the picture. Red means stop, amber means soon, and green or blue just means something is switched on.
+T: Red: stop as soon as it's safe. | Amber and steady: get it checked soon. | Amber and flashing engine light: ease off and stop driving.
+## Find your light
+{tool:lights}
+Symbols vary a little between makes. Your handbook has the exact list for your car, and most makers put it online for free.
+## What to do when a red light appears
+1. Ease off gently. Don't brake hard because a light made you jump.
+2. Hazards on, and get to the nearest safe place to stop.
+3. Switch the engine off for anything to do with oil, temperature or charging.
+4. Leave it off. Restarting to "see if it's gone" can turn a small fault into an engine.
+> Red brake light on, handbrake off? Don't drive it, even if the pedal feels normal.
+## Two lights at once
+Lights often arrive in groups. Battery and power steering together can point to a broken drive belt. ABS and traction control together are often one wheel sensor. Take a photo of the dash while the lights are on, because some go out when the car is switched off.
+Q: Can I drive with the engine management light on? :: If it's amber and steady and the car drives normally, you can usually drive gently to a garage. If it's flashing, or the car is shaking or has lost power, stop and have it recovered. | What does a red oil light mean? :: The oil pressure is too low. Stop and switch off at once. Running an engine without oil pressure can wreck it within minutes. | Why do all the lights come on when I start the car? :: It's a bulb and system check. They should go out within a few seconds. One that stays on needs looking at.
+R: engine-overheating, car-wont-start-sounds, ten-minute-checks | breakdown-recovery, services/jump-starts
+S: National Highways breakdown advice=https://nationalhighways.co.uk/road-safety/breakdowns/
+
+@engine-overheating|Steam, needles and red lights: when an engine overheats|Car Overheating? What to Do and What Never to Do|down|bonnet|route
+D: Temperature gauge climbing or steam from the bonnet? How to save the engine, why you must never open a hot radiator cap, and what causes it.
+L: Pull over, switch off, and keep your hands away from the cap. An overheated engine can still be saved in the first few minutes, or ruined in the next few.
+T: Stop early. Every extra mile risks the engine. | Never open a hot coolant cap. | Cooled down isn't the same as fixed.
+## The signs, in the order they usually come
+- The temperature needle climbs past its usual spot.
+- The heater blows cold even though it's set to hot.
+- You notice a sweet smell, which is coolant.
+- A red thermometer light comes on.
+- Steam comes from under the bonnet.
+## What to do
+1. Turn off the air conditioning. If you can't stop yet, turn the heater to full hot, which draws some heat away from the engine.
+2. Stop somewhere safe and switch the engine off.
+3. If you see steam, stay out of the way and leave the bonnet shut until it clears.
+4. Wait at least half an hour before you touch anything.
+> A hot cooling system is under pressure. Open the cap and boiling coolant can spray out at your face and hands.
+## Can you top it up and carry on?
+Once it's completely cold, you can check the level in the plastic tank against the MIN and MAX marks. If it's low, the coolant went somewhere. Topping up may get you off a dangerous stretch, but if the level drops again or the needle climbs, that's the end of the drive.
+Don't pour cold water into a hot engine. The shock can crack metal.
+## What usually causes it
+| Fault | Clue
+| Coolant leak | Puddle under the car, or a level that keeps dropping
+| Failed thermostat | Heats up quickly, even on a short trip
+| Broken fan | Fine on the move, overheats in traffic
+| Water pump or belt | Overheats fast, sometimes with a squeal or a battery light
+| Head gasket | White smoke, milky oil, or bubbles in the coolant tank
+The last one is often the result of driving on after the first warning. That's why recovering a hot car can save you far more than it saves in effort.
+Q: How far can I drive an overheating car? :: Don't plan on any distance. Go only as far as the nearest safe place to stop. | Why does my car only overheat in traffic? :: At speed, air rushes through the radiator. In a queue the electric fan has to do that job, so a car that's only hot in traffic often has a fan fault. | Is steam the same as smoke? :: No. Steam is white, thins out quickly and smells sweet or of nothing. Smoke hangs around and smells of burning. If you think it's smoke, get everyone well away and call 999.
+R: dashboard-warning-lights, breakdown-myths, repair-or-scrap | breakdown-recovery, services/motorway-assistance
+
+@jump-start-safely|How to jump start a car without a bang|How to Jump Start a Car Safely: Step by Step|down|bonnet|battery
+D: The right order to connect jump leads, when you should never try it, and what to do once the car is running again.
+L: Red to dead, black to metal. Get the order right and it's a simple job. Get it wrong and you risk sparks, damaged electronics or worse.
+T: Never jump a cracked, leaking or frozen battery. | The last clamp goes on bare metal, not on the flat battery. | Drive it, then get the battery tested.
+## Before you connect anything
+- Both batteries must be the same voltage. For nearly all cars, that's 12 volts.
+- The cars mustn't touch each other.
+- Switch everything off in both, and take the keys out.
+- No smoking or flames. Batteries give off hydrogen, which burns.
+> Don't use a hybrid or electric car to start another car unless its handbook says you can.
+## The order that matters
+1. Red clamp to the positive (+) terminal on the flat battery.
+2. Other red clamp to the positive (+) on the good battery.
+3. Black clamp to the negative (−) on the good battery.
+4. Last black clamp to bare metal on the engine or the marked earth point of the flat car, away from the battery.
+Start the good car and let it run for a few minutes. Then try the flat one. When it starts, take the clamps off in reverse order, and don't let them touch each other.
+## It started. Now what?
+Leave it running and drive it for half an hour or so if you can. A short trip round the block won't put back what the starter took out. Then find out why it went flat:
+- A light or door left on is a one-off.
+- A battery five years old or more may be near the end.
+- A battery light that stays on points to the alternator, and the car will stop again soon.
+## It didn't start
+Check the clamps are biting on clean metal and wait another five minutes. Try once more. If it still won't go, the battery may be beyond help or the fault is something else. More attempts won't change that.
+Q: Can jump starting damage my car? :: It can if the leads go on the wrong way round. Modern cars are full of electronics, so check the handbook for the marked jump points and follow the order carefully. | Can I jump start an automatic? :: Yes, the same way as a manual. Make sure it's in park. | Why does the last clamp go on metal and not the battery? :: The final connection can spark. Keeping it away from the battery keeps it away from any gas the battery is giving off.
+R: car-wont-start-sounds, electric-car-breakdown, winter-breakdown-kit | services/jump-starts, breakdown-recovery
+
+@flat-tyre-guide|Flat tyre: change it, seal it or leave it?|Flat Tyre: Change It, Seal It or Call for Help?|down|worker|tyre
+D: How to decide between the spare, the sealant kit and a call, how to change a wheel safely, and why you should never do it on a motorway.
+L: The right answer depends on where you've stopped, not on how handy you are.
+T: Never change a wheel on a motorway or beside fast traffic. | Sealant is for small holes in the tread only. | A space-saver is a way home, not a new tyre.
+## Ask three questions
+1. Is it safe here? You need flat, firm ground, well away from traffic. If not, stop there.
+2. What have you got? Check for a spare, a jack, a wheel brace and the locking wheel nut key.
+3. Where's the damage? A nail in the tread is one thing. A split sidewall is another.
+| Situation | Best option
+| Small hole in the tread, kit in the boot | Sealant kit, then a tyre shop
+| Full spare and a safe place to work | Change the wheel
+| Sidewall split, or tyre off the rim | Spare or recovery, not sealant
+| No spare, no kit, or missing locking nut key | Call
+| Motorway, bend, hill or soft ground | Get clear and call
+## Changing a wheel
+1. Handbrake on, first gear or park, everyone out.
+2. Chock the opposite wheel with something solid.
+3. Loosen the nuts half a turn while the wheel is still on the ground.
+4. Jack at the marked point in the handbook. Never put any part of you under the car.
+5. Swap the wheel and do the nuts up by hand.
+6. Lower the car, then tighten the nuts fully in a star pattern.
+Check the nuts again after a short drive, and have them tightened to the right setting at a garage.
+## The missing key problem
+> The locking wheel nut key is small, easy to lose, and you only need it on the worst day.
+Look for it now, while you're at home. Try the glovebox, the boot floor, the tool roll and the door pockets. If a garage has done your tyres recently, it may still be there.
+## Driving on a flat
+Don't, unless it's a few slow metres to get out of danger. The rim cuts the tyre to pieces, and then you need a wheel as well.
+Q: How fast can I drive on a space-saver? :: The limit is printed on the wheel, and it's usually 50 mph. Get the proper tyre fixed or replaced as soon as you can. | Can a tyre with sealant in it be repaired? :: Sometimes, but many tyre shops won't. Tell them you've used it before they take the tyre off. | Can I drive on a run-flat? :: Yes, for a limited distance at reduced speed. The figures are in your handbook, and 50 miles at 50 mph is typical.
+R: pothole-damage, ten-minute-checks, first-ten-minutes | services/tyre-changes, services/motorway-assistance
+
+@wrong-fuel|Wrong fuel? Put the key down|Put the Wrong Fuel In? Do This First|down|on-flatbed|fuel
+D: Petrol in a diesel or diesel in a petrol: why you shouldn't start the engine, what to do on the forecourt, and what if you've already driven.
+L: If the engine hasn't been started, this is a nuisance. If it has, it can be a repair. The key decides which one.
+T: Don't start it. Don't even switch the ignition on. | Tell the staff and push the car clear. | Already moving? Stop and switch off.
+## On the forecourt
+1. Stop filling as soon as you notice.
+2. Leave the ignition off. On many cars, just switching on starts the fuel pump.
+3. Tell the staff. They'll have seen it before and can help you move the car.
+4. Put it in neutral and push it out of the way.
+5. Arrange for the tank to be drained, or for the car to be collected.
+## Which mistake did you make?
+| Mix-up | How serious | Why
+| Petrol in a diesel | The worse one | Diesel lubricates the pump and injectors. Petrol strips that away.
+| Diesel in a petrol | Usually less so | It fouls plugs and smokes, and the engine soon stops.
+| AdBlue in the diesel tank | Serious | It crystallises and attacks parts of the fuel system.
+| Diesel in the AdBlue tank | Serious | It contaminates the exhaust treatment system.
+| E10 in an older petrol car | Often fine once | Use the right grade next time. Check your car on GOV.UK.
+## "I only put a bit in"
+You'll hear that a small amount can be diluted by filling up with the right fuel. With modern diesels, that's a gamble with the most expensive part of the fuel system. Draining the tank is the safe answer.
+## You've already driven off
+Signs include rough running, loss of power, smoke, or the engine cutting out. Stop somewhere safe and switch off. Don't try to reach home. Tell whoever comes how much of the wrong fuel went in and roughly how far you've driven.
+> The nozzle won't save you. Diesel nozzles are often too wide for petrol cars, but petrol nozzles fit most diesels.
+## Never siphon it yourself
+Petrol vapour is heavier than air, catches fire easily and is harmful to breathe. Draining is a job for someone with the right kit, away from the pumps.
+Q: Will wrong fuel ruin my engine? :: Not if it hasn't been started. The tank can be drained and refilled. If it has run, the damage depends on the fuel, the car and how far it went. | Can you take my car away from the petrol station? :: Yes. Call us with the station's name and postcode, what went in and whether the engine has been started. | Why do people get it wrong? :: Usually it's a new car, a hire car or a distracted moment. A sticker inside the fuel flap helps if your household has one of each.
+R: breakdown-myths, first-ten-minutes, how-cars-are-loaded | breakdown-recovery, services/fuel-delivery
+
+@electric-car-breakdown|When an electric car stops|Electric Car Breakdown: What to Do & How It's Recovered|down|on-flatbed|battery
+D: Out of charge, flat 12-volt battery or a fault? How EV breakdowns differ, why electric cars go on a flatbed, and what to do after a crash.
+L: An electric car breaks down for many of the same reasons as any other. The difference is in how you move it.
+T: A dead EV is often just a flat 12-volt battery. | Don't tow it with its driven wheels on the road. | After a crash, tell 999 it's electric.
+## The small battery nobody mentions
+Besides the big battery that drives it, nearly every EV has an ordinary 12-volt battery for the locks, screens and computers. If that goes flat, the car can look completely dead with plenty of range left. The handbook shows where the 12-volt jump points are.
+## Running out of charge
+You'll get plenty of warnings, and many cars cut their speed to stretch the last few miles. When you see that:
+- Turn off the heating and use the heated seat instead.
+- Slow down. Speed uses more range than anything else.
+- Head for any charger, not just the fast one you planned on.
+If it stops, it needs taking to a charger. Tell us which type of plug it uses.
+## Why it needs a flatbed
+In most EVs the wheels are always connected to the motor. Turn the wheels and the motor turns too, and it can generate electricity and heat with nothing to control it. That's why makers usually say all four wheels, or at least the driven ones, must be off the ground.
+> Tell us it's electric when you ring. It decides which way we load it.
+There's often a tow or transport mode, hidden in the menus, that releases the parking brake. If the 12-volt battery is flat, it may not be available, so mention that too.
+## After a collision
+The high-voltage system is built to shut itself off in a crash. Even so:
+1. Switch the car off if you can, and get everyone well away.
+2. Don't touch orange cables. Orange means high voltage.
+3. Tell 999 it's an electric or hybrid car.
+4. Watch for smoke, hissing or popping from underneath, and keep back.
+A damaged battery can catch fire some time after the impact, so a crashed EV should be stored outside with space around it.
+Q: Can you jump start an electric car? :: You can boost the 12-volt battery on most, using the points in the handbook. You can't jump start the main battery. | Can an electric car be towed with a rope? :: Usually not. Most makers rule it out or limit it to a very short distance at walking pace. Check the handbook. | Is a hybrid the same? :: Treat it with the same care. Hybrids have high-voltage parts too, and many shouldn't be towed with their driven wheels down.
+R: automatic-4x4-towing, how-cars-are-loaded, jump-start-safely | breakdown-recovery, accident-recovery
+
+@automatic-4x4-towing|Can you tow an automatic, a 4x4 or an EV?|Can You Tow an Automatic, 4x4 or Electric Car?|down|chains|key
+D: Which cars can be towed on their wheels and which need a flatbed, plus the rules on tow ropes, 'On tow' signs and who can steer.
+L: Being able to pull it doesn't mean you should. Some gearboxes can be wrecked by a tow that looks perfectly gentle.
+T: Manual, two-wheel drive: usually fine for a short tow. | Automatic, 4x4 or electric: assume flatbed. | A car being towed still has to be legal.
+## The quick answer
+| Type of car | Tow on its wheels? | Why
+| Manual, two-wheel drive | Short distances, in neutral | The gearbox can usually cope
+| Traditional automatic | Limited or not at all | Its oil pump may not work with the engine off
+| Automated or dual-clutch | Check the handbook | Rules vary a lot by maker
+| Full-time 4x4 | Not with two wheels lifted | The axles turn at different speeds and strain the drivetrain
+| Electric or hybrid | Usually no | The wheels turn the motor
+The handbook has the final say. Look for "towing" or "transporting the vehicle".
+## What goes wrong
+An automatic gearbox relies on oil pumped around by the engine. Tow it with the engine off and parts can spin dry. A 4x4 with two wheels in the air and two on the road is being told to do two speeds at once. Neither problem shows until later, when it's expensive.
+## If you do tow a car yourself
+- The rope or chain can't leave more than 4.5 metres between the vehicles.
+- If the gap is over 1.5 metres, make the rope easy to see with a bright cloth.
+- Put an "On tow" sign on the back of the towed car.
+- Someone qualified has to steer it, and the lights and brakes need to work.
+- The towed car must be taxed and road legal, just like the one pulling it.
+> With the engine off, the brakes and steering go heavy. Whoever is steering should expect to push much harder than normal.
+A rope tow needs two calm drivers and a short, slow, quiet route. It's no way to get off a motorway.
+## Why a flatbed avoids all this
+With the whole car on the deck, nothing turns, nothing drags and nobody has to steer it. It's also why a car with no MOT or tax can travel that way.
+Q: Can I tow an automatic in neutral? :: Some makers allow it for a short distance at low speed, and some don't allow it at all. Check the handbook before you move it. | What if the car is stuck in park? :: Many have a manual release under a small cover near the gear lever. If not, it can be loaded using skates under the wheels. | Can I tow someone on the motorway? :: A rope tow at motorway speeds is dangerous. Get to safety and arrange recovery instead.
+R: electric-car-breakdown, how-cars-are-loaded, moving-a-car-without-mot | car-van-transport, breakdown-recovery
+
+@breakdown-alone-at-night|Broken down alone, in the dark|Broken Down Alone at Night: How to Stay Safe|down|truck-dusk|phone
+D: Practical steps for breaking down alone at night: where to wait, how to check who's turned up, and how to make sure someone knows where you are.
+L: You're allowed to feel uneasy. A few simple steps put you back in control of the situation.
+T: Say you're alone when you call. | Share your live location with someone you trust. | Check who's arrived before you open up.
+## Pick your spot, if you have a choice
+If the car is still moving, use it to reach light and people. A petrol station, supermarket or busy pub car park is worth an extra minute. A dark lay-by isn't.
+## Tell someone early
+1. Call for recovery and say you're on your own. The Highway Code says to mention it, so nobody will think it's odd.
+2. Send your live location to a friend or relative.
+3. Give them the name of the company you've called.
+4. Agree when you'll next message them.
+## Inside or outside?
+It depends on the road, not on how you feel.
+| Where you are | Wait
+| Motorway or fast road | Out of the car, behind the barrier, away from traffic
+| Can't get out safely | Belt on, hazards on, call 999
+| Quiet street or car park | In the car with the doors locked is fine
+| Dark country lane | Off the road, away from the car if traffic is fast
+On a motorway, being hit by another vehicle is the bigger danger. Stand where you can see people coming, and if someone approaches who worries you, call 999.
+## When someone turns up
+> Ask them who they've come for. A real recovery driver knows your name and your car.
+- Let them say your name first. Don't offer it.
+- Check the company name matches the one you called.
+- If you're not sure, ring the number you called and ask who they've sent.
+If someone you didn't call stops to help, you can say "thanks, they're on their way" through a small gap in the window.
+## Keep your phone alive
+Turn the brightness down, close the maps, and use low power mode. Sort out your lift home while you still have battery.
+Q: Should I accept a lift from a stranger? :: It's safer to wait for the people you've called. If you feel in danger where you are, call 999. | Is it OK to sit in the car on the hard shoulder at night? :: No, even if it's cold or dark. Get out on the left and wait behind the barrier. Stay in only if you can't get out safely. | What if my phone dies? :: On a motorway, follow the arrows on the marker posts to the nearest emergency phone. It's free, and it tells the operator where you are.
+R: first-ten-minutes, find-your-location, choosing-a-recovery-company | breakdown-recovery, services/motorway-assistance
+S: Highway Code rule 277=https://www.gov.uk/guidance/the-highway-code/breakdowns-and-incidents-274-to-287
+
+@breakdown-with-children-and-pets|Broken down with kids or a dog in the car|Breaking Down With Children or Pets in the Car|down|worker|van
+D: How to get children and animals out safely, where to wait, what to keep in the boot and what to ask before the recovery truck arrives.
+L: The car is the least important thing you've got with you. Here's how to look after the rest.
+T: Everyone gets out on the side away from traffic. | Children stay in reach, pets stay on a lead or in the car. | Tell us how many seats you need.
+## Getting children out
+1. Stop with the left side as far from traffic as you can.
+2. Get out yourself first, on the left if you can climb across.
+3. Take the children out through the left-hand doors, one at a time.
+4. Walk them behind the barrier and up the bank if there is one.
+5. Give each one a job. Holding the torch works. So does counting red cars.
+Take the baby's seat out with the baby in it, if it's the sort that unclips. It's quicker, and you may need it for the journey home.
+## Pets are different
+The Highway Code says that on a motorway, animals must stay in the vehicle, or be kept under control on the verge in an emergency. A frightened dog near traffic is a danger to itself and to everyone else.
+- If the car is hot or in danger, take the dog out on a short lead.
+- If it's cool and well off the road, the dog is usually safer inside.
+- Never leave any animal in a car in warm weather. It heats up within minutes.
+## Tell us before we set off
+> Two adults, a toddler, a baby and a Labrador won't fit in every truck.
+Say how many of you there are, what child seats you have, and whether there's a dog. If there isn't room, we can talk about another way to get you home before anyone is standing in the rain.
+## The boot bag
+- A blanket and a spare coat each
+- Water, and snacks that don't melt
+- Nappies and wipes, for longer than you'd think
+- A dog lead and a bowl
+- A torch and a power bank
+- One small surprise toy they've never seen before
+Q: Can my child travel in a recovery truck? :: It depends on the truck's seats and belts, and on your child seat. Tell us ages and seat types when you call. | Should children wait in the car if it's raining? :: Not on a motorway or fast road. Wet and behind a barrier is safer than dry in a car that could be hit. | Can the dog stay in the car while it's on the truck? :: Usually not. It's unsafe, and stressful for the animal. Ask when you call so we can plan for it.
+R: first-ten-minutes, winter-breakdown-kit, first-on-the-scene | breakdown-recovery, services/motorway-assistance
+S: Highway Code rule 277=https://www.gov.uk/guidance/the-highway-code/breakdowns-and-incidents-274-to-287
