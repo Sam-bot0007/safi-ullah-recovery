@@ -5,10 +5,10 @@ empty the pages leave them out (and Areas/Contact show a draft note instead)."""
 import json,os,datetime,html,urllib.parse
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));C=json.load(open(R+'/src/config.json'));OUT=R+('/dist/' if os.environ.get('LIVE_URL') else '/site/')
 N,PH,TEL=C['name'],C['phone_display'],C['phone_e164'];WA=C['whatsapp_e164'].lstrip('+');LIVE=os.environ.get('LIVE_URL','');D=(LIVE or C['domain']).rstrip('/')
-TOWN=C['town'];IN=f' in {TOWN}' if TOWN else '';TODAY=datetime.date.today().isoformat()
+TOWN=C['town'];IN=' in '+(C.get('cover') or TOWN) if C.get('cover') or TOWN else '';TODAY=datetime.date.today().isoformat()
 P={'':'Home','breakdown-recovery':'Breakdown','accident-recovery':'Accident','car-van-transport':'Transport','areas-we-cover':'Areas','contact':'Contact'}
-NAV={'':'Home','breakdown-recovery':'Breakdown Recovery','accident-recovery':'Accident Recovery','car-van-transport':'Car &amp; Van Transport','areas-we-cover':'Areas We Cover','contact':'Contact'}
-FULL={'breakdown-recovery':'Breakdown Recovery','accident-recovery':'Accident Recovery','car-van-transport':'Car & Van Transport','areas-we-cover':'Areas We Cover','contact':'Contact','privacy':'Privacy'}
+NAV={'':'Home','breakdown-recovery':'Breakdown Recovery','accident-recovery':'Accident Recovery','car-van-transport':'Vehicle Transport','areas-we-cover':'Areas We Cover','contact':'Contact'}
+FULL={'breakdown-recovery':'Breakdown Recovery','accident-recovery':'Accident Recovery','car-van-transport':'Vehicle Transport','areas-we-cover':'Areas We Cover','contact':'Contact','privacy':'Privacy'}
 e=html.escape
 href=lambda s:(s or 'index')+'.html'
 def ic(n):
@@ -17,7 +17,12 @@ def ic(n):
     'wa':'<path d="M12 2.500a9.400 9.400 0 0 0-8.100 14.200L2.500 21.500l4.900-1.300A9.400 9.400 0 1 0 12 2.500z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8.600 7.300c.5-.4 1-.2 1.200.2l.7 1.600c.1.300 0 .6-.2.900l-.6.7c.7 1.400 1.800 2.400 3.200 3l.8-.9c.2-.3.5-.3.8-.2l1.600.8c.4.200.5.600.3 1.100-.5 1.100-1.600 1.500-2.700 1.200-3-.8-5.300-3.100-6-5.900-.2-1 .2-1.900.9-2.500z" fill="currentColor"/>',
     'menu':'<path d="M3 7h18M3 12h18M3 17h18" stroke="currentColor" stroke-width="2.200"/>'}[n]
     return f'<svg class="ic" viewBox="0 0 24 24" aria-hidden="true">{d}</svg>'
-ART={'breakdown':'<path d="M5 38v-6l6-2.500 5-7.500h10l7 7.500 9 2v6.500h-5M12 38H5m26 0H20"/><circle cx="16" cy="38" r="4"/><circle cx="35" cy="38" r="4"/><path d="M34 5l8 14H26zM34 10.500v4"/>',
+ART={'battery':'<rect x="5" y="15" width="38" height="25" rx="3"/><path d="M11 15v-5h7v5M30 15v-5h7v5M12 27h7M30 27h7M33.500 23.500v7"/>',
+'tyre':'<circle cx="24" cy="24" r="19"/><circle cx="24" cy="24" r="10"/><circle cx="24" cy="24" r="2.500"/><path d="M24 14v7M33.500 21l-6.800 2.200M29.900 32l-4.200-5.700M18.100 32l4.200-5.700M14.500 21l6.800 2.200"/>',
+'fuel':'<path d="M8 43V9a4 4 0 0 1 4-4h12a4 4 0 0 1 4 4v34M4 43h28M13 11h10v9H13zM28 25h4a3 3 0 0 1 3 3v7a4 4 0 0 0 8 0V18l-7-7"/>',
+'winch':'<path d="M24 4v12"/><circle cx="24" cy="19" r="3.500"/><path d="M24 23v5a8 8 0 1 1-11 7.500L9 38M13 35.500l5 3"/>',
+'scrap':'<path d="M7 8h34M24 8v7M10 15h28v5H10zM9 41v-7l5-2 4-6h12l4 6 5 2v7M9 41h30"/>',
+'motorway':'<path d="M15 5 5 43M33 5l10 38M24 6v7M24 20v8M24 35v8"/>','breakdown':'<path d="M5 38v-6l6-2.500 5-7.500h10l7 7.500 9 2v6.500h-5M12 38H5m26 0H20"/><circle cx="16" cy="38" r="4"/><circle cx="35" cy="38" r="4"/><path d="M34 5l8 14H26zM34 10.500v4"/>',
 'accident':'<path d="M4 38v-7l5-2 5-8h10l7 8 3 9h-2M9 38H4m18 0h-5"/><circle cx="13" cy="38" r="4"/><circle cx="27" cy="38" r="4"/><path d="M36 27l7-2M35 21l5-6M31 16l1-8"/>',
 'flatbed':'<path d="M4 34h26V20h8l6 7v7h-3M12 38h20M4 34v4"/><circle cx="10" cy="38" r="4"/><circle cx="37" cy="38" r="4"/><path d="M4 29v-5l4-1.500L11 17h9l4 5.500 2 1.500v5z"/>',
 'key':'<circle cx="15" cy="17" r="9"/><circle cx="13" cy="15" r="2"/><path d="M21.500 23.500 41 43M34 36l5-5M29 31l4-4"/>',
@@ -34,7 +39,7 @@ WALINK=f'https://wa.me/{WA}?text=Hi%2C%20I%20need%20vehicle%20recovery.'
 def callb(cls='',label='Call'): return f'<a class="btn call {cls}" href="tel:{TEL}">{ic("phone")}<span>{label} {PH}</span></a>'
 def wab(cls='ghost'): return f'<a class="btn {cls}" href="{WALINK}">{ic("wa")}<span>WhatsApp us</span></a>'
 def pic(n,alt,sizes='(max-width:860px) 100vw, 50vw',w=1600,h=1067,first=False):
-    return f'<img src="./assets/img/{n}.webp" srcset="./assets/img/{n}-sm.webp 800w, ./assets/img/{n}.webp {2400 if n=="truck-dusk" else 1600}w" sizes="{sizes}" width="{w}" height="{h}" alt="{alt}" '+('fetchpriority="high">' if first else 'loading="lazy" decoding="async">')
+    return f'<img src="./assets/img/{n}.webp" srcset="./assets/img/{n}-sm.webp 800w, ./assets/img/{n}.webp { {"truck-dusk":2400,"ah-truck":1120}.get(n,1600) }w" sizes="{sizes}" width="{w}" height="{h}" alt="{alt}" '+('fetchpriority="high">' if first else 'loading="lazy" decoding="async">')
 def head2(h,p,eye=''): return f'<div class="head">'+(f'<p class="eye">{eye}</p>' if eye else '')+f'<h2>{h}</h2><p class="lede">{p}</p></div>'
 def rows(h,p,items,cls='',two=False): return f'<section class="{cls}"><div class="wrap">{head2(h,p)}<dl class="rows{" two" if two else ""}">'+''.join(f'<div><dt>{a}</dt><dd>{b}</dd></div>' for a,b in items)+'</dl></div></section>'
 def steps(h,p,items,cls='dark',eye=''):
@@ -60,7 +65,7 @@ def reqform():
     return f'''<form class="req" id="req" data-wa="{WA}" novalidate><h2>Request recovery</h2><p>Fill this in and it opens in WhatsApp, ready to send.</p>
 <div class="two"><label for="f-name">Your name<input id="f-name" autocomplete="name"></label><label for="f-tel">Phone number<input id="f-tel" type="tel" autocomplete="tel"></label></div>
 <label for="f-where">Where is the vehicle?<input id="f-where" placeholder="Postcode, road or landmark"></label>
-<label for="f-need">What do you need?<select id="f-need"><option>Breakdown recovery</option><option>Accident recovery</option><option>Car or van transport</option><option>Something else</option></select></label>
+<label for="f-need">What do you need?<select id="f-need"><option>Breakdown recovery</option><option>Accident recovery</option><option>Jump start, tyre or fuel</option><option>Winch out</option><option>Vehicle transport</option><option>Scrap car collection</option><option>Something else</option></select></label>
 <label for="f-msg">Vehicle and what's happened<textarea id="f-msg" rows="2" placeholder="For example: Ford Focus, won't start"></textarea></label>
 <a class="btn" id="f-go" href="{WALINK}">{ic("wa")}<span>Continue on WhatsApp</span></a><p class="note" role="status">In a hurry? Call {PH}.</p></form>'''
 def split(img,alt,h,body,cls='',flip=False):
@@ -81,7 +86,7 @@ def phead(slug,h1,lede,img='truck-dusk',alt='',w=1600,h=1067):
 
 def page(slug,title,desc,body,fq=(),service=None):
     canon=f'{D}/{"" if not slug else href(slug)}' if D else ''
-    biz={"@type":"AutomotiveBusiness","@id":(D or '')+"/#business","name":N,"telephone":TEL,"description":"Vehicle recovery for cars and vans: breakdown recovery, accident recovery and vehicle transport.",
+    biz={"@type":"AutomotiveBusiness","@id":(D or '')+"/#business","name":N,"telephone":TEL,"description":"24/7 vehicle recovery and transport"+IN+": breakdown and accident recovery, jump starts, tyre changes, fuel delivery, winch outs, scrap car collection and long distance recovery.","openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"00:00","closes":"23:59"},
       "contactPoint":{"@type":"ContactPoint","telephone":TEL,"contactType":"customer service","availableLanguage":"en"}}
     if D: biz|={"url":D+'/',"logo":D+'/assets/img/icon-180.png',"image":D+'/assets/img/share.jpg'}
     if TOWN: biz["address"]={"@type":"PostalAddress","addressLocality":TOWN,"addressCountry":"GB"}
@@ -100,7 +105,7 @@ def page(slug,title,desc,body,fq=(),service=None):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(title)}</title>
-<meta name="claude:search" content="Website for a UK vehicle recovery company, covering breakdown, accident recovery and car and van transport. Visitors call, message on WhatsApp or send a map pin. Black and purple design with condensed capitals, recovery truck photos, a request form, a problem picker and a floating WhatsApp button.">
+<meta name="claude:search" content="Website for a UK vehicle recovery company, covering breakdown and accident recovery, roadside help and vehicle transport. Visitors call, message on WhatsApp or send a map pin. AH Breakdown Recovery covers Manchester and Oldham 24/7. Black and blue design with condensed capitals, the company's own truck, a request form, a problem picker and a floating WhatsApp button.">
 <meta name="description" content="{e(desc)}">
 <meta name="theme-color" content="#0c0a12">
 {og}<meta property="og:type" content="website">
@@ -119,9 +124,9 @@ def page(slug,title,desc,body,fq=(),service=None):
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header>
-<div class="tip"><div class="wrap"><span>Broken down right now? <a href="tel:{TEL}">Call {PH}</a></span><span>Recovery for cars and vans{IN}</span></div></div>
+<div class="tip"><div class="wrap"><span>Broken down right now? <a href="tel:{TEL}">Call {PH}</a></span><span>Open 24/7{IN}</span></div></div>
 <div class="top"><div class="wrap"><a class="btn ghost" href="./index.html#find-me">{ic("pin")}<span>Send my location</span></a>
-<a class="logo" href="./index.html"><img src="./assets/img/logo-on-dark.svg" alt="{N}, home" width="285" height="64"></a>
+<a class="logo" href="./index.html"><img src="./assets/img/logo-on-dark.svg" alt="{N}, home" width="315" height="64"></a>
 <a class="btn whitebtn" href="tel:{TEL}">{ic("phone")}<span>{PH}</span></a>
 <button class="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">{ic("menu")}</button></div></div>
 <nav class="main" id="nav" aria-label="Main"><div class="wrap">{nav}<a class="navcall" href="tel:{TEL}">{ic("phone")}{PH}</a></div></nav>
@@ -130,7 +135,7 @@ def page(slug,title,desc,body,fq=(),service=None):
 {body}
 </main>
 <footer><div class="wrap"><div class="g">
-<div><img src="./assets/img/logo-on-dark.svg" alt="" width="285" height="64"><p>Breakdown recovery, accident recovery and vehicle transport for cars and vans{IN}.</p></div>
+<div><img src="./assets/img/logo-on-dark.svg" alt="" width="315" height="64"><p>Breakdown recovery, accident recovery and vehicle transport{IN}, 24 hours a day.</p></div>
 <div><h3>Services</h3><ul>{li(["breakdown-recovery","accident-recovery","car-van-transport"])}</ul></div>
 <div><h3>Get in touch</h3><ul><li><a href="tel:{TEL}">{PH}</a></li><li><a href="{WALINK}">WhatsApp</a></li>{li(["areas-we-cover","contact"])}</ul></div>
 </div><div class="fine"><span>© {TODAY[:4]} {N}</span><a class="credit" href="https://webspires.co.uk" target="_blank" rel="noopener">Developed with <svg viewBox="0 0 24 24" role="img" aria-label="love"><path fill="currentColor" d="M12 21S3 14.600 3 8.700A4.700 4.700 0 0 1 12 6.800a4.700 4.700 0 0 1 9 1.900C21 14.600 12 21 12 21z"/></svg> by <b>Webspires</b></a><a href="./privacy.html">Privacy</a></div></div></footer>
@@ -143,26 +148,34 @@ def page(slug,title,desc,body,fq=(),service=None):
     open(OUT+href(slug),'w').write(doc)
 
 # ───────────── Home
-hf=[("What does Safi Ullah Recovery do?",f"We recover and transport cars and vans. That covers vehicles that have broken down, vehicles that can't be driven after an accident, and planned moves such as non-runners and newly bought cars. Call {PH} to arrange it."),
+hf=[("What does AH Breakdown Recovery do?",f"We recover and transport vehicles{IN}, 24 hours a day. That includes breakdown and accident recovery, jump starts, tyre changes, fuel delivery, winch outs, scrap car collection, dealer and auction collections, and long distance recovery. Call {PH} to arrange it."),
+("Are you open at night and at weekends?",f"Yes. We're open 24 hours a day, 365 days a year, including bank holidays. Call or WhatsApp {PH}."),
+("What vehicles can you recover?","Cars, vans, 4x4s, commercial vehicles and motorbikes. For anything large or heavy, tell us the make, model and weight when you call so we can check it before setting off."),
 ("How much does vehicle recovery cost?","It depends on where the vehicle is, where it's going and what condition it's in. Call with those three things and we'll talk you through it before you decide."),
 ("What details do you need when I call?","Your location, the make and model, what has happened, and where you'd like the vehicle taken. If you can't work out where you are, use the location button on this site."),
 ("Can you take my car to a garage I choose?","Tell us the garage's name and postcode when you call. If it's closed, we'll need to agree where the car can be left safely and what to do with the keys."),
 ("Do I need breakdown cover to call you?","No. You can call us directly. If you do have breakdown cover, check it first, because recovery may already be included."),
 ("Should I stay with my vehicle?","Only if it's safe. On a motorway or fast road, get out through the left-hand doors and wait behind the barrier, well away from traffic. In a car park or on a quiet street, staying nearby makes the handover easier.")]
-page('',f'Vehicle Recovery{IN} for Cars & Vans | {N}',f'Broken down, had an accident or need a car moved? {N} collects cars and vans{IN}. Call {PH} or send your location on WhatsApp.',
-f'''<section class="hero">{pic("truck-dusk","A recovery driver in hi-vis walking past a recovery truck carrying a car","(min-width:1021px) 142vw, 100vw",1600,1200,True)}<div class="wrap"><div>
-<p class="eye">Vehicle recovery for cars and vans{IN}</p><h1>Broken down? We'll come and get you.</h1><p class="lede">Tell us where you are and what's happened. We'll collect your vehicle and take it where it needs to go.</p>
+page('',f'24/7 Breakdown Recovery Manchester & Oldham | {N}',f'Broken down or had an accident{IN}? 24/7 vehicle recovery, jump starts, tyre changes and transport. Call or WhatsApp {PH}.',
+f'''<section class="hero">{pic("ah-truck","The AH Breakdown Recovery truck, black with blue stripes, parked with its flatbed empty","(min-width:1021px) 64vw, 100vw",1120,1076,True)}<div class="wrap"><div>
+<p class="eye">24/7 recovery{IN}</p><h1>Broken down? We'll come and get you.</h1><p class="lede">We do everything to do with vehicle recovery, day and night. Tell us where you are and what's happened, and we'll take it from there.</p>
 <div class="acts">{callb("big")}<a class="btn ghost" href="#find-me">{ic("pin")}<span>Send my location</span></a></div></div>{reqform()}</div></section>
-<div class="strip"><div class="wrap"><ul><li><i>{art("van")}</i><div><b>Cars &amp; vans</b><span>Running or not</span></div></li><li><i>{art("phone")}</i><div><b>One number</b><span>For every kind of job</span></div></li><li><i>{art("pin")}</i><div><b>Map pin</b><span>Send exactly where you are</span></div></li><li><i>{art("route")}</i><div><b>Your choice</b><span>Garage, home or elsewhere</span></div></li></ul></div></div>
-'''+picker()+cards("Whatever's stopped you, we can move it","Six common jobs, one phone number. If yours isn't here, ring and describe it.",
-[("breakdown","Breakdown recovery","Won't start, overheating, flat battery, burst tyre or a warning light you don't trust.","What to do while you wait","breakdown-recovery"),
-("accident","Accident recovery","For when the car can't, or shouldn't, be driven away after a collision.","What to do at the scene","accident-recovery"),
-("flatbed","Non-runners","Cars that have sat for months, failed an MOT or simply won't go.","How to get it ready","car-van-transport"),
-("key","Auction and private buys","Bought a car you can't drive home yet? We'll collect it for you.","How a planned move works","car-van-transport"),
-("van","Van recovery","Work vans moved to a garage, a buyer or back to base.","Moving a van","car-van-transport"),
+<div class="strip"><div class="wrap"><ul><li><i>{art("phone")}</i><div><b>Open 24/7</b><span>365 days a year</span></div></li><li><i>{art("pin")}</i><div><b>Manchester</b><span>and Oldham</span></div></li><li><i>{art("van")}</i><div><b>All vehicles</b><span>Motorbikes to commercials</span></div></li><li><i>{art("route")}</i><div><b>Any distance</b><span>Local or long distance</span></div></li></ul></div></div>
+'''+picker()+cards("Everything to do with vehicle recovery","Cars, vans, 4x4s, commercials and motorbikes. If your job isn't here, ring and describe it.",
+[("breakdown","Breakdown recovery","Won't start, overheating or a warning light you don't trust? We'll collect it.","What to do while you wait","breakdown-recovery"),
+("accident","Accident recovery","For when the vehicle can't, or shouldn't, be driven after a collision.","What to do at the scene","accident-recovery"),
+("battery","Jump starts","Flat battery at home, at work or at the roadside.","Roadside help","breakdown-recovery"),
+("tyre","Tyre changes","A puncture or blowout, and no safe way to change the wheel yourself.","Roadside help","breakdown-recovery"),
+("fuel","Fuel delivery","Run out before the next station? We'll bring fuel to you.","Roadside help","breakdown-recovery"),
+("winch","Winch outs","Stuck in mud, a ditch or snow, or slid off the road.","Roadside help","breakdown-recovery"),
+("motorway","Motorway assistance","Stopped on the M60, M62 or another motorway? Get safe first, then call.","Motorway steps","breakdown-recovery"),
+("flatbed","Vehicle transport","Non-runners, project cars and vehicles with no MOT, moved by truck.","How a planned move works","car-van-transport"),
+("key","Dealer and auction collections","Collected from the seller, dealer or auction site and delivered.","Arranging a collection","car-van-transport"),
+("scrap","Scrap car collection","An old or damaged vehicle taken away from your home or yard.","What to have ready","car-van-transport"),
+("route","Long distance recovery","Moves well beyond Manchester, at one end or both.","Planning a longer trip","car-van-transport"),
 ("garage","Garage to garage","Moves between workshops, body shops, specialists and MOT stations.","Arranging a transfer","car-van-transport")],"Services")
 +f'''<section class="dark"><div class="wrap why"><ul>'''+"".join(f'<li class="card">{art(i)}<h3>{t}</h3><p>{d}</p></li>' for i,t,d in [
-("phone","Talk to us directly","One number for breakdowns, accidents and planned moves. If you'd rather type, use the form or WhatsApp."),
+("phone","Open day and night","One number, 24 hours a day, for every kind of job. If you'd rather type, use the form or WhatsApp."),
 ("pin","No need to describe the road","Send a map pin on WhatsApp and we'll see exactly where you've stopped."),
 ("list","Agreed before we set off","You'll know what's been arranged and where the vehicle is going."),
 ("route","You choose the destination","Your garage, your home or another address. If you're not sure, we'll talk it through."),
@@ -179,28 +192,35 @@ f'''<section class="hero">{pic("truck-dusk","A recovery driver in hi-vis walking
 +'''<section class="stone"><div class="wrap"><div class="head"><p class="eye">Stay safe</p><h2>Stopped on a motorway?</h2><p class="lede">Leave by the left-hand doors and get behind the barrier before you call anyone. If you're stuck in a live lane or in danger, call 999.</p></div></div></section>'''
 +sheet("Four things to tell us","Have these ready and the call takes a minute. Don't worry if you're missing one: ring anyway and we'll work it out together.",
 [("Where you are","A postcode, road name and direction, a shop or pub nearby, or a map pin on WhatsApp."),
-("What you're driving","Make, model and whether it's a car or van. Say if it's electric, automatic, lowered or loaded."),
+("What you're driving","Make, model and what type of vehicle it is. Say if it's electric, automatic, lowered or loaded."),
 ("What's happened","Does it start? Do the wheels turn and does it steer? Is anything hanging off or leaking?"),
 ("Where it's going","Your garage, your home or somewhere else. If you haven't decided, we'll talk it through.")])
 +loc("")+rows("Do you need recovery, or something simpler?","A quick check could save you a call-out. If you're in any doubt about safety, don't drive it.",
 [("Try these first","Is the car in park or neutral, or the clutch fully down? Is there fuel or charge? Has the key battery died? Many cars have a backup way to start, shown in the handbook."),
-("It may just need a tyre or battery","If the car is somewhere safe and nothing else is wrong, a mobile tyre or battery fitter may be all you need."),
-("Call for recovery","If it won't move, isn't safe to drive, is damaged, or you've had a red warning light, it needs to be carried rather than driven.")])+faqs(hf)+end("Ready when you are.","Call and tell us where you are. If talking is difficult, message us on WhatsApp instead."),hf)
+("It may just need a tyre or battery","We do jump starts and tyre changes, so you may not need to be recovered at all. Tell us what's happened and we'll say."),
+("Call for recovery","If it won't move, isn't safe to drive, is damaged, or you've had a red warning light, it needs to be carried rather than driven.")])+faqs(hf)+end("Here day and night.","Call and tell us where you are. If talking is difficult, message us on WhatsApp instead."),hf)
 
 # ───────────── Breakdown
 bf=[("What should I do first when my car breaks down?","Get yourself and your passengers safe. Pull as far left as you can, switch on your hazard lights, and leave the car if staying in it is risky. Then call for recovery."),
 ("Can I use a warning triangle?","On ordinary roads, yes: the Highway Code says to place it at least 45 metres behind the vehicle on the same side of the road. Never use one on a motorway."),
 ("Can you recover an automatic or electric car?","Tell us when you call. Many automatics and electric cars shouldn't be towed with their driven wheels on the ground, so we need to know in advance to plan how it's moved."),
 ("What if I've lost the keys or the steering is locked?","Mention it on the phone. A locked steering wheel or a car stuck in gear changes how the vehicle has to be loaded, so it's much better to know before we set off."),
-("Will you repair my car at the roadside?","We're a recovery service, so our job is to get the vehicle to somewhere it can be repaired. Tell us the symptoms and we'll say whether recovery is the right call."),
+("Will you repair my car at the roadside?","We do jump starts, tyre changes and fuel delivery at the roadside. Anything that needs a workshop, we can take to a garage for you."),
 ("Can passengers travel with the recovery truck?","It depends on the seats available and how many of you there are. Tell us on the call, including any children, so you can plan how everyone gets home.")]
-page('breakdown-recovery',f'Breakdown Recovery{IN} | Cars & Vans | {N}',f'Car or van broken down{IN}? We collect it and take it to your garage or home. What to do while you wait, and what to tell us. Call {PH}.',
-phead('breakdown-recovery','Breakdown recovery',"If your car or van won't start or isn't safe to drive, we'll collect it and take it to a garage, your home or another address you choose.","bonnet","Two people looking under the bonnet of a broken-down car")
+page('breakdown-recovery',f'Breakdown Recovery Manchester & Oldham 24/7 | {N}',f'Broken down{IN}? 24/7 recovery, jump starts, tyre changes, fuel delivery and winch outs. Call {PH}.',
+phead('breakdown-recovery','Breakdown recovery',"24/7 breakdown help across Manchester and Oldham. If we can't get you moving at the roadside, we'll take your vehicle to a garage, your home or another address.","bonnet","Two people looking under the bonnet of a broken-down car")
 +steps("While you wait, stay safe","The most important thing is where you're standing. These steps follow Highway Code and National Highways advice.",
 [("Get off the road","Move left if the car still rolls: a side road, lay-by, services or emergency area. Put your hazard lights on, and sidelights too if it's dark or visibility is poor."),
 ("Get out on the left","On a motorway or fast road, everyone leaves by the left-hand doors and waits behind the barrier, away from the car and clear of traffic."),
 ("Call for help in the right order","On a motorway, call National Highways on 0300 123 5000 or use a roadside emergency phone. Stuck in a live lane, or in danger? Stay belted in with your hazards on if you can't get out safely, and call 999."),
 ("Then call us","Once you're safe, call with your location. Keep your phone charged and stay where you can hear it.")],"dark")
++rows("Help at the roadside","Not every breakdown needs a truck. Tell us what's happened and we'll say what we can do.",
+[("Jump starts","Clicking, slow cranking or no lights usually means a flat battery. Tell us if it's a hybrid or electric, because they have their own procedure."),
+("Tyre changes","Tell us the tyre size if you can read it, whether you have a spare, and where the locking wheel nut is kept."),
+("Fuel delivery","Tell us petrol or diesel, and check the filler cap if you're not sure. If you've put the wrong fuel in, don't start the engine."),
+("Winch outs","Stuck in mud, snow or a ditch? Don't keep spinning the wheels. Send a photo so we can see the angle and what's around it."),
+("Motorway assistance","Get behind the barrier and call National Highways on 0300 123 5000 first. Then call us with the motorway, direction and nearest marker post."),
+("Motorbikes and 4x4s","Tell us the type of bike or vehicle, whether it rolls, and whether the steering lock is on, so we bring the right straps.")],"")
 +rows("Problems that usually end in recovery","You don't need to know what's wrong. Describe what you see, hear or smell. These are the common ones.",
 [("It won't start","Clicking, slow cranking or complete silence often points to the battery, starter or alternator. If a jump start hasn't held, driving on is a gamble."),
 ("It's overheating","Steam or a temperature needle in the red means stop now. Never open a hot radiator cap. Driving on can turn a small leak into a ruined engine."),
@@ -219,8 +239,8 @@ af=[("Do I have to call the police after an accident?","Call 999 if anyone is hu
 ("Can I choose where my car is taken?","Tell us where you'd like it to go: your garage, a body shop or your home. If the police are handling the scene, they may arrange removal themselves."),
 ("Is my car safe to drive after a small bump?","Not always. Leaking fluid, a rubbing wheel, broken lights, a deployed airbag or a bonnet that won't latch are all good reasons not to drive it."),
 ("What should I take out of the car?","Phone, wallet, house keys, medication, child seats, documents and any dashcam memory card. If the car might be written off, assume you won't see it again soon.")]
-page('accident-recovery',f'Accident Recovery{IN} | Car & Van Collection | {N}',f'Car not driveable after an accident? {N} collects damaged cars and vans{IN}. What to do at the scene and who to call first. Call {PH}.',
-phead('accident-recovery','Accident recovery',"If your car or van can't be driven after a collision, we'll collect it and take it to a garage, a body shop or your home. Check everyone is safe first.","chains","A gloved hand securing a car wheel to a truck bed with a chain")
+page('accident-recovery',f'Accident Recovery Manchester & Oldham 24/7 | {N}',f'Not driveable after an accident{IN}? We collect damaged vehicles 24/7. What to do at the scene and who to call first. Call {PH}.',
+phead('accident-recovery','Accident recovery',"If your vehicle can't be driven after a collision, we'll collect it, day or night, and take it to a garage, a body shop or your home. Check everyone is safe first.","chains","A gloved hand securing a car wheel to a truck bed with a chain")
 +steps("What to do at the scene","It's hard to think straight after a crash. Work down this list.",
 [("Stop and check for injuries","Stop, switch off the engine and put your hazard lights on. Call 999 if anyone is hurt, there's a fire risk, or the road is blocked. Don't move an injured person unless they're in immediate danger."),
 ("Get clear of traffic","Move people to safety before you worry about vehicles. If the cars can be moved safely and nobody is hurt, photograph their positions first."),
@@ -244,14 +264,17 @@ tf=[("Can you move a car that doesn't run?","Yes, non-runners are a normal part 
 ("How much notice do you need?","For planned moves, call as soon as you have a date or a collection window. The more notice you give, the easier it is to fit around you."),
 ("Can I leave belongings in the vehicle?","Take out valuables, loose items and anything heavy. They can shift on the move, and extra weight matters, especially in vans."),
 ("Do I have to be there?","Someone needs to hand over the keys and someone needs to receive them. That doesn't have to be you, as long as we have a name and number for each end.")]
-page('car-van-transport',f'Car & Van Transport{IN} | Non-Runners Moved | {N}',f'Moving a car or van you can\'t or don\'t want to drive? Non-runners, auction purchases and project cars collected and delivered{IN}. Call {PH}.',
-phead('car-van-transport','Car and van transport',"Need a vehicle moved from one place to another? We carry non-runners, auction and private purchases, project cars and vans, across town or further.","on-flatbed","A classic car being carried on the back of a recovery truck")
+page('car-van-transport',f'Vehicle Transport Manchester & Oldham | {N}',f'Vehicle transport{IN}: non-runners, dealer and auction collections, scrap cars and long distance moves. Call {PH}.',
+phead('car-van-transport','Vehicle transport',"Need a vehicle moved? We carry non-runners, dealer and auction purchases, scrap cars, vans and motorbikes, locally or long distance.","on-flatbed","A classic car being carried on the back of a recovery truck")
 +rows("What people ask us to move","None of these are emergencies, so we can plan around your day. Call with both postcodes to get started.",
 [("Non-runners","Cars that have sat on a drive, failed an MOT or need a specialist who's too far to drive to."),
 ("Auction purchases","Bought online or in the hall and need it away before storage charges start."),
 ("Private sales","You've bought a car that isn't taxed or insured yet, or that you'd rather not trust on a long first drive."),
 ("Classics and projects","Unfinished restorations and cars that only come out on dry days. Tell us about low clearance."),
-("Vans","Work vans going to a garage, a buyer or a new depot. Empty them first if you can."),
+("Vans and commercials","Work vehicles going to a garage, a buyer or a new depot. Empty them first if you can, and tell us the weight."),
+("Scrap cars","Have your ID, the keys and the V5C log book ready if you have them. Tell us if it has no wheels or is boxed in."),
+("Dealer collections","Stock moved between sites, or a sold car delivered to its new owner."),
+("Long distance","Tell us both postcodes and any time limits at either end, so the day can be planned properly."),
 ("Garage to garage","Moving a customer's car between a workshop, body shop, specialist or MOT station.")])
 +steps("How a planned move works","There's no rush with these jobs, so everything is agreed before the day.",
 [("Call with the basics","Both postcodes, the make and model, and whether it runs. Message photos on WhatsApp if there's anything unusual."),
@@ -267,22 +290,23 @@ phead('car-van-transport','Car and van transport',"Need a vehicle moved from one
 [("It has no MOT","You can only drive it to a pre-booked MOT test or to a repair place, and it still has to be roadworthy and insured."),
 ("It isn't insured for you","Buying a car doesn't put you on a policy. Without insurance in place you can't legally drive it home."),
 ("It has stood for months","Old fuel, seized brakes, perished tyres and a weak battery tend to show up a few miles down the road, not on the drive.")])
-+split("worker","A recovery worker in hi-vis beside a car on a truck bed","What to have ready when you call",
++split("ah-truck","The AH Breakdown Recovery truck with its flatbed empty","What to have ready when you call",
 "<p>With this information we can tell you straight away whether we can do it and what happens next.</p><ul><li>Collection and delivery postcodes</li><li>Make, model and registration</li><li>Whether it starts, rolls, steers and brakes</li><li>Anything unusual: lowered, long wheelbase, missing wheels</li><li>The date you'd like, and how flexible you are</li><li>A name and number at each end</li></ul>",flip=True)
-+faqs(tf)+end("Got something to move?","Call with both postcodes and the make and model."),tf,'Car and van transport')
++faqs(tf)+end("Got something to move?","Call with both postcodes and the make and model."),tf,'Vehicle transport')
 
 # ───────────── Areas
-rf=[("How do I find out if you cover my area?",f"Call {PH} with your postcode, or the vehicle's postcode if it's somewhere else. You'll get a yes or no straight away."),
+rf=[("Do you cover all of Manchester and Oldham?",f"Yes, we cover Manchester and Oldham 24 hours a day. If you're outside those areas, call {PH} anyway, because we also do long distance recovery."),
+("How do I find out if you cover my area?",f"Call {PH} with your postcode, or the vehicle's postcode if it's somewhere else. You'll get a yes or no straight away."),
 ("Can you take my car a long way from where it broke down?","Tell us both ends of the journey when you call. A longer trip can make sense if your own garage is near home and you're not."),
 ("What if I don't know the postcode?","Use the location button on this page. It puts a map pin into a WhatsApp message, which is more accurate than a postcode on a long road."),
-("Can you collect from a motorway?","If you've stopped on a motorway, contact National Highways first on 0300 123 5000. They manage the scene and will tell you what can happen next. Once you're at a safe collection point, call us."),
+("Can you collect from a motorway?","We offer motorway assistance. Get behind the barrier and contact National Highways first on 0300 123 5000, because they manage the scene. Then call us with the motorway, direction and nearest marker post."),
 ("Can you get into a multi-storey or underground car park?","Many have height limits too low for a recovery truck. Tell us the height shown at the entrance and which level you're on, so we can say what's possible.")]
-if C['towns']: areas='<ul class="areas">'+''.join(f'<li>{e(t)}</li>' for t in C['towns']+C['roads'])+'</ul>'
+if C['towns']: areas='<dl class="rows two"><div><dt>Recovery in Manchester</dt><dd>Breakdowns, accidents and planned moves anywhere in the city. In the centre, tell us about parking restrictions, height limits and which side of the road you are on. In a multi-storey, give us the level and the height shown at the entrance.</dd></div><div><dt>Recovery in Oldham</dt><dd>Breakdowns, accidents and planned moves across Oldham. On steep or narrow streets, tell us which way the vehicle is facing. On the moorland roads, a map pin is far quicker than describing where you are.</dd></div></dl>'
 elif LIVE: areas=f'<div class="acts" style="justify-content:center">{callb()}{wab("wabtn")}</div>'
 else: areas='<div class="draft"><b>Draft note for you, not for customers.</b> The client\'s base town, the nearby towns and the main roads go here. They will also be added to the page titles and headings, which is what helps the site appear in local searches.</div>'
-page('areas-we-cover',f'Areas We Cover | Vehicle Recovery{IN} | {N}',f'Find out if {N} can reach you{IN}, and how to describe exactly where you are. Call {PH} with your postcode or send a map pin.',
-phead('areas-we-cover','Areas we cover',f"The quickest way to check is to call with your postcode. We'll tell you straight away whether we can reach you.","truck-dusk","A recovery truck carrying a black car at dusk",1600,1200)
-+f'<section><div class="wrap">{head2("Where we work","We recover vehicles locally and can talk through longer journeys. If you are just outside the area, it is still worth asking.")}{areas}</div></section>'
+page('areas-we-cover',f'Recovery in Manchester & Oldham | Areas We Cover | {N}',f'{N} covers Manchester and Oldham 24/7, with long distance recovery too. Call {PH} with your postcode or send a map pin.',
+phead('areas-we-cover','Areas we cover',f"We cover Manchester and Oldham, day and night. Further out? Call with your postcode and we'll tell you straight away.","truck-dusk","A recovery truck carrying a black car at dusk",1600,1200)
++f'<section><div class="wrap">{head2("Where we work","Our home patch is Manchester and Oldham. We also do long distance recovery, so a job can start here and finish anywhere else.")}{areas}</div></section>'
 +loc("stone")
 +rows("How to describe where you are","The right details depend on where you've stopped. Give us the one that fits.",
 [("On a motorway","Read the nearest blue marker sign or the small post at the roadside: it gives the motorway, direction and distance. Then call National Highways first."),
@@ -291,7 +315,7 @@ phead('areas-we-cover','Areas we cover',f"The quickest way to check is to call w
 ("In a car park","The name, the level, and the height limit at the entrance. Say if the car is nose-in or boxed in."),
 ("At home or work","The full address, and whether a truck can stop outside. Mention permits, gates or a steep drive."),
 ("At a garage or auction","The business name, their opening hours and who to ask for when we arrive.")])
-+split("worker","A recovery worker in hi-vis beside a car on a truck bed","Places that need extra planning",
++split("ah-truck","The AH Breakdown Recovery truck with its flatbed empty","Places that need extra planning",
 "<p>None of these rule out recovery, but we need to hear about them before anyone sets off.</p><ul><li>Low bridges, barriers and height limits</li><li>Narrow lanes with no room to turn</li><li>Mud, grass, sand or snow</li><li>Steep driveways and tight bends</li><li>Red routes, bus lanes and pedestrian streets</li><li>Private land where you need permission to enter</li></ul>","stone",True)
 +rows("Drop it nearby or take it home?","If you've broken down away from home, it's worth a minute's thought before the vehicle is loaded.",
 [("A garage close by","Good for simple faults that could be fixed the same day. Ring first to check they have space, and work out how you'd get back to collect it."),
@@ -305,9 +329,9 @@ cf=[("What's the fastest way to reach you?",f"Call {PH}. If you can't talk, or y
 ("Can I send photos of the vehicle?","Yes, on WhatsApp. One of the whole vehicle, one of the damage or problem, and one showing where it's parked are the most useful."),
 ("Can I book a collection for another day?","Yes. For planned moves, call or message with both postcodes, the vehicle's details and the date you'd like.")]
 hrs=f'<p class="lede">{e(C["hours"])}</p>' if C['hours'] else '' if LIVE else '<div class="draft"><b>Draft note for you, not for customers.</b> Opening hours go here once the client confirms them. If they really do answer day and night, "24 hours" should also go on the home page.</div>'
-page('contact',f'Contact {N} | Call {PH}',f'Call {N} on {PH} for car and van recovery{IN}, or send your location and photos on WhatsApp.',
-f'''<section class="hero sub">{pic("truck-dusk","","100vw",1600,1200,True)}<div class="wrap form"><div><nav class="crumb" aria-label="Breadcrumb"><a href="./index.html">Home</a> / Contact</nav><h1>Call us and tell us where you are</h1>
-<a class="num" href="tel:{TEL}">{PH}</a><p class="lede">For a vehicle that needs collecting now, please ring. For photos, a map pin or a planned move, WhatsApp works well.</p><div class="acts">{callb("big").replace(f"Call {PH}","Call now")}{wab()}</div></div>{reqform()}</div></section>'''
+page('contact',f'Contact {N} | Call {PH}',f'Call or WhatsApp {N} on {PH}, 24/7, for vehicle recovery{IN}. Send your location and photos.',
+f'''<section class="hero sub">{pic("ah-truck","","(min-width:1021px) 64vw, 100vw",1120,1076,True)}<div class="wrap form"><div><nav class="crumb" aria-label="Breadcrumb"><a href="./index.html">Home</a> / Contact</nav><h1>Call us and tell us where you are</h1>
+<a class="num" href="tel:{TEL}">{PH}</a><p class="lede">We're open 24 hours a day. If you need collecting now, please ring. For photos, a map pin or a planned move, WhatsApp works well.</p><div class="acts">{callb("big").replace(f"Call {PH}","Call now")}{wab()}</div></div>{reqform()}</div></section>'''
 +loc("stone")
 +rows("What to have ready","Any of these you can't answer, we'll work out together.",
 [("Location","Postcode, road and direction, landmark or map pin."),("Vehicle","Make, model, registration, and whether it's manual, automatic or electric."),("Condition","Whether it starts, rolls and steers, and any damage or leaks."),("Destination","The garage, home or other address it needs to go to."),("People","How many of you there are, and whether anyone is waiting somewhere unsafe."),("Your number","A mobile that's switched on, with enough battery for us to ring back.")])
@@ -332,7 +356,7 @@ u=lambda s:f'{D}/{href(s)}' if D else href(s)
 qa=''.join(f'\n### {q}\n{a}\n' for q,a in hf+bf[:4]+af[:4]+tf[:4]+rf[:2])
 open(OUT+'llms.txt','w').write(f'''# {N}
 
-> {N} is a UK vehicle recovery business. It recovers cars and vans after breakdowns and accidents, and transports non-runners and purchased vehicles.
+> {N} is a UK vehicle recovery business. It covers Manchester and Oldham 24 hours a day, 365 days a year, and also does long distance recovery.\n\nServices: breakdown recovery, accident recovery, vehicle transport, jump starts, tyre changes, fuel delivery, winch outs, scrap car collection, motorway assistance, dealer and auction collections, long distance recovery.\n\nVehicles: cars, vans, 4x4s, commercials and motorbikes.
 
 - Phone: {PH} ({TEL})
 - WhatsApp: {C["whatsapp_e164"]}

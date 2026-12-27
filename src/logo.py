@@ -1,4 +1,4 @@
-"""Draws the Safi Ullah Recovery logo files (text converted to outlines)."""
+"""Draws the AH Breakdown Recovery logo files (text converted to outlines)."""
 import sys,io
 from fontTools.ttLib import TTFont
 from fontTools.varLib.instancer import instantiateVariableFont as inst
@@ -10,17 +10,17 @@ def text(s,size,x,y,wght,wdth,track=0):
     for c in s:
         g=cm[ord(c)]; p=SVGPathPen(gs,lambda v:f'{v:.2f}'.rstrip('0').rstrip('.')); gs[g].draw(TransformPen(p,(k,0,0,-k,x,y))); d+=p.getCommands(); x+=gs[g].width*k+track
     return d,x-track
-# The S is a tow hook: a ring at the top, a sharpened tip at the bottom.
-def hook(c,ring): return (f'<path d="M39.5 14.6C36.9 12.6 34 12 31 12c-7 0-12 4-12 10 0 12.5 26 8 26 21 0 7-6 11-13.5 11-6 0-10.700-2.500-13.200-7" fill="none" stroke="{c}" stroke-width="8.500"/>'
-  f'<path d="M14.400 49.300 13.4 36.4 25.6 42.2 22.400 45.200 21 49.500z" fill="{c}"/><circle cx="44" cy="17" r="6" fill="none" stroke="{ring}" stroke-width="4"/>')
-INK,PURPLE,LILAC,WHITE='#0C0A12','#7A2BFF','#B99AFF','#FFFFFF'
-def svg(w,h,b): return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" role="img" aria-label="Safi Ullah Recovery">{b}</svg>'
-badge=f'<rect width="64" height="64" rx="14" fill="{PURPLE}"/>'+hook(WHITE,'#D9C7FF')
-a,x1=text('SAFI ULLAH',41,77,33.500,900,76,0)
-b,x2=text('RECOVERY',20,77.500,57,700,100,0); gap=(x1-x2)/7
-b,x2=text('RECOVERY',20,77.500,57,700,100,gap)
-W=round(max(x1,x2)+2)
+INK,BLUE,SKY,WHITE='#090C12','#1263E6','#4C93FF','#FFFFFF'
+SK='transform="translate(11 0) skewX(-10)"'
+def svg(w,h,b): return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" role="img" aria-label="AH Breakdown Recovery">{b}</svg>'
+ah,x0=text('AH',74,0,53,900,72,-1)
+a,x1=text('BREAKDOWN',35,x0+9,24.500,900,78,0)
+b,x2=text('RECOVERY',35,x0+9,53,900,78,0);b,x2=text('RECOVERY',35,x0+9,53,900,78,(x1-x2)/7)
+W=round(x1+13)
+line=lambda c:f'<path d="M0 58h{x1:.1f}v4H0z" fill="{c}"/>'
 def put(n,s): open(f'{OUT}/{n}.svg','w').write(s)
-put('logo-on-light',svg(W,64,badge+f'<path d="{a}" fill="{INK}"/><path d="{b}" fill="{PURPLE}"/>'))
-put('logo-on-dark',svg(W,64,badge+f'<path d="{a}" fill="{WHITE}"/><path d="{b}" fill="{LILAC}"/>'))
-put('icon',svg(64,64,badge))
+def logo(dark,blue): return svg(W,64,f'<g {SK}><path d="{ah}" fill="{dark}"/><path d="{a}{b}" fill="{blue}"/>{line(blue)}</g>')
+put('logo-on-light',logo(INK,BLUE));put('logo-on-dark',logo(WHITE,SKY))
+k,x=text('AH',39,0,0,900,72,-1)
+put('icon',svg(64,64,f'<rect width="64" height="64" rx="14" fill="{BLUE}"/><g transform="translate({32-x/2-3:.2f} 43) skewX(-10)"><path d="{k}" fill="{WHITE}"/><path d="M0 5h{x:.1f}v3.500H0z" fill="{INK}"/></g>'))
+print('logo width',W)
