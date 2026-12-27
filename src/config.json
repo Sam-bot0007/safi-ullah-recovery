@@ -5,11 +5,22 @@
   "whatsapp_e164": "+447871040312",
   "domain": "",
   "town": "",
-  "cover": "Manchester and Oldham",
+  "cover": "Greater Manchester",
   "towns": [
     "Manchester",
-    "Oldham"
+    "Salford",
+    "Trafford",
+    "Stockport",
+    "Tameside",
+    "Oldham",
+    "Rochdale",
+    "Bury",
+    "Bolton",
+    "Wigan",
+    "Liverpool",
+    "Warrington"
   ],
   "roads": [],
-  "hours": "Open 24 hours a day, 7 days a week, 365 days a year."
+  "hours": "Open 24 hours a day, 7 days a week, 365 days a year.",
+  "author": "Safiullah"
 }

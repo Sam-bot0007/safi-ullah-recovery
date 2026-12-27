@@ -1,0 +1,242 @@
+@scrap-my-car|Scrap My Car|Scrap your car. We collect it free.|Scrap My Car Manchester: Free Collection|chains|scrap
+D: Scrap your car in Greater Manchester with free collection. MOT failure, non-runner or damaged, we come to you. Fill in the form or call 07871 040312.
+L: Free collection on every car we scrap. It doesn't have to start, move or have an MOT. Tell us about it and we'll come and take it away.
+r Cars we'll scrap | If it's reached the end of the road, it probably fits one of these. If you're not sure, send the form anyway.
+- MOT failures :: The repair list costs more than the car is worth. Don't drive it if it was failed as dangerous.
+- Non-runners :: Dead engine, seized gearbox or no battery. We load it, so it doesn't need to start.
+- Accident damage :: If an insurer is involved, wait until they've confirmed you can keep or dispose of the car.
+- Cars that have stood for years :: Flat tyres, stuck brakes and moss are all fine. Tell us if it's boxed in or on soft ground.
+- Vans :: Old work vans too. Empty out tools, racking and rubbish first, and tell us the size.
+- Cars with parts missing :: Say what's gone, especially wheels, the engine, the gearbox or the catalytic converter.
+s How scrapping your car works | Four steps, and only the first one needs any effort from you.
+- Send us the details :: Use the form on this page. It asks for the registration, where the car is and what's wrong with it.
+- We agree a time :: We'll get back to you to talk it through and settle a day before anyone travels.
+- We collect it free :: We load the car from your home, work or garage. There's no charge for collection on any car we scrap.
+- You tell DVLA :: Tell them the car has gone, using the V5C log book. It takes a few minutes on GOV.UK.
+c Before we arrive | A few minutes of clearing out saves trouble later, because you won't get the car back.
+- Empty it :: Check the boot, glovebox, door pockets and under the seats. Unpair your phone and take any dashcam.
+- Find the paperwork :: The V5C log book, your photo ID and every key you have. Lost the log book? Tell us.
+- Save your plate :: If you want to keep a private number plate, take it off the vehicle with DVLA before it's scrapped.
+- Clear a path :: Leave room for a truck, and move anything that's parked in front.
+r What the law says | Scrapping has a few rules, and they protect you as the owner.
+- It has to go to an authorised facility :: End-of-life vehicles must be scrapped at an authorised treatment facility, or ATF. That's where the fluids, battery and tyres are dealt with properly.
+- You need to tell DVLA :: You can be fined if you don't tell DVLA that you've scrapped or got rid of a vehicle.
+- Ask for the certificate :: When a car is completely scrapped, a Certificate of Destruction shows it's no longer your responsibility. Keep it safe.
+- Payment can't be in cash :: It's illegal to pay cash for a scrap car in the UK. Any payment has to be traceable, such as a bank transfer.
+Q: Is collection really free when you scrap my car? :: Yes. We come and collect it free, for any car we scrap. Tell us about anything unusual, such as missing wheels or a car stuck in a garden, so we bring the right equipment.
+Q: Do I need the V5C log book to scrap my car? :: It makes things simpler, but you can still scrap a car without it. You'll need to show it's yours and tell DVLA in writing if you don't have the V5C. Have photo ID ready.
+Q: Can you collect a scrap car that doesn't move? :: Yes. Tell us whether the wheels turn, whether the steering is locked and whether you have the keys.
+Q: Do I get my road tax back? :: DVLA refunds any full months left once you've told them the vehicle has been scrapped. The refund goes to the registered keeper.
+Q: Can I scrap a car on finance? :: Not without the finance company's agreement, because the car belongs to them until it's paid off. Contact them first.
+Q: How much is my scrap car worth? :: It depends on the make, the weight, what's missing and the metal market that week. Send the form and we'll talk it through.
+Q: Where do you collect scrap cars from? :: All ten Greater Manchester boroughs and nearby towns. If you're a little outside, ask.
+Q: Can someone else hand over the car for me? :: Yes, if you're the owner and you've agreed it with us first. They'll need the keys, the paperwork and proof that you've given permission.
+@jump-starts|Jump Starts|Jump starts at home or at the roadside|Jump Start Manchester 24/7|bonnet|battery
+D: Flat battery in Greater Manchester? We jump start cars, vans and hybrids at home, at work or by the road, 24/7. Call 07871 040312.
+L: Clicking, slow cranking or nothing at all? It's probably the battery. We'll come to you, day or night, and take the car to a garage if a jump start doesn't do it.
+r Is it definitely the battery? | What you hear when you turn the key tells you a lot.
+- Rapid clicking :: The battery has a little charge left, but not enough to turn the engine. This is the classic flat battery.
+- One loud click :: Often the starter motor or a poor connection. A jump start may not fix it.
+- Complete silence, no lights :: The battery is fully flat or disconnected.
+- It cranks but won't fire :: The battery is fine. Look at fuel, the immobiliser or the ignition instead.
+- It starts, then dies later :: The alternator may not be charging. Don't drive far.
+s What to do while you wait | None of these need tools.
+- Switch everything off :: Lights, heater, radio and phone chargers. Try once more after a minute.
+- Find the battery :: Usually under the bonnet, but many cars have it in the boot or under a seat. The handbook shows the jump points.
+- Clear some space :: We need to reach the battery. Unlock the bonnet and move anything in front.
+r After the jump start | A running engine doesn't mean the problem has gone.
+- Keep it running :: Drive for at least half an hour if the car is otherwise fine. Short trips won't recharge it.
+- Get it tested :: Most batteries last around five years. If yours is older, have it tested before winter finds out for you.
+- Watch the battery light :: If it stays on, the alternator may have failed. Stop somewhere safe and call.
+- Expect some resets :: Clock, windows and radio may need setting up again. Have the radio code handy on older cars.
+Q: Can you jump start a hybrid or electric car? :: Many have a small 12-volt battery that can be boosted, but the procedure is specific to the model. Tell us the make and year. A flat main battery on an electric car needs charging or recovery.
+Q: Can I damage my car by jump starting it myself? :: Yes, if the leads are connected the wrong way round or to the wrong points. If you're not certain, wait for help.
+Q: Will a jump start fix my car for good? :: Only if the battery was drained by accident, like leaving the lights on. If it keeps going flat, there's a worn battery, a charging fault or something draining it.
+Q: My car is in a garage with an electric door that won't open. Can you still help? :: Yes, once we can get to it. Look for the door's manual release cord first.
+Q: What if the jump start doesn't work? :: We can recover the car to a garage of your choice. Tell us where you'd like it to go.
+@tyre-changes|Tyre Changes|Flat tyre? We'll come and change it.|Tyre Change Manchester 24/7 Roadside|worker|tyre
+D: Puncture or blowout in Greater Manchester? We fit your spare at the roadside 24/7, or recover the car if there isn't one. Call 07871 040312.
+L: Changing a wheel next to moving traffic isn't worth the risk. Get yourself safe and we'll come out, fit your spare or carry the car to a tyre shop.
+r Can it be changed, or does it need recovering? | Look at the tyre from a safe place and tell us what you see.
+- You have a full spare or space saver :: We can fit it where you are, as long as the spot is safe.
+- You only have a sealant kit :: Sealant can work on a small hole in the tread. It won't fix a split sidewall.
+- No spare at all :: Common on newer cars. We can carry the car to somewhere that has the right tyre.
+- The wheel is bent or cracked :: A new tyre won't seal. The car should be carried.
+- More than one flat :: Usually from a pothole. One spare isn't enough, so recovery is the answer.
+c Four things to check | Knowing these before we set off saves a second trip.
+- Tyre size :: It's on the sidewall, in a form like 205/55 R16 91V.
+- Locking wheel nut :: Find the key. It's normally in the glovebox, with the jack or in the boot side pocket.
+- Spare :: Check it's there and has air in it. Many have never been used.
+- Position :: Is the flat on the traffic side? Is the ground level and solid?
+r Driving on a spare | Get the original sorted soon, because a spare is a stopgap.
+- Space savers have a limit :: Most are marked with a maximum of 50 mph. The number is printed on the side.
+- Handling changes :: Braking and cornering feel different. Leave more room.
+- Recheck the nuts :: Have them checked again after about 30 miles.
+Q: Can you change a tyre on the motorway? :: Never try it yourself on a motorway. Get behind the barrier and contact National Highways. The car may have to be moved off the motorway before the wheel can be changed.
+Q: I've lost my locking wheel nut key. Can you still help? :: Tell us when you call. The nut may need to be removed by a tyre specialist, so carrying the car there is often the simplest option.
+Q: Can I drive on a flat tyre to the nearest garage? :: No. Even a short distance can wreck the wheel and make the car hard to control. Run-flat tyres are the exception, within the maker's limits.
+Q: Do you supply new tyres? :: Ask when you call. We can fit your spare or take the car to a tyre shop that has your size.
+Q: What if it's a puncture at home and I'm not in a rush? :: Fine. Call us with a time that suits you and tell us whether you have a spare.
+@fuel-delivery|Fuel Delivery|Run out of fuel? We'll bring it to you.|Emergency Fuel Delivery Manchester|on-flatbed|fuel
+D: Run out of petrol or diesel in Greater Manchester? We'll bring fuel to you or move the car somewhere safe, 24/7. Call 07871 040312.
+L: It happens to careful drivers too: a closed motorway, a wrong gauge or a filling station that's shut. Tell us petrol or diesel and where you are.
+r Running low right now? | You may have a few minutes to choose a better place to stop.
+- Leave the fast road :: Take the next exit. A side street or car park is far safer than the hard shoulder.
+- Ease off :: Drive smoothly, keep the speed down and turn off anything you don't need.
+- Expect heavy controls :: If the engine cuts out, the steering and brakes still work but need more effort.
+- Coast left :: Hazards on, then get out on the left and stand well away.
+r Petrol, diesel and starting again | Different engines behave differently once they've run dry.
+- Petrol cars :: Usually start again after a few tries once there's fuel in the tank.
+- Diesel cars :: Air can get into the system, so it may need priming. Some need a garage.
+- Plug-in hybrids :: The battery may still move the car a short way. Use it to reach somewhere safe.
+- Electric cars :: We can't deliver charge in a can. We can carry the car to a charger.
+c Put the wrong fuel in? | This is a different job. Leave the engine off and don't even switch on the ignition.
+- Still at the pump :: Tell the staff. They can help push the car to a safe corner.
+- Already driving :: Stop as soon as it's safe and switch off. The sooner you stop, the less harm is done.
+- Tell us how much :: How many litres of the wrong fuel, and how much was in there before.
+- Where it goes next :: The tank needs draining by a specialist. We can carry the car there.
+Q: What fuel should I ask for? :: Check the filler cap or the V5C if you're not sure. For petrol, tell us if the car is older, because some can't use E10.
+Q: Is it illegal to run out of fuel on a motorway? :: There's no specific offence, but stopping where you shouldn't, or causing danger, can lead to a penalty. Get off the motorway before it runs out if you can.
+Q: Will my diesel start straight after you add fuel? :: Not always. If air has got into the lines, it needs bleeding. Some cars do this automatically and others need a workshop.
+Q: Can you deliver fuel to my house? :: Yes, if your car has run dry at home. Give us the address and the fuel type.
+Q: My fuel gauge says there's fuel left. Could it still be empty? :: Yes. Gauges and senders fail. If the engine died after spluttering and it's been a while since you filled up, mention it.
+@winch-outs|Winch Outs|Stuck fast? We'll winch you out.|Winch Out & Off-Road Recovery Manchester|chains|winch
+D: Car stuck in mud, snow or a ditch in Greater Manchester or the Pennines? We winch it out, 24/7. Send a photo or call 07871 040312.
+L: Mud, snow, a ditch or a soft verge. If your wheels are spinning, stop there. A photo tells us most of what we need to plan the pull.
+s First, stop making it worse | The quickest recoveries are the ones where nobody has tried too hard.
+- Stop spinning the wheels :: Each spin digs the car deeper and polishes the ground underneath.
+- Get out if it's safe :: Leave on the uphill side. Never stand below or behind a car on a slope.
+- Take three photos :: The whole car, the stuck wheels, and the ground between the car and the road.
+r What decides how we do it | Pulling a car out is about angles and grip more than power.
+- Distance to hard ground :: A few metres is simple. Fifty metres across a field needs planning.
+- Angle :: A car leaning in a ditch may need to be steadied before it's pulled.
+- What's in the way :: Walls, gateposts, trees, kerbs and drains all change the direction of the pull.
+- Towing eye :: Usually a screw-in hook kept with the jack. Find it if you can do so safely.
+- Drive type :: Tell us if it's automatic, electric or four-wheel drive, so the wheels are treated correctly.
+r Where cars get stuck around here | The same kinds of places come up every winter.
+- Peat and moss :: Chat Moss, Astley Moss and the lanes around them sink at the edges.
+- Pennine roads :: Saddleworth, Blackstone Edge and the Snake Pass get snow well before the city does.
+- Riverside tracks :: The Mersey valley, Irwell valley and country parks stay soft for weeks.
+- Event fields :: Grass car parks turn to mud once a few hundred cars have crossed them.
+Q: Can my friend pull me out with a 4x4 and a rope? :: Be very careful. Ropes and tow balls can snap and cause serious injury. If the car is properly stuck, use the right kit.
+Q: Will winching damage my car? :: The aim is to pull from the right point and in a straight line. Damage that's already hidden under the car may only show once it's out, so take photos first.
+Q: My car is in a field. Do I need permission? :: The landowner needs to agree to a vehicle coming in. Ask them, and tell us which gate to use.
+Q: Can you get a van or a 4x4 out? :: Yes, in many cases. Tell us the weight, the load and how deep it's sunk.
+Q: I've slid off the road in snow. Should I stay with the car? :: If it's safe and you have warm clothes, stay nearby. If you're on a bend or in traffic, get well clear and call 999 if you're in danger.
+@motorway-assistance|Motorway Assistance|Broken down on the motorway?|Motorway Breakdown Recovery Manchester|truck-dusk|motorway
+D: Broken down on the M60, M62, M61, M6 or M56? Get safe, call National Highways, then call us 24/7 on 07871 040312 for recovery.
+L: Get out on the left, get behind the barrier and call for help from there. Then ring us with the motorway, the direction and the nearest marker sign.
+s Do these in order | They take less than two minutes, and they matter more than the car.
+- Get as far left as you can :: Leave at the next junction or services if the car will make it. Otherwise use an emergency area or the hard shoulder.
+- Hazards on, leave by the left :: Everyone gets out through the left-hand doors. Leave animals in the car unless it's an emergency.
+- Behind the barrier :: Stand up the bank, behind the barrier and away from the car, facing the traffic.
+- Call National Highways :: 0300 123 5000, or use an orange emergency phone. They can set signs and send a traffic officer.
+r Stuck in a live lane | This is an emergency, not a breakdown.
+- If you can't get out safely :: Keep your seat belt on, hazards on, and call 999 straight away.
+- If you can move at all :: Get to the left, or to the next emergency area. They're marked with blue signs and orange surfacing.
+- Don't try to fix anything :: Not a tyre, not a bonnet, not a warning triangle. Nothing on the car is worth it.
+r How to tell us where you are | Motorways look the same for miles, but they're well labelled.
+- Marker signs :: Blue signs show the motorway, a letter for the direction, and a distance.
+- Marker posts :: Small posts every 100 metres have the same numbers and an arrow to the nearest phone.
+- Direction :: Use the next city on the signs, or clockwise and anticlockwise on the M60.
+- Map pin :: Use the location button on this site once you're behind the barrier.
+Q: Can I choose who recovers me from the motorway? :: Often, if you're somewhere safe. If you're causing danger, National Highways or the police can order the vehicle's removal, and they choose who does it.
+Q: What's the number for National Highways? :: 0300 123 5000, open 24 hours a day. Save it in your phone with ours.
+Q: What does SOS mean on an orange sign? :: It marks an emergency area with a phone. Stop there only in an emergency, and use the phone even if you have a mobile.
+Q: Can I wait in the car if it's raining or cold? :: No. Waiting behind the barrier is safer, whatever the weather. Keep a coat and a torch in the car.
+Q: Do you cover all the motorways around Manchester? :: Yes, along with the main dual carriageways. Each one has its own page in our motorway guide.
+@dealer-auction-collections|Dealer & Auction Collections|Bought a car? We'll go and get it.|Car Auction Collection & Delivery Manchester|on-flatbed|key
+D: Car collected from a dealer, auction or private seller and delivered to you. Based around Greater Manchester. Call 07871 040312.
+L: A won auction or a good deal is only finished when the car is on your drive. We collect from dealers, auction halls and private sellers, and bring it to you.
+s From sold to delivered | Get the order right and there's nobody waiting at a locked gate.
+- Pay and get the release :: Most auction sites won't let a car go without a release code or paid invoice.
+- Send us the details :: Lot number, registration, address, opening hours and a contact.
+- We collect :: We take the keys and any documents the site hands over, and note obvious damage.
+- We deliver :: To your home, workshop or forecourt. Someone needs to be there to receive it.
+r Buying at auction | Auction halls run on deadlines, and missing them can cost you.
+- Storage starts quickly :: Check how long you have before charges begin, and book the collection before you bid.
+- Starts and drives isn't a promise :: Listings can be out of date. Assume it may need winching.
+- Salvage lots :: Tell us about missing wheels, airbags or front-end damage.
+- Collection slots :: Some sites only release cars by appointment.
+r For dealers and traders | Regular movements work best with a simple routine.
+- Stock between sites :: Send a list with registrations and which keys go with which car.
+- Customer deliveries :: Tell us about handover paperwork and whether the customer expects a call first.
+- Part exchanges :: One out and one back can sometimes be the same trip.
+- Workshop and MOT runs :: Give us the booking time, not just the date.
+Q: Do I need insurance on a car you're collecting for me? :: You don't need motor insurance to have a car carried, because it isn't being driven. You will need it, plus tax and usually an MOT, before you drive it.
+Q: Can you inspect the car before I buy it? :: No. We're not a vehicle inspection service. Have it inspected before you pay.
+Q: Can you collect a car without a log book? :: Yes, if the seller or auction has released it to you. Sort out the V5C with DVLA afterwards.
+Q: What happens if the car isn't as described? :: Tell us what you want us to do if something looks wrong. We can call you from the seller's address before loading.
+Q: Can you collect from an online seller at the other end of the country? :: Yes, that's a long distance move. Give us both postcodes and the seller's number.
+@long-distance-recovery|Long Distance Recovery|Long way from home? So is the car.|Long Distance Car Recovery from Manchester|truck-dusk|route
+D: Long distance vehicle recovery to and from Greater Manchester. Broken down away from home or moving a car? Call 07871 040312.
+L: Broken down miles from home, or need a vehicle moved across the country? One truck, one trip, from where it is to where you need it.
+r When a longer trip makes sense | It isn't always the right choice, so weigh it up first.
+- You trust your own garage :: If the repair will take days, it's easier when the garage is near home.
+- You're on the way back from holiday :: One long journey beats a hotel, a hire car and another trip next week.
+- The car won't be fixed quickly :: A gearbox or engine job isn't something to leave in a strange town.
+- You're moving house :: A second car or a project can follow you.
+c To plan the trip | Longer jobs depend on details that don't matter on a short one.
+- Both postcodes :: Exact ones, along with a contact at each end.
+- Time limits :: When the car is available and when someone can receive it.
+- Vehicle details :: Size, weight, whether it rolls, and anything loose or hanging.
+- People :: How many of you need to travel, so you can plan your own way home.
+r Directions we get asked about | Manchester sits in the middle of the motorway network, which helps.
+- West :: Liverpool, Warrington and North Wales by the M62 and M56.
+- North :: Preston, Lancaster and the Lakes by the M61 and M6.
+- East :: Leeds, Huddersfield and Hull over the M62, weather permitting.
+- South :: Cheshire, Stoke, Birmingham and beyond by the M6.
+Q: How far will you take a vehicle? :: Ask us with both postcodes. We do long distance recovery, so a job can start in Greater Manchester and finish well outside it, or the other way round.
+Q: Is it better to repair the car locally first? :: For a battery, tyre or simple part, often yes. For anything that needs the car to stay for days, having it near home is usually easier.
+Q: Can I travel with my car? :: It depends on the seats in the truck. Tell us how many of you there are when you call.
+Q: Can you collect my car if I've already gone home? :: Yes. Leave the keys with someone reliable, and give us their number and the car's exact position.
+Q: Should I leave luggage in the car? :: Take valuables with you. Anything left inside should be secure, because the car will move around during loading.
+@van-commercial-recovery|Van & Commercial Recovery|Van down? Let's get you back to work.|Van Recovery Manchester 24/7|worker|van
+D: 24/7 van and commercial vehicle recovery across Greater Manchester. Panel vans, Lutons, pick-ups and minibuses. Call 07871 040312.
+L: A van off the road is a day's work lost. Tell us the model, the load and where it needs to go, and we'll plan it around your job.
+r Vehicles we're asked to move | Size and weight decide what's possible, so always tell us both.
+- Small vans :: Car-derived vans load much like a car, unless they're packed with tools.
+- Panel vans :: Short, long and extra-long wheelbase are very different jobs. Say which.
+- Lutons and box vans :: Height is the main issue, along with the tail lift.
+- Pick-ups and 4x4s :: Tell us about the drive system, lift kits and anything in the bed.
+- Minibuses :: Get passengers somewhere safe first. We can't carry a full load of people.
+- Bigger commercials :: Give us the plated weight. We'll say honestly if it's beyond what we can take.
+c What we need to know | A van is judged by what's in it as much as what it is.
+- Gross weight and load :: Tools, stock and racking can add a tonne.
+- Height :: There are dozens of low railway bridges in Greater Manchester. This sets the route.
+- Access :: Yard gates, loading bays and site rules.
+- Who's in charge :: The driver, the office or the hire company. We need one person to make decisions.
+r Keep the day moving | A few things to sort while you wait.
+- Hired or leased? :: Call the hire company first. They may insist on their own recovery.
+- Move the urgent stuff :: If you can get another van alongside safely, transfer the tools or deliveries.
+- Secure the load :: Lock it, and take anything valuable with you.
+- Tell your customers :: One call now is better than three missed ones later.
+Q: Can you recover a loaded van? :: Often, yes, but it depends on the total weight. Tell us the model and what's inside so we don't turn up with the wrong plan.
+Q: Can you recover a van with a tail lift? :: Tell us if it's stuck down, because it has to be raised or secured before the van can be moved.
+Q: Can you help a sole trader without a fleet account? :: Yes. Just call us the same way anyone else would.
+Q: Do you recover minibuses? :: Yes, depending on size and weight. Make sure the passengers have another way to travel.
+Q: Can you take the van straight to a dealer? :: Yes. Check they can take it and when they open. If it's under warranty, ask whether it has to go to a franchised dealer.
+@motorbike-recovery|Motorbike Recovery|Motorbike recovery, upright and strapped down|Motorbike Recovery Manchester 24/7|chains|route
+D: Motorbike broken down or damaged in Greater Manchester or the Peak District? We recover bikes and scooters 24/7. Call 07871 040312.
+L: A bike can't be parked like a car when it fails, and it's easy to steal. Tell us the size, whether it rolls and where you are.
+r Before you call | A quick look at the bike helps us bring the right straps and wheel chock.
+- Does it roll? :: Check both wheels turn and the chain hasn't jammed.
+- Is the steering lock on? :: If you have the key, take it off.
+- How big is it? :: A 125 scooter and a loaded tourer are completely different to handle.
+- What's fitted? :: Panniers, crash bars and low fairings affect where a strap can go.
+r If you've come off | You first, the bike second.
+- Check yourself :: Adrenaline hides injuries. If you've hit your head or can't move properly, call 999 and stay still.
+- Keep your helmet on :: Don't remove an injured rider's helmet unless they can't breathe.
+- Get out of the road :: Only move the bike if you're unhurt and the traffic has stopped.
+- Watch for fuel :: Bikes on their side can leak. Turn off the ignition and keep cigarettes away.
+r Common bike breakdowns | Many leave the bike perfectly fine to load.
+- Flat battery :: Bikes left over winter are the usual ones.
+- Puncture :: There's no spare, and riding on it isn't an option.
+- Broken chain :: It may have damaged the casing, so don't try to push on.
+- Clutch or cable :: Annoying, but easy to load.
+- Overheating :: Common in summer traffic. Let it cool before you touch anything.
+Q: How do you stop a bike falling over on the truck? :: It's held upright with the front wheel supported and straps at more than one point. Tell us about delicate fairings and we'll plan where they go.
+Q: Can you recover scooters and mopeds? :: Yes, all sizes. Tell us if it's been stolen and recovered, because the steering may be broken.
+Q: Can you collect from the Cat and Fiddle or the Snake Pass? :: Yes, when the road is open. Give us a pin and the nearest landmark.
+Q: Can you take my helmet and kit too? :: Bring them with you if you can. If you're leaving the bike, tell us what's staying with it.
+Q: Can I ride with the bike? :: It depends on the seats in the truck. Let us know when you call.

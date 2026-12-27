@@ -52,6 +52,25 @@
     sync();
   }
 
+  // Scrap form: same idea, with its own questions. Nothing is sent by the website.
+  const scrap = document.getElementById('scrap');
+  if (scrap) {
+    const go = scrap.querySelector('.go'), note = scrap.querySelector('.note'), start = note.textContent;
+    const fields = [...scrap.querySelectorAll('[data-k]')];
+    const sync = () => {
+      const lines = fields.filter(f => f.value.trim()).map(f => f.dataset.k + ': ' + f.value.trim());
+      go.href = 'https://wa.me/' + scrap.dataset.wa + '?text=' + encodeURIComponent([scrap.dataset.hi, ...lines].join('\n'));
+    };
+    scrap.addEventListener('input', () => { note.textContent = start; note.classList.remove('bad'); sync(); });
+    scrap.addEventListener('submit', e => { e.preventDefault(); go.click(); });
+    go.addEventListener('click', e => {
+      const miss = fields.find(f => f.dataset.need && !f.value.trim());
+      if (!miss) return;
+      e.preventDefault(); note.textContent = miss.dataset.need; note.classList.add('bad'); miss.focus();
+    });
+    sync();
+  }
+
   // Problem picker (arrow keys work too)
   const tabs = [...document.querySelectorAll('.tabs [role=tab]')];
   const pick = t => tabs.forEach(x => {

@@ -1,0 +1,112 @@
+@m60|M60|M60 Manchester ring road|manchester
+L: The M60 circles the city for about 36 miles and touches almost every borough. If you break down on it, direction and junction number are everything.
+I: The M60 is an orbital, so northbound and southbound don't mean much. Locals and traffic officers use clockwise and anticlockwise. Traffic comes and goes at 27 junctions, with four other motorways feeding straight into it.
+- Where it gets difficult :: Between junctions 12 and 18 the M60 shares its traffic with the M62, M602, M61 and M66. Lanes split and drop with little warning, so keep left early if the car feels wrong.
+- Good places to leave :: Junction 7 for Stretford, 13 for Worsley, 17 for Prestwich, 20 for Blackley, 22 for Hollinwood and 25 for Bredbury all lead quickly to ordinary streets.
+- Places to avoid stopping :: Simister, at junction 18, and the Kearsley side of junction 15. Neither has a simple way out on foot.
+J: 1=Stockport and Heaton Mersey|2=Cheadle, A560|3=Cheadle, A34|4=M56 for the airport|5=Northenden, A5103|6=Sale Water Park, A6144|7=Stretford and Sale, A56|8=Carrington, A6144|9=Trafford Park, A5081|10=Trafford Centre|11=Peel Green and Irlam, A57|12=M62 west and M602|13=Worsley, A572|14=East Lancashire Road, A580|15=M61|16=Clifton, A666|17=Prestwich and Whitefield, A56|18=Simister, M62 east and M66|19=Middleton, A576|20=Blackley, A664|21=Chadderton, A663|22=Hollinwood, A62|23=Ashton, A635|24=Denton, M67 and A57|25=Bredbury, A560|26=Stockport east|27=Stockport, A626
+Q: How do I say which way I'm travelling on the M60? :: Clockwise or anticlockwise. If the city centre is on your right, you're going clockwise. The marker signs also show a letter for the carriageway. | Which M60 junction is safest to leave at with a fault? :: The next one, unless it's a motorway interchange such as 12, 15 or 18. Those send you onto another motorway. | How long is the M60? :: About 36 miles all the way round, with 27 junctions. | Can I break down in the variable speed limit section? :: Yes, and the signs above can be changed to protect you. That's why it's important to call National Highways straight away on 0300 123 5000.
+@m62|M62|M62, Liverpool to the Pennines|manchester
+L: The M62 runs from Liverpool to Hull and is the main road over the Pennines. A small fault at Milnrow can be a big one at the summit.
+I: For our area the M62 comes in two halves. The western half links Liverpool, Warrington and Eccles. The eastern half leaves the M60 at Simister and climbs past Rochdale to the highest point of any motorway in England, at 1,221 feet.
+- The climb :: From junction 21 at Milnrow the road rises steadily to junction 22 near Denshaw. Overheating and clutch faults show up here.
+- No junctions 13 to 17 :: They became part of the M60. If you see those numbers, you're on the ring road.
+- Weather :: Wind, fog and snow affect the summit when Manchester is dry. Check before setting off in winter.
+J: 5=Huyton|6=M57 and Tarbock|7=Widnes and St Helens|8=Omega and Burtonwood|9=Winwick, A49|10=M6 at Croft|11=Birchwood|12=M60 and M602 at Eccles|18=Simister, M60 and M66|19=Heywood and Middleton|20=Rochdale and Oldham, A627(M)|21=Milnrow and Shaw|22=Denshaw and Rishworth Moor|23=Outlane, limited access|24=Ainley Top, Huddersfield and Halifax|25=Brighouse
+Q: My car is overheating on the way up the M62. Should I keep going? :: No. Leave at junction 21, Milnrow, if you haven't passed it. Otherwise get to an emergency area or the hard shoulder, and get behind the barrier. | Which side of the M62 has no hard shoulder? :: Parts of the route near Manchester, including junctions 18 to 20, use all lanes for traffic with emergency areas instead. Look for blue signs with an orange SOS symbol. | Can you bring my car back over the Pennines? :: Yes. Yorkshire to Greater Manchester is a long distance recovery. Give us both postcodes. | Where is the highest point of the M62? :: Near junction 22 on the Lancashire and Yorkshire border, at 1,221 feet.
+@m61|M61|M61, Manchester to Preston|bolton
+L: The M61 links the M60 to the M6 near Preston, past Bolton, Horwich and Chorley. It's quick, and it has one unusually long gap between exits.
+I: The southern end is one of the most complicated pieces of road in Britain, where the M60, M61 and A666 are woven together at Kearsley. North of Bolton it becomes a much simpler motorway through open country.
+- The long gap :: Junction 7 was never built. After junction 6, your next choices are Rivington services and then junction 8 at Chorley.
+- Kearsley and Worsley Braided Interchange :: There are many parallel lanes here. Tell us the road number on the sign ahead, not just the motorway.
+- Useful exits :: Junction 6 leads straight to Middlebrook, with big car parks and lighting.
+J: 1=M60 and A666|2=Kearsley, A666|3=Farnworth, A666|4=Little Hulton and Over Hulton, A6|5=Westhoughton, A58|6=Horwich and Middlebrook|8=Chorley, A674|9=M65|M6=Joins the M6 at junction 30
+Q: Are there services on the M61? :: Yes, Rivington, between junctions 6 and 8, with a site on each side. | Why is there no junction 7 on the M61? :: It was planned but never built, which is why there's such a long stretch between Horwich and Chorley. | Can you recover me from Rivington services? :: Yes. Tell us northbound or southbound, and which part of the car park you're in. | Which junction do I need for Bolton? :: Junction 3 for the A666 into the centre, 5 for the west side and 6 for Horwich and the stadium.
+@m602|M602|M602, Eccles to Salford|salford
+L: The M602 is only about four miles long, but it carries the M62's traffic right into Salford. It's short, busy and enclosed by walls for much of its length.
+I: There are just three junctions. The road runs in a cutting beside the railway, so there aren't many places to climb away from the traffic. If the car is struggling, leaving at junction 2 is nearly always the right call.
+- Rush hour :: Queues at the Salford end, by Regent Road, stretch back most mornings. Stop-start traffic is where hot engines give up.
+- Best exit :: Junction 2 comes out near Eccles and Salford Royal, with side streets close by.
+- End of the road :: At junction 3 the motorway turns into Regent Road, a busy city route with traffic lights.
+J: 1=M60 and M62|2=Eccles and Salford Royal, A576|3=Salford Quays and Regent Road, A5063
+Q: Is the M602 a proper motorway? :: Yes, and all the motorway rules apply, even though it's short and close to the city. | Where should I stop if my car is failing on the M602? :: Leave at junction 2 if you can. The streets around Eccles are much safer than the motorway. | What happens at the end of the M602? :: It becomes Regent Road towards Manchester. The breakdown rules change, but it's still a bad place to stop. | Is Salford Quays off the M602? :: Yes, junction 3, by way of Trafford Road.
+@m66|M66|M66, Bury to Rossendale|bury
+L: The M66 runs from Simister up through Bury to the edge of Ramsbottom, where it becomes the A56. It's the main way between Manchester and east Lancashire.
+I: It's a short, hilly motorway with four junctions. Commuters use it into Manchester in the morning, and the southern end queues to join the M60 and M62.
+- Simister queue :: Traffic for the M60 and M62 stacks up at the southern end. Watch the temperature gauge.
+- Leaving at Bury :: Junction 2 gives you the town, with retail parks and wide roads.
+- Northern end :: After junction 1 the road carries on as the A56 dual carriageway, with fewer places to stop.
+J: 1=Ramsbottom and Walmersley, A56|2=Bury, A58|3=Pilsworth and Unsworth|4=Simister, M60 and M62
+Q: Which M66 junction is Bury town centre? :: Junction 2, for the A58. | What's near junction 3 of the M66? :: Pilsworth, with business parks and leisure sites. It's a practical place to stop. | Does the M66 go to Rawtenstall? :: Nearly. It ends north of Bury and the A56 continues towards Rawtenstall and Haslingden. | Is Simister a junction I can leave at? :: Not for local streets. It connects motorways, so if you're heading south with a fault, leave at junction 3.
+@m67|M67|M67, Denton to Mottram|tameside
+L: The M67 is five miles of motorway that was meant to reach Sheffield and stops at Mottram. The queue at its far end is well known.
+I: It starts from the M60 at Denton, runs through Hyde and ends at a roundabout near Hattersley. Lorries for the Woodhead Pass and cars for the Snake Pass share the last mile.
+- The Mottram queue :: Traffic regularly backs up from junction 4. If the car runs hot, leave at Hyde.
+- Hills ahead :: Both roads beyond the M67 are high and exposed. Don't start the climb with a warning light showing.
+- Hyde :: Junction 3 puts you by the town centre, with level car parks.
+J: M60=Starts at M60 junction 24, Denton|1=Denton|2=Denton and Hyde|3=Hyde, A57|4=Hattersley and Mottram, A57 and A560
+Q: Where does the M67 end? :: At junction 4, near Hattersley and Mottram, where the A57 carries on towards Glossop. | Should I leave the M67 at Hyde if my car is overheating? :: Yes. The queue beyond is slow, and there isn't much room to pull over. | Can you recover from the Woodhead Pass? :: Yes, when the road is open. Send a map pin while you still have signal. | Why is the M67 so short? :: It was planned as part of a motorway across the Pennines to Sheffield that was never finished.
+@m56|M56|M56, Manchester Airport to Cheshire|manchester
+L: The M56 is the airport's motorway, and on many mornings it's full of people with a flight to catch. If that's you, sort out your lift first and the car second.
+I: It leaves the M60 near Sharston, passes Wythenshawe, the airport and Hale, and carries on to the M6 and Chester. The first few junctions come one after another.
+- Going to the airport :: If you've broken down on the way, get safe, call a taxi to the nearest junction exit, then call us about the car.
+- Short junction gaps :: Between junctions 1 and 5 there's an exit every mile or less. Use the next one.
+- Between 6 and 8 :: This stretch has no permanent hard shoulder. Look for the emergency areas.
+J: 1=M60|2=Sharston and Gatley, A560|3=Princess Parkway, A5103|3A=Wythenshawe, A560|4=Wythenshawe and Moss Nook|5=Manchester Airport|6=Hale Barns and Wilmslow, A538|7=Bowdon and Altrincham, A56|8=Bowdon, A556|9=M6 at Lymm|10=Stretton and Warrington, A49|11=Daresbury, A56|12=Runcorn, A557
+Q: I've broken down on the way to Manchester Airport. What about my flight? :: Get behind the barrier and call National Highways. Once you're safe, arrange a taxi from a place it can legally stop, and leave the keys with someone who can hand them to us. | Which M56 junction is the airport? :: Junction 5 for the terminals, or 6 for the southern side and the A538. | Is there a junction 13 on the M56? :: No, the numbers skip from 12 to 14. | Do you cover the M56 as far as Runcorn? :: Yes. Beyond that it becomes a long distance recovery, so ask.
+@m6|M6|M6 through Cheshire and Wigan|wigan
+L: The M6 passes to the west of Manchester through Knutsford, Warrington and Wigan. It's one of the busiest motorways in the country, and the traffic rarely lets up.
+I: We cover the stretch that links into the Manchester network, broadly from Knutsford up to Preston. It crosses the ship canal and the Mersey on the high Thelwall Viaduct.
+- Thelwall Viaduct :: Don't stop on it if you can avoid it. There's wind, height and nowhere to go. Carry on to junction 20 or 21.
+- No hard shoulder :: Junctions 16 to 19, and 21A to 26, run with all lanes open and emergency areas.
+- Services :: Knutsford sits between junctions 18 and 19, Lymm at junction 20, and Charnock Richard between 27 and 28.
+J: 18=Holmes Chapel and Middlewich|19=Knutsford, A556|20=Lymm, M56|21=Warrington east, A57|21A=M62 at Croft|22=Winwick, A49|23=Haydock and Golborne, A580|24=Ashton-in-Makerfield, limited access|25=Bryn and Wigan south, limited access|26=Orrell, M58|27=Standish, A5209|28=Leyland|29=Bamber Bridge, M65|30=M61|31=Preston, A59
+Q: Which M6 services are closest to Manchester? :: Knutsford and Lymm. Lymm is at junction 20, where the M6 meets the M56. | What if I break down on the Thelwall Viaduct? :: If the car will move, keep going to the next junction. If not, get as far left as you can, get out on the left if it's safe, and call 999. | Do junctions 24 and 25 work in both directions? :: No, each one only serves some directions. Junction 23 or 26 is a safer choice if you need to come off. | Do you recover from the M6 at Wigan? :: Yes, and we can take the car to a local garage or back towards Manchester.
+@a627m|A627(M)|A627(M), Oldham to Rochdale|oldham
+L: The A627(M) is a short motorway joining Oldham and Rochdale to the M62. People treat it like a dual carriageway, but it's a motorway and the rules are the same.
+I: It's only about four miles long, with its southern end at the Elk Mill in Chadderton and two arms at the northern end, for the M62 and for Rochdale.
+- Elk Mill :: The roundabout at the Oldham end is large and fast. The retail park beside it is the place to stop.
+- Slattocks :: Junction 2 leads to Middleton, Castleton and Stakehill. There's plenty of space on the estate roads.
+- Two ways at the top :: Make sure you're in the lane for Rochdale or the M62 before the split.
+J: 1=Chadderton and Elk Mill, A663|2=Slattocks, A664|3=M62 junction 20|4=Rochdale, A58
+Q: Is the A627(M) really a motorway? :: Yes. The M in brackets means motorway rules apply, so no stopping except in an emergency. | Where can I pull off the A627(M)? :: The Elk Mill at junction 1 or Slattocks at junction 2. | Which M62 junction does it meet? :: Junction 20. | Which towns does the A627(M) serve? :: Oldham, Chadderton, Royton, Middleton, Castleton and Rochdale.
+@m57|M57|M57, Liverpool outer route|beyond
+L: The M57 skirts the eastern side of Liverpool from the M62 to Switch Island. It's a handy route for Aintree, Kirkby and the docks.
+I: It's about ten miles long and connects the M62 with the M58. Lorries for the port use it all day, and Switch Island at the northern end is a large, light-controlled junction.
+- Switch Island :: Several roads meet here with lots of lanes. Don't stop on it if there's any choice.
+- Knowsley :: Junctions 3 to 6 give access to business parks with wide roads.
+- Longer trips :: From here to Manchester is a straight run along the M62 or the East Lancs.
+J: 1=Tarbock, M62|2=Prescot, A57|3=Huyton and Knowsley|4=Knowsley, A580|5=Kirkby|6=Kirkby, A506|7=Switch Island, M58
+Q: Do you cover the M57? :: Yes, as part of our surrounding area. Tell us the junction and direction. | Where does the M57 start? :: At Tarbock, where it meets the M62 at junction 6. | Is Aintree near the M57? :: Yes, close to the northern end. On race days, expect controls and queues. | Can you take my car from the M57 to Manchester? :: Yes, that's a common kind of long distance move for the North West.
+@m58|M58|M58, Skelmersdale to the M6|wigan
+L: The M58 runs through quiet farmland between Switch Island and Wigan. It's not busy, which makes a breakdown there feel lonely.
+I: It's about 12 miles long and passes Maghull, Ormskirk and Skelmersdale before joining the M6 at Orrell. There's little lighting in places, and no services.
+- Fewer people about :: At night, wait behind the barrier with a torch and keep your phone warm and charged.
+- Wind :: The land is flat and open, so high-sided vans feel it.
+- Skelmersdale :: Junctions 4 and 5 serve the town, which is mostly roundabouts. Give us the roundabout's name.
+J: 1=Maghull and Kirkby|3=Ormskirk, A570|4=Skelmersdale|5=Skelmersdale and Up Holland|6=Orrell, M6 junction 26
+Q: Are there services on the M58? :: No. The nearest are on the M6, so fill up before you join. | Is there a junction 2 on the M58? :: No, it was planned but not built. | Which M6 junction meets the M58? :: Junction 26 at Orrell, near Wigan. | How do I describe my position on the M58? :: Use the blue marker signs. There aren't many landmarks, so a map pin is a great help.
+@m65|M65|M65, Preston to Blackburn and Burnley|beyond
+L: The M65 links the M6 and M61 near Preston with Blackburn, Burnley and Colne. The climb out of the valley near Blackburn is the part that catches cars out.
+I: The western section, between Bamber Bridge and Blackburn, has two lanes each way and long hills. Queues form behind lorries, and engines work hard.
+- The hills :: Between junctions 3 and 4 the road rises and falls. Ease off if the temperature climbs.
+- Services :: Blackburn with Darwen services are at junction 4.
+- From Manchester :: You'd usually join by the M61 at junction 9, or across from the M66 by the A56.
+J: 1=Bamber Bridge, M6 and M61|2=M61|3=Hoghton and Belmont, A675|4=Darwen, A666|5=Guide and Blackburn south|6=Whitebirk and Blackburn east|7=Accrington and Clitheroe|8=Haslingden, A56
+Q: Is there anywhere to stop on the M65? :: There are services at junction 4. Otherwise, take the next exit if you can. | Do you cover the M65 as far as Burnley? :: Ask us with the junction number. We cover the surrounding area and do long distance recovery too. | How do I get from the M65 to Manchester? :: Either the M61 from the western end or the A56 and M66 from junction 8. | Why do cars overheat on the M65? :: Long climbs in slow traffic. If the needle rises, get off the motorway and switch off.
+@a580|A580|A580 East Lancashire Road|salford
+L: The East Lancs isn't a motorway, but it's just as fast in places. It runs dead straight from Salford to Liverpool, past Leigh, Golborne and St Helens.
+I: Opened in 1934, it was Britain's first purpose-built intercity road. It has traffic lights, turning lanes, a guided bus link near Tyldesley and gaps in the central reservation, so vehicles stop and turn at speed.
+- No hard shoulder :: Get into a side road. The verge isn't a safe place to stop.
+- Turning lanes :: Never wait in the central gap. If you're stuck there, call 999.
+- Lights on a fast road :: Rear-end shunts happen where 60 mph traffic meets a queue. Leave a big gap.
+J: Swinton=Salford end, near the M60 junction 14|Worsley=A572 and M60|Mosley Common=Tyldesley and Astley|Lowton=Leigh and Golborne|Haydock=M6 junction 23|St Helens=Windle Island, A570|Knowsley=M57 junction 4|Walton=Liverpool end
+Q: Is the East Lancs Road a motorway? :: No, it's the A580, a dual carriageway. There's no hard shoulder and no emergency phones, so getting off it matters even more. | Who do I call if I'm stuck on the East Lancs? :: If you're blocking a lane or in danger, call 999. Then call us with the nearest junction and direction. | Which motorway crosses the East Lancs Road? :: The M6 at junction 23, Haydock. It also meets the M60 at junction 14 and the M57 at junction 4. | Where can I stop near Leigh on the A580? :: Turn off at Lowton or towards Leigh and stop on a local road.
+@a57m|A57(M)|A57(M) Mancunian Way|manchester
+L: The Mancunian Way is a flyover through the southern edge of the city centre. It looks like a city street and works like a motorway.
+I: It was opened in the 1960s and runs for about two miles above Hulme and Ardwick. There's no hard shoulder for most of it, and the parapet is all that's between you and the drop.
+- Don't join with a fault :: The slip roads are short and there's nowhere to stop once you're up there.
+- If you stop on it :: Hazards on. If you can't leave safely, keep your seat belt on and call 999.
+- Better choices :: Side streets near Hulme, Chester Road or Ardwick Green.
+J: Chester Road=A56, western end|Cambridge Street=City centre and Hulme|Princess Road=A5103 for the airport|Upper Brook Street=A34 and the universities|London Road=A6 and Piccadilly|Pin Mill Brow=A635, eastern end
+Q: Is the Mancunian Way a motorway? :: Most of it is, signed A57(M). Motorway rules apply, so learners, cyclists and pedestrians aren't allowed. | Can you recover from the Mancunian Way? :: Yes, once it's safe. The police or highway authority may need to close a lane, so call 999 first if you're stuck. | What should I do if my car starts to fail near the Mancunian Way? :: Stay off it. Stop on a side street in Hulme or Ardwick and call us from there. | Why does the Mancunian Way have a slip road that goes nowhere? :: One was built and never connected, on the northern side. Locals know it as the ski jump.

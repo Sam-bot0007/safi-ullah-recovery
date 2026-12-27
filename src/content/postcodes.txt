@@ -1,0 +1,28 @@
+@m|M|Manchester|M postcode area
+L: M postcodes cover Manchester, Salford and parts of Trafford, Tameside, Bury and Rochdale. Find yours below for the local page.
+I: An M postcode doesn't always mean the city of Manchester. M30 is Eccles, M33 is Sale and M46 is Atherton, over in Wigan borough. When you call, the full postcode is ideal, but the first half and a street name will do.
+Q: Which M postcodes are in the city centre? :: M1, M2, M3 and M4 cover the city centre, with parts of M3 in Salford. | Why isn't there an M36 or M37? :: Not every number is used. Royal Mail has left some out and changed others over the years. | Is M90 a real place? :: Yes, it's Manchester Airport. | Which postcode is Salford Quays? :: M50, with parts of M5 close by.
+@ol|OL|Oldham|OL postcode area
+L: OL postcodes cover Oldham, Rochdale and the eastern side of Tameside, plus Saddleworth and Todmorden.
+I: The OL area takes in a lot of high ground. OL3 and OL15 include moorland roads where one postcode can stretch for miles, so a map pin beats a postcode outside the towns.
+Q: Is OL6 in Oldham? :: No. OL5, OL6 and OL7 are in Tameside: Mossley and Ashton-under-Lyne. | Which OL postcodes are Rochdale? :: OL11, OL12 and OL16 for the town, OL10 for Heywood and OL15 for Littleborough. | Which postcode is Saddleworth? :: OL3 for most of the villages, with OL4 and OL5 at the edges. | Do you cover OL14? :: Yes, Todmorden is just over the border. The roads in are narrow, so tell us about access.
+@sk|SK|Stockport|SK postcode area
+L: SK postcodes run from Stockport and Hyde out to Macclesfield, Glossop and Buxton. We cover the whole lot.
+I: This is a mixed area: town streets in SK1, Cheshire villages in SK9 to SK12 and Peak District passes in SK13 and SK17. The further out you are, the more a map pin helps.
+Q: Is SK14 in Stockport? :: No, SK14 is Hyde, in Tameside. SK15 and SK16 are Stalybridge and Dukinfield. | Which postcode is Cheadle? :: SK8, which also covers Cheadle Hulme, Gatley and Heald Green. | Do you cover the Peak District? :: Yes, the SK13, SK17, SK22 and SK23 side, when roads are open. | Which SK postcodes are closest to the M60? :: SK1 to SK5, SK6 at Bredbury and SK8 at Cheadle.
+@bl|BL|Bolton|BL postcode area
+L: BL postcodes cover both Bolton and Bury, from town streets to the moors above Ramsbottom.
+I: People often assume BL is only Bolton. BL0, BL8 and BL9 are in Bury borough, and BL0 climbs right into the hills. Tell us the town as well as the postcode.
+Q: Is BL9 in Bolton? :: No, BL9 is Bury town. BL8 and BL0, for Tottington and Ramsbottom, are also in Bury borough. | Which postcode is Horwich? :: BL6, along with Blackrod and Lostock. | Why does the BL area start at zero? :: BL is one of a small number of areas with a district 0. BL0 is Ramsbottom. | Do you cover Edgworth and Belmont? :: Yes, both BL7. They're on narrow moorland roads.
+@wn|WN|Wigan|WN postcode area
+L: WN postcodes cover Wigan, Leigh and Skelmersdale. All are close to the M6 or the M58.
+I: There are only eight districts here, but they cover a wide area with lots of small towns. Leigh, WN7, is a long way from Wigan itself, so the district number is useful.
+Q: Is Skelmersdale covered? :: Yes, WN8. The town is built around roundabouts, so tell us the name of the nearest one. | Which postcode is Leigh? :: WN7. | Is Ashton-in-Makerfield WN4? :: Yes, WN4, and it's by junctions 23 to 25 of the M6. | Which motorway is closest to WN6? :: The M6 at junction 27, for Standish and Shevington.
+@wa|WA|Warrington|WA postcode area
+L: WA postcodes stretch from Altrincham to Widnes and St Helens, taking in Warrington, Knutsford and Runcorn.
+I: It's a big area crossed by the M6, M56 and M62. Altrincham and Hale have WA postcodes even though they're in Trafford, and WA10 is St Helens.
+Q: Is Altrincham in Warrington? :: No. Altrincham is in Trafford, but its post is sorted through the WA area: WA14 and WA15. | Which WA postcodes are St Helens? :: WA9, WA10 and WA11, with WA12 for Newton-le-Willows. | Which postcode is Golborne? :: WA3, shared with Lowton, Culcheth and Birchwood. | Do you cover Runcorn? :: Yes, WA7. It's by junctions 11 and 12 of the M56.
+@l|L|Liverpool|L postcode area
+L: L postcodes cover Liverpool, Knowsley, Sefton and Ormskirk. We recover here, and between here and Manchester.
+I: The numbers don't follow a neat pattern. L1 to L3 are the centre, but neighbouring districts can be miles apart, so give us the area name too.
+Q: Which L postcodes are the city centre? :: L1, L2 and L3. | Is Ormskirk an L postcode? :: Yes, L39 and L40, over in West Lancashire. | Which postcode is Liverpool Airport? :: L24, at Speke. | Can you collect from the docks? :: Yes, with a gate pass or release note. The port has its own security rules.
